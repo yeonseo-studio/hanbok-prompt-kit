@@ -761,7 +761,8 @@ doc = {
         "language": ["ko", "en"],
         "updated": "2026-12-26",
         "author": "yeonseo (연서AI스튜디오)",
-        "handle": "@mokhyesoon",
+        "handle": "@yeonseo-studio",
+        "url": "https://github.com/yeonseo-studio/hanbok-prompt-kit",
         "license": "MIT",
         "description": (
             "Joseon palace, shrine and everyday place background modules for AI image and video prompts. "

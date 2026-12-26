@@ -3,7 +3,7 @@
 > 한국 한복과 조선 고궁·한옥을 **AI 이미지·영상에서 정확하게** 그리기 위한 경량 프롬프트·구조 오픈소스 도감.
 > A lightweight open-source prompt & structure kit for Korean hanbok and Joseon palace/hanok backgrounds in AI image & video generation.
 
-**제작** yeonseo (연서AI스튜디오) · [@mokhyesoon](https://github.com/mokhyesoon) · **버전** v0.3.3 (2026-12-26) · **라이선스** MIT
+**제작** yeonseo (연서AI스튜디오) · [@yeonseo-studio](https://github.com/yeonseo-studio/hanbok-prompt-kit) · **버전** v0.3.3 (2026-12-26) · **라이선스** MIT
 
 > **v0.3.3 참고 유튜브 추가**: 한복 복식 공부용 **참고 유튜브 채널·영상 5개**를 [`SOURCES.md`](SOURCES.md) 2-E절과 아래 [참고 유튜브](#-참고-유튜브--외부-학습-참고-링크-v033) 표에 링크로만 추가했습니다. 영상·이미지·대본은 내려받거나 복제·AI 학습에 사용하지 않았고(0건), 공식 제휴·후원·검수·감수 관계가 없습니다. 항목 63·공간 25·템플릿 18·샘플 11장은 그대로입니다.
 
@@ -314,7 +314,7 @@ python3 scripts/build_catalog.py && python3 scripts/build_palace.py && python3 s
 - `SOURCES.md` — source URLs, verified facts, and KOGL license notes (no text, photos or drawings copied). Section 2-D lists the v0.3.1 hat/footwear/lifecycle sources, and section 2-E lists the **v0.3.3 reference YouTube channels/videos** as external study links only (no footage, images or scripts downloaded, copied or used for AI training; no official endorsement, review, supervision or affiliation with any creator or institution).
 
 **License**: MIT for code and prompt text; source facts follow each institution's public license (see `SOURCES.md`).
-**Author**: yeonseo (연서AI스튜디오) · [@mokhyesoon](https://github.com/mokhyesoon)
+**Author**: yeonseo (연서AI스튜디오) · [@yeonseo-studio](https://github.com/yeonseo-studio/hanbok-prompt-kit)
 
 ---
 
