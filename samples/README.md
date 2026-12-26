@@ -1,13 +1,18 @@
-# Samples · 검증용 AI 생성 샘플 (3장)
+# Samples · 검증용 AI 생성 샘플 (5장)
 
 모든 샘플은 `images` 명령으로 **프롬프트만으로** 생성한 AI 이미지이며 실제 유물·유적 사진이 아닙니다.
 `guides/anti-confusion-negative.md`의 7점 체크리스트로 육안 검수했습니다. (생성·검수: 2026-12-26)
+
+> v0.2에서 **조선 왕 곤룡포·익선관·어좌·일월오봉도**, **조선 왕비 적의·대수** 정통 샘플 2장을 추가했습니다.
+> 모든 이미지는 프롬프트로 새로 생성한 순수 창작 컷이며, 박물관·기관 사진·도면을 복제·저장한 것은 0건입니다.
 
 | 파일 | 크기 | 비율 | 내용 |
 |---|---|---|---|
 | `joseon_woman_dangui_9x16.png` | 756×1344 | 9:16 | 조선 여성 당의/치마저고리 + 족두리·화관 계열 관, 한옥 배경 |
 | `joseon_scholar_dopo_9x16.png` | 756×1344 | 9:16 | 조선 선비 도포 + 흑립(갓)·망건, 사랑채 툇마루 |
 | `joseon_palace_background_9x16.png` | 756×1344 | 9:16 | 조선 고궁 정전(근정전 계열) 배경, 인물 없음 |
+| `joseon_king_gonryongpo_9x16.png` | 756×1344 | 9:16 | 조선 왕 홍룡포·익선관·옥대·흑화 + 어좌·일월오봉도·보개 |
+| `joseon_queen_jeogui_9x16.png` | 756×1344 | 9:16 | 조선 왕비 심청색 적의·하피·폐슬·대대 + 대수·봉잠·떨잠 |
 
 ---
 
@@ -76,3 +81,57 @@ Vertical 9:16 cinematic architectural photograph of Geunjeongjeon Hall of Gyeong
 
 > 메모: 오른쪽 먼 산허리에 작은 흰 구조물이 1개 보이지만 전체 인상을 해치지 않아 채택했다.
 > 인물을 넣을 때는 `guides/prompts-ready.md`의 T09(16:9) 또는 T02(9:16)를 쓰면 된다.
+
+---
+
+## 4. `joseon_king_gonryongpo_9x16.png` · v0.2 신규
+
+### 사용한 프롬프트 (생성 원문)
+
+```
+Vertical 9:16 photorealistic full-body portrait of a Korean Joseon king (18th-19th century, before the Korean Empire) seated on the carved wooden eojwa throne of Geunjeongjeon Hall of Gyeongbokgung Palace: he wears a deep crimson round-collared gonryongpo robe with a white inner collar peeking at the neck, wide rounded sleeves, a long silk goreum ribbon, and four round gold-embroidered five-clawed dragon badges on the chest, back and both shoulders; a carved jade plaque belt (okdae) wrapped in crimson silk with gold edging; a black two-tiered ikseongwan cap with two pairs of upright wing-like rear tabs; black leather ankle boots (mokhwa); he sits upright, hands on his knees, calm authoritative expression; the throne on a raised lotus-carved stone platform with a carved balustrade; directly behind him fills the wall a large Irworobongdo screen - a red sun in the sky on the right, a white full moon on the left, five blue-green mountain peaks with the tallest in the center, two white waterfalls, four red-trunked pine trees on rocks at both corners, stylized blue-green waves with white foam at the bottom; above the throne a gilded datjip canopy (bogae) with dense bracket sets and twin gold dragons around a flaming pearl; dark red-brown timber columns, restrained teal-green and cinnabar dancheong, paper lattice doors with soft warm light; symmetric straight-on composition, 50mm lens. Do not draw a yellow robe, mandarin collar, braided queue, Qing hat with peacock feather, Ming crown with hanging beads, Japanese sokutai, Chinese throne hall, Forbidden City, golden throne with yellow silk, red lanterns, or any text or watermark. Correct hands with five fingers.
+```
+
+### 검수 결과
+
+- **포 색**: **대홍색(붉은색)** 곤룡포. 노란 황포 아님. ✅
+- **깃·안깃**: 둥근 깃 단령, 목둘레에 흰 안깃이 살짝 보임. 변발·삭발·대금깃 없음. ✅
+- **용보**: 가슴 원형 금사 오조룡보 1개 + 양어깨 원형 용보 2개가 보임(등 보는 좌면이라 안 보임). 발톱 5개로 읽힘. ✅
+- **익선관**: 검은 2단 모체, 뒤의 양 각이 머리 위로 두 봉우리처럼 올라와 보임. 사모(수평 날개)도 청 궁모(공작 깃·홍색 술)도 아님. ✅
+- **옥대**: 대홍색 띠에 중앙 청옥판 + 양옆 원형 옥판 장식. 조각(雕玉) 표현은 단순화됐으나 옥대 앵커 충족. ✅
+- **신발**: 발등이 덮인 검은 목화(흑화) — 발목 높은 가죽신. ✅
+- **어좌**: 금빛 용을 조각한 나무 의자, 연화대좌·난간·계단이 있는 높은 단상 위, 앞에 발받침. ✅
+- **일월오봉도**: **해(붉은 원) 오른쪽, 달(흰 보름달) 왼쪽**, 중앙에 가장 큰 봉우리 + 좌우 두 봉우리씩(5봉), 봉우리 사이 **폭포 두 줄기**, 양쪽 구석 바위 위 **적송 두 그루씩(4그루)**, 아래 **비늘 물결 + 흰 물거품**. 청록·적·백·금의 진채. 교과서적 구성. ✅
+- **보개(닫집)**: 다출목 금빛 공포, 중앙에 금룡 두 마리와 사이의 여의보주. ✅
+- **배경**: 석간주 둥근 나무기둥, 청록+주사 단청, 회색 기단, 격자 창호의 은은한 빛. 노란 유약 기와·자금성·홍등 없음. ✅
+- **손·얼굴**: 양손을 무릎에 올린 자세, 손가락 정상(엄지 일부 가려짐). 얼굴·수염 깨끗. 텍스트·워터마크 없음. ✅
+
+> 메모: 익선관 뒤쪽의 양 대각·소각은 정면 구도라 두 개의 둥근 봉우리처럼 보인다(뒤에서 올라온 각의 윗부분). 옥대는 청옥판 1개+원형 장식으로 단순화됐고, 가슴 용보의 발톱은 해상도상 5개로 읽히지만 아주 선명하지는 않다. 재생성 없이 채택.
+
+---
+
+## 5. `joseon_queen_jeogui_9x16.png` · v0.2 신규
+
+### 사용한 프롬프트 (생성 원문)
+
+```
+Vertical 9:16 photorealistic full-body portrait of a Korean Joseon queen (Korean Empire period, late 19th-early 20th century) standing formally in a Joseon palace hall wearing jeogui, her highest ceremonial robe: a deep indigo silk robe densely woven with round pheasant medallions, wide sleeves ending in matching pheasant roundels, a straight front opening like a long vest, back hem slightly longer than the front, and four round gold-thread five-clawed dragon badges on the chest, back and both shoulders; a long rectangular pale-blue pyeseul panel hanging from the waist over a deeply pleated indigo skirt; a long silk daedae sash tied at the waist with jade pendants and a tasseled husu hanging behind; a richly embroidered hapi stole draped around the neck falling in a semicircle on the back and in two straight panels down the front fastened with a gold pendant; on her head a tall triangular black wig (daesu) widening toward the shoulders with two white jade phoenix hairpins sticking out sideways at both ends, a white jade butterfly tteoljam at the centre front, two round jade tteoljam at each side and pearl pins; blue beoseon and blue silk shoes; hands folded in front, calm dignified expression; behind her dark red-brown timber columns, restrained teal-green and cinnabar dancheong, white hanji-paper lattice doors; soft window light, 85mm portrait lens. Do not draw a Chinese phoenix crown with dangling beads, Ming empress dragon robe, hanfu, kimono, wide obi, uchikake, western tiara, veil, yellow imperial robe, Forbidden City, red lanterns, or any text or watermark. Correct hands with five fingers.
+```
+
+### 검수 결과
+
+- **적의 색·문양**: **심청색(짙은 남색)** 비단에 **원형 꿩(적) 무늬**가 소매·자락 전체에 일정 간격으로 직조됨. ✅
+- **보**: 가슴 중앙 원형 오조룡보 + 양어깨 원형 금사 용보 2개(등 보는 좌면이라 안 보임). ✅
+- **하피**: 목에서 가슴·치마 끝까지 두 줄로 곧게 내려오는 금수 장식 띠(운하·적문 자수), 가슴 위 금추자로 맺음. ✅
+- **폐슬**: 허리에서 무릎 아래까지 내려오는 연청색 장방형 패널, 금직 문양. ✅
+- **대대·패옥·후수**: 허리 오른쪽에 옥패(청옥·청록 구슬)와 술을 단 긴 대대·후수. ✅
+- **치마**: 심청색 잔주름 치마, 허리에서 풍성하게 퍼짐. ✅
+- **대수**: 검은 땋은머리 가발을 삼각형으로 높이 쌓아 어깨까지 넓어짐. ✅
+- **봉잠**: 좌우 끝에 흰 옥 봉황 형태 비녀가 양옆으로 뻗침. ✅
+- **떨잠**: 앞 중심에 흰 옥 나비 떨잠, 양옆에 원형 청옥 떨잠(산호·진주 장식), 정수리에 금빛 장잠. 이마 위 진주·산호 비녀. ✅
+- **신발**: 청색 버선 + 청색 비단신(청석 계열). ✅
+- **배경**: 석간주 나무기둥, 청록+홍색 단청, 한지 바른 격자 창호·8짝 분합문, 마루. 창밖으로 회색 기와지붕이 살짝 보임. ✅
+- **혼동 요소**: 중국 봉관(술 늘어뜨린 관), 한푸·유군, 기모노·오비·후리소데, 서양 티아라, 베일, 황포 없음. ✅
+- **손**: 가슴 앞에 모은 자세, 손가락 정상. 텍스트·워터마크 없음. ✅
+
+> 메모: 하피의 뒷면 반원 드리움과 후수·상(裳)의 뒷자락은 정면 구도라 보이지 않는다. 적의 앞자락은 여며지지 않고 곧게 내려오는 배자형으로 잘 나왔다. 머리 장식은 봉관이 아니라 대수(봉잠·떨잠)로 정확히 분리되어 나왔다. 재생성 없이 채택.

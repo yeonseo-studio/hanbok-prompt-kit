@@ -1,4 +1,4 @@
-# Ready-to-Paste Prompts · 실전 프롬프트 10종 (v0.1)
+# Ready-to-Paste Prompts · 실전 프롬프트 14종 (v0.2)
 
 `9:16` 숏폼과 `16:9` 시네마틱용 **바로 복붙하는** 프롬프트 템플릿.
 Flow / Veo / Midjourney / Nano Banana / Stable Diffusion 어디에나 쓸 수 있게 **Positive 영문 블록 + Negative 영문 블록 + 모델별 꼬리표**로 나눴다.
@@ -177,6 +177,70 @@ kimono, wide obi, hanfu, Chinese taoist robe, Chinese garden, yellow roof, red C
 
 ---
 
+## T11 · 조선 왕 홍룡포 + 익선관 + 어좌·일월오봉도 · 9:16 (정극)
+
+**용도** 사극 인물 소개·정통 왕실 컷 · **배경** 근정전 어좌·일월오봉도 (당가)
+
+**Positive**
+```
+Vertical 9:16 full-body portrait of a Korean Joseon king (18th-19th century, before the Korean Empire) seated on the carved wooden eojwa throne of Geunjeongjeon Hall: he wears a deep crimson round-collared gonryongpo robe with a white inner collar peeking at the neck, wide rounded sleeves, a long silk goreum ribbon and four round gold-embroidered five-clawed dragon badges on the chest, back and both shoulders; a carved jade plaque belt (okdae) wrapped in crimson silk with gold edging; on his head a black two-tiered ikseongwan cap with two pairs of upright wing-like rear tabs; black leather ankle boots (mokhwa); he sits upright with calm authority, hands resting on his knees; the throne stands on a raised lotus-carved platform with a carved balustrade and steps inside the dim throne hall; directly behind him fills the wall a large Irworobongdo screen — red sun in the sky on the right, white full moon on the left, five blue-green mountain peaks with the tallest in the centre, two white waterfalls, four red-trunked pine trees on rocks at both corners and stylized blue-green waves with white foam across the bottom; above the throne a gilded datjip canopy (bogae) with dense bracket sets and twin gold dragons around a flaming pearl; dark red-brown round timber columns, restrained teal-green and cinnabar dancheong, paper lattice doors letting in soft warm light; symmetric straight-on composition, 50mm lens, photorealistic, authentic Korean Joseon royal attire and throne hall.
+```
+**Negative**
+```
+yellow dragon robe, yellow imperial robe, Qing dynasty dragon robe, mandarin collar, braided queue, shaved forehead, Qing court hat with peacock feather, horse-hoof cuffs, Ming crown with hanging beads, twelve-emblem imperial robe, Japanese sokutai, kanmuri, samurai topknot, Chinese throne hall, Forbidden City interior, golden dragon throne with yellow silk, red lanterns, people, tourists, text, watermark, extra fingers, deformed hands
+```
+**메모** 해(붉음)는 **오른쪽**, 달(흰색)은 **왼쪽**. "crimson robe, not yellow"를 문장 맨 앞에 두면 안정적이다. 보개(닫집)까지 들어가면 9:16 상단에 어좌 머리 위 공간을 남겨 둔다.
+
+---
+
+## T12 · 조선 왕비 적의 + 대수 대례복 · 9:16 (정극)
+
+**용도** 사극 티저·왕비 즉위·가례 장면 · **배경** 조선 궁궐 전각 내부(교태전·대조전 계열)
+
+**Positive**
+```
+Vertical 9:16 full-body portrait of a Korean Joseon queen in her highest ceremonial robe, jeogui, standing inside a Joseon palace hall: a deep indigo (simcheong) silk robe densely woven with round pheasant medallions, wide sleeves ending in matching pheasant roundels, a straight front opening like a long vest, the back hem slightly longer than the front, and four round gold-thread five-clawed dragon badges on the chest, back and both shoulders; a long rectangular pyeseul panel hanging from the waist over a deeply pleated indigo skirt; a long silk daedae sash tied at the waist with jade pendants (paegok) and a tasselled husu hanging behind; a richly embroidered hapi stole draped around the neck, falling in a semicircle on the back and in two straight panels down the front, fastened with a gold pendant; on her head a tall triangular black wig (daesu) widening to the shoulders, with two white jade phoenix hairpins sticking out sideways at both ends, a white jade butterfly tteoljam at the centre front, two round jade tteoljam at each side and pearl pins at the forehead; blue beoseon and blue silk shoes; she stands formally with hands folded in front, calm dignified expression; behind her dark red-brown timber columns, restrained teal-green and cinnabar dancheong, white hanji-paper lattice doors and eight-panel folding doors; soft window light, 85mm portrait lens, photorealistic, authentic Korean royal ceremonial dress.
+```
+**Negative**
+```
+Chinese phoenix crown with dangling beads, Ming empress crown, Ming empress dragon robe, hanfu, qixiong ruqun, pibo shawl, kimono, uchikake, wide obi, junihitoe, Japanese court dress, western tiara, veil, yellow imperial robe, Forbidden City, red lanterns, text, watermark, extra fingers, deformed hands
+```
+**메모** 적의는 **조선 후기 대홍색**으로도 바꿔 쓸 수 있다(그때는 `deep crimson jeogui`로 교체). 머리가 봉황 날개가 달린 중국 봉관처럼 나오면 `triangular black wig daesu, phoenix hairpins only, no crown`을 맨 앞에 둔다.
+
+---
+
+## T13 · 왕실 가마 '연(輦)' 행차 — 궁궐 밤길 · 16:9 (정통 사극)
+
+**용도** 사극 오프닝·행차 시퀀스 · **배경** 조선 궁궐 정전 앞 월대·박석 마당 (밤)
+
+**Positive**
+```
+Cinematic 16:9 night shot of a Joseon royal procession crossing the stone courtyard of a palace: at the centre a grand royal palanquin (yeon) shaped like a small house, with a red-lacquered body, vermilion pillars at the four corners and a low railing, painted outside with golden dragons among clouds and inside with phoenixes, a dark indigo silk canopy roof with green lining and a gilded gourd-shaped finial, upturned eaves with gold-and-cinnabar ornament, hanging tassels at the four phoenix corners, beaded curtains and indigo side curtains, long carrying poles ending in gilded dragon-head finials; bearers in Joseon court livery carry it in step; ahead and behind, court officials in round-collared dallyeong robes and black winged samo hats walk in order, attendants in plain robes hold tall pale paper lanterns on poles; behind them a grey-tiled Joseon palace gate and stone wall with restrained teal-green and cinnabar dancheong, a bronze incense burner with thin smoke; moonlight and warm lantern glow on the stone paving, shallow mist, slow tracking shot, 24fps, photorealistic, authentic Korean Joseon royal procession; no Chinese sedan chair, no Japanese norimono, no wheels, no yellow glazed roof, no red Chinese lanterns.
+```
+**Negative**
+```
+Chinese sedan chair, Japanese norimono, kago, rickshaw, western royal carriage, wheels, golden yellow imperial roof, Forbidden City, red lanterns everywhere, Japanese castle, torii, kimono, hanfu, Qing queue, mandarin collar, modern buildings, tourists, text, watermark
+```
+**메모** 가마를 둘러싼 **연꽃·용머리·주렴·휘장**이 조선 가마의 표식. 조명은 따뜻한 한지 등불로 제한하고 있으면 붉은 궁등 바다가 되므로 `pale paper lanterns`로 고정한다.
+
+---
+
+## T14 · 대체역사 판타지 — 조선 왕 + 일월오봉도 시네마틱 와이드 · 16:9
+
+**용도** 대체역사·판타지 사극 예고 · **배경** 근정전 어좌·일월오봉도 (당가)
+
+**Positive**
+```
+Cinematic 16:9 alternate-history fantasy shot inside Geunjeongjeon Hall of Gyeongbokgung: a lone Joseon king in deep crimson gonryongpo with four round gold five-clawed dragon badges, a carved jade belt and a black two-tiered ikseongwan cap with upright rear wing tabs stands on the granite steps before his empty carved wooden eojwa throne, gripping the jade belt, seen from a low wide angle; behind the throne a monumental Irworobongdo wall — red sun at upper right, white moon at upper left, five towering blue-green mountain peaks with the tallest in the centre, two white waterfalls, four red-trunked pines on rocks and stylized blue-green waves with white foam; above, a gilded datjip canopy with twin golden dragons and a flaming pearl; dark red-brown timber columns, restrained teal-green and cinnabar dancheong, tall paper lattice doors with blinding light leaking through, drifting golden dust and embers in shafts of light, long shadows across the dark brick floor; epic scale, symmetrical composition, anamorphic lens, 24fps, slow push-in, photorealistic, authentic Korean royal attire and Joseon throne hall; not Chinese, no yellow robe, no mandarin collar, no queue, no Forbidden City.
+```
+**Negative**
+```
+yellow dragon robe, yellow imperial robe, Qing dragon robe, mandarin collar, braided queue, Qing hat, Ming emperor crown, Forbidden City, Chinese throne hall, golden yellow glazed roof, red lanterns, Japanese castle, torii, kimono, hanfu, western fantasy armor, glowing magic runes, floating crystals, dragon creature, text, watermark
+```
+**메모** 판타지여도 **복식·어좌·일월오봉도는 정통 그대로** 둔다. 빛·먼지·그림자로만 비현실감을 만들고, 용이 실제로 날아다니는 설정은 피한다(금룡 조각은 보개 장식에만).
+
+---
+
 ## 부록 A · 모델별 꼬리표
 
 | 모델 | 9:16 예시 | 16:9 예시 |
@@ -194,3 +258,7 @@ kimono, wide obi, hanfu, Chinese taoist robe, Chinese garden, yellow roof, red C
 - **기와가 노래질 때**: `unglazed grey-charcoal Korean giwa roof tiles, matte surface, no glaze` 를 배경 문장 맨 앞으로.
 - **처마가 각질 때**: `soft concave curved eaves with slightly upturned corners and a gently dipped center` 추가.
 - **궁궐이 중국처럼 클 때**: `modest intimate courtyard scale, wooden corridors, wooded mountain close behind` 추가.
+- **왕이 황제로 바뀔 때**: 문장 맨 앞에 `Korean Joseon king, crimson robe, not yellow` 를 두고 `yellow dragon robe, mandarin collar, queue`를 네거티브 맨 앞으로.
+- **익선관이 사모·청 궁모로 바뀔 때**: `black two-tiered cap with two upright curved wing tabs at the back, no horizontal wings, no peacock feather` 추가.
+- **일월오봉도 해·달이 뒤바뀔 때**: `red sun on the right, white full moon on the left` 를 배경 문장 맨 앞으로 옮긴다.
+- **왕비 적의가 한푸·기모노로 바뀔 때**: `deep indigo jeogui, pheasant roundels, four round gold dragon badges, triangular black daesu wig with phoenix hairpins`를 맨 앞에 두고 `phoenix crown, hanfu, kimono, wide obi`를 네거티브 맨 앞으로.

@@ -75,6 +75,30 @@ S = {
     "nfm_kkotshin": "https://webzine.nfm.go.kr/2019/01/17/%ec%97%ac%ec%9d%b8%ec%9d%98-%eb%b0%9c%ec%97%90-%ed%94%bc%eb%8a%94-%ea%bd%83/",
     "archives_hanbok": "https://theme.archives.go.kr/next/koreaOfRecord/Hanbok.do",
     "joongang_moja": "https://www.joongang.co.kr/article/23375773",
+    # ---- v0.2 royal court additions (verified 2026-12-26; fact summaries only) ----
+    "ency_gonryongpo": "https://encykorea.aks.ac.kr/Article/E0004150",
+    "ency_sangbok": "https://encykorea.aks.ac.kr/Article/E0027104",
+    "ency_wangbok": "https://encykorea.aks.ac.kr/Article/E0039082",
+    "ency_gonryongbo": "https://encykorea.aks.ac.kr/Article/E0004151",
+    "folk_gonryongpo": "https://folkency.nfm.go.kr/topic/detail/6866",
+    "gogung_ikseongwan": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?psgudSn=363625",
+    "ency_ikseongwan_gohjong": "https://encykorea.aks.ac.kr/Article/E0049240",
+    "folk_ikseongwan": "https://folkency.nfm.go.kr/topic/detail/7145",
+    "ency_mokhwa": "https://encykorea.aks.ac.kr/Article/E0018753",
+    "ency_hwa": "https://encykorea.aks.ac.kr/Article/E0064532",
+    "ency_jeogui": "https://encykorea.aks.ac.kr/Article/E0049188",
+    "ency_wangbibok": "https://encykorea.aks.ac.kr/Article/E0039088",
+    "history_wangbi_honryebok": "https://contents.history.go.kr/front/km/view.do?levelId=km_009_0050_0020_0020",
+    "history_royal_women": "https://contents.history.go.kr/front/km/print.do?levelId=km_009_0050_0010_0030&whereStr=",
+    "folk_daesu": "https://folkency.nfm.go.kr/topic/detail/6943",
+    "folk_tteoljam": "https://folkency.nfm.go.kr/topic/detail/11937",
+    "ency_jeonwangbi_dangui": "https://encykorea.aks.ac.kr/Article/E0049543",
+    "gogung_eobo": "https://www.gogung.go.kr/onlinemuseum/pgm/royalMng/royalMain.do",
+    "kmowkc_eobo": "https://www.kmowkc.org/front/heritage/detail.do?heritageId=U014",
+    "heritage_eobo": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaAsno=22160100&ccbaCpno=1121122160100&ccbaCtcd=11&ccbaKdcd=12&pageNo=1_1_1_0",
+    "ency_yeon": "https://encykorea.aks.ac.kr/Article/E0036664",
+    "sillokwiki_yeon": "https://dh.aks.ac.kr/sillokwiki/index.php/%EC%97%B0(%E8%BC%A6)",
+    "khs_blog_royal_palanquin": "https://m.blog.naver.com/chagov/222060698334",
 }
 
 def item(**kw):
@@ -428,6 +452,116 @@ items.append(item(
     sources=[S["kculture_hanbok"], S["nfm_kbox"]]
 ))
 
+items.append(item(
+    id="joseon_queen_jeogui",
+    name_ko="적의(翟衣) — 왕비 대례복",
+    name_en="Jeogui (Joseon queen's ceremonial pheasant robe)",
+    romanization="Jeogui",
+    category="women",
+    era="고려 말 도입(1370) → 조선 후기 제도 정비(영조대 『국혼정례』)~대한제국기",
+    context="왕비와 왕세자빈이 책봉·가례·종묘 제례 같은 국가 대례에 입던 최고 법복. 조선 후기에는 대홍색이었고, 1897년 대한제국 선포 뒤 황후·왕비는 짙은 심청색 적의를 입었다.",
+    structure=[
+        "적의는 꿩(적) 무늬를 직조하거나 금수한 예복이다. 조선 후기 제도에는 대홍색 단에 금사 오조원룡보를 앞뒤에 붙이고 원적문(둥근 꿩무늬)을 앞 14개·뒤 18개·양 소매 18개·의단 1개, 모두 51개 배치했다고 전한다.",
+        "앞자락이 서로 여며지지 않고 곧게 내려오는 배자형 구조이며 뒷길이가 앞길이보다 조금 길다. 소매는 넓고 수구 바깥에도 원적문을 수놓는다.",
+        "허리에는 대대를 매고 그 아래 무릎을 가리는 장방형 폐슬을 늘어뜨리며, 옥패와 수(후수)를 찬다. 발에는 적말·적석을 신는다.",
+        "하피는 목에 걸치는 한 폭의 긴 장식이다. 등에서는 흉배 아래까지 반원으로 늘어뜨리고 앞에서는 치마 끝까지 두 폭이 겹치지 않게 내려뜨려 금추자로 맺는다. 바탕에 운하문·적문을 금으로 그린다.",
+        "대한제국기 적의는 심청색 바탕에 꿩무늬를 일정 간격으로 직조하고 가슴·등·양어깨에 금사 오조원룡보를 달았으며, 버선과 신도 청색이다. 국립고궁박물관 소장 영친왕비 적의(1922년경)가 대표 유물이다.",
+        "머리에는 원래 칠적관을 썼으나 임진왜란·병자호란 뒤 관 제도가 끊겨 가발로 만든 대수를 쓰고 봉잠·떨잠을 꽂았다. 왕세자빈의 적의는 흑단에 사조원룡보였다."
+    ],
+    key_details=[
+        "deep indigo (simcheong) ceremonial robe densely woven with round pheasant medallions",
+        "four round gold-embroidered five-clawed dragon badges on chest, back and both shoulders",
+        "wide sleeves with pheasant roundels at the cuffs; straight front opening like a long vest, back hem slightly longer",
+        "long rectangular pyeseul apron panel hanging from the waist over the skirt",
+        "long silk daedae sash with jade pendants (paegok) and a tasselled husu hanging behind",
+        "hapi stole draped around the neck, falling in a semicircle on the back and in two straight panels down the front, joined by a gold pendant",
+        "deep indigo pleated skirt, blue beoseon and blue silk shoes (Korean Empire style)",
+        "tall triangular black daesu wig with phoenix hairpins and jade tteoljam ornaments"
+    ],
+    color_palette=["심청색(짙은 남색) 적의", "금사 오조원룡보·꿩무늬", "대홍색 하피 안감·대대", "흑발 대수", "백옥·진주·산호 떨잠", "청석·청말"],
+    prompt_block_en=(
+        "Korean Joseon queen (Korean Empire period, late 19th-early 20th century) in a vertical 9:16 full-body portrait wearing jeogui, "
+        "her highest ceremonial robe: a deep indigo (simcheong) silk robe densely woven with round pheasant medallions, wide sleeves "
+        "ending in matching pheasant roundels, a straight front opening like a long vest, the back hem slightly longer than the front; "
+        "four round gold-thread five-clawed dragon badges on the chest, back and both shoulders; a long rectangular pyeseul panel "
+        "hanging from the waist over a deeply pleated indigo skirt; a long silk daedae sash tied at the waist with jade pendants and "
+        "a tasselled husu hanging behind her; a richly embroidered hapi stole draped around the neck, falling in a semicircle on the back "
+        "and in two straight panels down the front, fastened with a gold pendant; on her head a tall triangular black wig (daesu) "
+        "widening to the shoulders, with two white jade phoenix hairpins at the sides, a jade butterfly tteoljam at the centre front, "
+        "round jade tteoljam at both sides and pearl pins; blue beoseon and blue silk shoes; she stands formally inside a Joseon palace hall, "
+        "dark red-brown timber columns, restrained teal-green and cinnabar dancheong, white hanji-paper lattice doors behind her; "
+        "soft window light, calm dignified expression, 85mm portrait lens, photorealistic, authentic Korean royal ceremonial dress; "
+        "not a Chinese phoenix crown, not a hanfu robe, not a kimono."
+    ),
+    negative_keywords=[
+        "Chinese phoenix crown with dangling beads", "Ming empress dragon robe", "hanfu", "qixiong ruqun", "pibo shawl",
+        "kimono", "uchikake", "wide obi", "twelve-layered junihitoe", "Japanese court dress", "western tiara", "veil",
+        "yellow imperial robe", "cheongsam", "mandarin collar", "long train"
+    ],
+    facts=[
+        "적의는 왕비의 법복으로, 1370년(공민왕 19) 명에서 왕비 관복이 전해지면서 도입되었다.",
+        "조선 후기 적의 제도는 대홍색 단에 오조원룡보와 원적문 51개를 배치하는 방식으로 정비되었다.",
+        "1897년 대한제국 선포 뒤 황후·왕비의 적의는 심청색으로 바뀌었고, 꿩무늬와 함께 이화문 등을 넣었다.",
+        "적의 일습은 적의·중단·폐슬·대대·옥대·패옥·후수·하피·보·말·석 등으로 구성된다.",
+        "적관이 전란 뒤 사라지면서 조선에서는 대수를 머리 장식으로 쓰고 떨잠을 여러 개 꽂았다.",
+        "영친왕비 적의(국립고궁박물관 소장, 1922년경)는 심청색 바탕에 꿩무늬를 직조하고 오조룡보를 단 대표 유물이다."
+    ],
+    sources=[
+        S["ency_jeogui"], S["ency_wangbibok"], S["history_wangbi_honryebok"], S["history_royal_women"],
+        S["folk_daesu"], S["folk_tteoljam"]
+    ]
+))
+
+items.append(item(
+    id="joseon_queen_dangui_geumbak",
+    name_ko="왕비 금박 당의 (오조룡보)",
+    name_en="Queen's geumbak dangui (gold-foil ceremonial jacket with five-clawed dragon badge)",
+    romanization="Geumbak dangui",
+    category="women",
+    era="조선 말기~대한제국기",
+    context="왕비·왕세자빈의 소례복. 궁중에서 평상 예복으로 입던 당의에 지위를 표시하는 금박·직금 문양과 금사로 수놓은 보를 달았다.",
+    structure=[
+        "저고리 위에 덧입는 무릎 길이 겉옷. 겨드랑이 아래 옆선이 깊게 트여 앞뒤 자락이 나뉘고 앞자락 끝이 안쪽으로 말린다.",
+        "겉감은 연녹·녹색 봉황운문단이고 안감은 홍색이며, 흰 동정·끝동과 흰 한삼이 달리고 자주색 고름을 맨다.",
+        "어깨·길 아래·깃에 봉황·운문을 직금하고, 석류·모란·연꽃·복숭아와 '수복'·'백수백복'·'다남' 같은 길상 문자를 금박으로 찍는다.",
+        "가슴·등·양어깨에는 금사로 수놓은 오조원룡보를 붙여 왕비의 위계를 나타낸다. 왕세자빈 등 다른 신분은 봉황 흉배를 달았다.",
+        "머리에는 용 문양 첩지를 얹고 쪽을 찐 뒤 봉잠을 꽂는다.",
+        "세종대학교 박물관 소장 '전 왕비 당의'(국가민속문화유산)는 연녹색 봉황문단 겹당의에 오조룡보가 달린 대표 유물이다."
+    ],
+    key_details=[
+        "knee-length green silk dangui over-jacket with white dongjeong collar band",
+        "deep side slits from the armpit, front hem corners curling inward",
+        "white hansam cuffs, long purple goreum ribbon, crimson lining",
+        "gold-foil auspicious characters and pomegranate, peony, phoenix motifs",
+        "round five-clawed gold dragon badges on chest, back and both shoulders",
+        "low chignon with a jade dragon cheopji at the centre parting and a phoenix binyeo",
+        "full pleated crimson chima, norigae tassel at the waist"
+    ],
+    color_palette=["연녹·녹색 봉황운문단", "다홍 안감", "금박 수복·다남 문자", "금사 오조룡보", "흰 동정·한삼", "자주 고름"],
+    prompt_block_en=(
+        "Korean Joseon queen (late 19th century) in a vertical 9:16 full-body portrait wearing a geumbak dangui: a knee-length "
+        "green silk ceremonial over-jacket with a white dongjeong collar band, deep side slits opening from the armpit, rounded front "
+        "hem corners curling inward, white hansam cuffs, a long purple silk goreum ribbon, subtle gold-woven phoenix and cloud motifs "
+        "on the shoulders and hem and gold-foil auspicious characters with pomegranate and peony patterns; round five-clawed gold "
+        "dragon badges on the chest, back and both shoulders, worn over a full pleated crimson chima; hair in a low smooth chignon "
+        "with a jade dragon cheopji ornament at the centre parting and a phoenix binyeo hairpin; a norigae tassel hangs at the waist; "
+        "white beoseon and silk kkotshin; she stands in a Joseon palace chamber with white hanji-paper lattice doors and dark timber "
+        "columns behind her; soft warm afternoon light, 85mm portrait lens, photorealistic, authentic Korean royal hanbok; "
+        "no kimono, no hanfu, no wide obi, no Chinese phoenix crown."
+    ),
+    negative_keywords=[
+        "hanfu", "kimono", "wide obi", "uchikake", "qun kwa", "Chinese empress robe", "phoenix crown with long tassels",
+        "western gown", "modern zipper", "yellow robe", "mandarin collar", "long trailing ribbons"
+    ],
+    facts=[
+        "당의는 왕비의 소례복으로, 조선 말엽부터 왕비·왕세자빈의 당의에 지위를 표시하는 금박 무늬와 보를 달았다.",
+        "왕비는 왕과 마찬가지로 오조원룡보를 달고, 다른 이들은 봉황을 수놓은 흉배를 달았다.",
+        "전 왕비 당의(국가민속문화유산)는 연녹색 봉황운문단 겹당의에 오조룡보가 가슴·등·양어깨에 부착된 유물이다.",
+        "왕비는 당의에 용첩지를 쓰고 쪽을 찐 머리에 봉잠을 꽂았다."
+    ],
+    sources=[S["ency_jeonwangbi_dangui"], S["history_royal_women"], S["ency_wangbibok"], S["ency_susik"]]
+))
+
 # ---------------------------------------------------------------- joseon men
 items.append(item(
     id="joseon_man_dopo",
@@ -544,39 +678,58 @@ items.append(item(
 
 items.append(item(
     id="joseon_man_gonryongpo",
-    name_ko="곤룡포·익선관",
-    name_en="Gonryongpo and ikseongwan (Joseon king's daily court attire)",
+    name_ko="곤룡포·익선관 (왕의 시사복 — 홍룡포·옥대·흑화)",
+    name_en="Gonryongpo and ikseongwan (Joseon king's crimson dragon robe and winged cap)",
     romanization="Gonryongpo / Ikseongwan",
     category="men",
-    era="조선",
-    context="왕이 평상시 집무를 볼 때 입던 복식. 익선관과 곤룡포, 옥대, 흑피화로 구성된다.",
+    era="조선 (1444년 제도 수용 이후~1897년 대한제국 선포 전)",
+    context="조선 국왕이 평상시 집무를 볼 때 입던 상복(常服). 익선관·대홍색 곤룡포·옥대·흑화가 한 벌을 이룬다. 1897년 대한제국 선포 뒤 황제는 황색 용포를 입었으므로, 황색 용포는 황제용으로 구분한다.",
     structure=[
-        "곤룡포는 붉은색 둥근 깃 포로 가슴·등·양어깨에 오조원룡보가 붙는다.",
-        "익선관은 모정이 2단으로 되어 있고 뒤에 양 대각과 소각이 위를 향한다.",
-        "허리에 옥대를 띠고 발목이 높은 흑피화를 신는다.",
-        "안에는 바지저고리·철릭·답호를 받쳐 입는다."
+        "곤룡포는 겉이 둥근 깃(단령)인 포로 오른쪽으로 여며지고, 조선 왕은 대홍색(붉은색)을 입었다. 소매는 시대에 따라 좁고 긴 직배래에서 넓은 두리소매로 변했다.",
+        "가슴·등·양어깨에는 금사로 수놓은 원형 용보를 붙인다. 왕은 발톱이 다섯 개인 오조원룡보, 왕세자는 흑색 곤룡포에 발톱이 네 개인 사조원룡보, 왕세손은 발톱이 세 개인 삼조방룡보를 가슴과 등에만 달았다.",
+        "허리에는 용을 조각한 옥대(조옥대)를 띠고, 발에는 발목이 높은 검은 가죽신(흑궤자피화, 조선 말기에는 목화)을 신는다. 안에는 바지·저고리 위에 철릭·답호를 받쳐 입었다.",
+        "익선관은 모체가 전두부·후두부 2단으로 되어 있고, 뒤에 매미 날개 모양의 양 대각과 양 소각을 위를 향해 꽂는다. 모체 중앙에는 굵게 꼰 자색 장식끈 두 줄을 두른다.",
+        "후기형은 옷깃의 팸이 깊어지고 겨드랑이 아래가 트여 있으며, 트인 부분을 두 군데 정도 징거 속옷이 보이지 않게 했다. 옷고름은 넓고 길게 늘어뜨렸다."
     ],
     key_details=[
-        "crimson round-collared royal robe", "five-clawed round dragon badge on chest, back and shoulders",
-        "jade belt", "black ikseongwan cap with two upright rear wing tabs", "black boots"
+        "deep crimson (dark red) round-collared royal robe, never yellow",
+        "four circular gold-embroidered five-clawed dragon badges on chest, back and both shoulders",
+        "carved jade belt (okdae) wrapped in crimson silk with gold edging",
+        "black two-tiered ikseongwan cap with upright curved rear wings (large and small tabs)",
+        "black leather ankle boots (mokhwa) with a slightly pointed toe",
+        "white inner collar peeking at the neck, long wide silk goreum",
+        "wide rounded sleeves (late Joseon form)"
     ],
-    color_palette=["붉은색 곤룡포", "금사 오조룡보", "옥대", "흑익선관·흑피화"],
+    color_palette=["대홍색 곤룡포", "금사 오조원룡보", "옥대(옥에 용을 조각)", "흑익선관·흑화", "흰 안깃"],
     prompt_block_en=(
-        "Korean Joseon king in gonryongpo: a crimson round-collared robe with a round five-clawed dragon rank badge "
-        "on the chest, back and both shoulders, embroidered in restrained gold thread, an jade belt, a black ikseongwan cap "
-        "with two upright rear wing tabs, and black boots; seated on a throne or standing in a palace hall, "
-        "calm authority, soft directional light, authentic Korean royal attire, not a Chinese emperor."
+        "Korean Joseon king (18th-19th century, before the Korean Empire) in a vertical 9:16 full-body portrait wearing gonryongpo: "
+        "a deep crimson round-collared royal robe with a white inner collar peeking at the neck, wide rounded sleeves, "
+        "a long silk goreum ribbon, and four round five-clawed gold dragon badges embroidered on the chest, back and both shoulders "
+        "among cloud motifs; a carved jade plaque belt (okdae) wrapped in crimson silk with gold edging; "
+        "a black two-tiered ikseongwan cap with two pairs of upright wing-like rear tabs (large and small), wrapped in black gauze; "
+        "black leather ankle boots (mokhwa) with a slightly pointed toe; he stands calmly in a Joseon palace hall, "
+        "dark red-brown timber columns and restrained teal-green and cinnabar dancheong behind him, warm side light, 85mm lens, "
+        "photorealistic, authentic Korean royal attire; not a Chinese emperor, no yellow robe, no mandarin collar, no queue."
     ),
     negative_keywords=[
-        "Chinese emperor", "Qing dragon robe", "mandarin square", "queue", "yellow imperial robe",
-        "kimono", "hanfu", "crown with hanging beads"
+        "yellow dragon robe", "yellow imperial robe", "Qing dynasty dragon robe", "mandarin collar",
+        "braided queue hairstyle", "shaved forehead", "Qing court hat with peacock feather", "horse-hoof cuffs",
+        "Ming emperor crown with hanging beads", "twelve-emblem imperial robe", "Japanese sokutai", "kanmuri",
+        "kimono", "hanfu", "Chinese emperor", "western military uniform"
     ],
     facts=[
-        "왕의 평상 집무복은 익선관과 곤룡포이며 곤룡포에는 오조원룡보가 가슴·등·양어깨에 있다.",
-        "익선관은 모정이 2단이고 뒤에 양 대각과 소각이 위를 향한다.",
-        "곤룡포 안에는 바지저고리·철릭·답호를 받쳐 입고 옥대를 띠며 흑피화를 신는다."
+        "곤룡포는 왕이 집무할 때 입던 상복으로 익선관·옥대·화와 한 벌을 이룬다.",
+        "1444년(세종 26) 명에서 익선관·포복·옥대·조록피화를 받아 제도화되었고, 1449년(세종 31) 무렵 왕은 오조룡보를 입게 되었다.",
+        "왕의 곤룡포는 대홍색에 금사 오조원룡보를 가슴·등·양어깨에 붙였고, 왕세자는 흑색에 사조원룡보, 왕세손은 삼조방룡보를 가슴과 등에만 달았다.",
+        "익선관은 모체가 2단으로 되어 있고 뒤에 양 대각과 양 소각이 위를 향해 붙는다.",
+        "왕의 옥대는 옥에 용무늬를 조각해 대홍색 단으로 싸고 금으로 다섯 선을 그렸으며, 화는 흑궤자피로 만들었다.",
+        "1897년 대한제국 선포 뒤 황제는 황색 곤룡포(황룡포)를 입었다."
     ],
-    sources=[S["folk_wang"]]
+    sources=[
+        S["ency_gonryongpo"], S["folk_gonryongpo"], S["ency_sangbok"], S["ency_wangbok"],
+        S["ency_gonryongbo"], S["gogung_ikseongwan"], S["ency_ikseongwan_gohjong"], S["folk_ikseongwan"],
+        S["ency_mokhwa"], S["ency_hwa"]
+    ]
 ))
 
 items.append(item(
@@ -801,6 +954,55 @@ items.append(item(
         "길이는 5~6.6cm이며 용·봉 모양은 왕비용, 개구리 모양은 내명부·외명부용이었다."
     ],
     sources=[S["ency_susik"], S["history_gungnyeo"]]
+))
+
+items.append(item(
+    id="joseon_queen_daesu_eoyeomeori",
+    name_ko="왕비 대수·어여머리 (봉잠·떨잠)",
+    name_en="Queen's daesu and eoyeomeori headdress with phoenix and tteoljam pins",
+    romanization="Daesu / Eoyeomeori",
+    category="head",
+    era="조선 후기(17세기 이후)~대한제국기",
+    context="왕비가 적의를 입을 때는 대수, 원삼을 입을 때는 어여머리로 머리를 크게 꾸미고 봉잠·떨잠을 꽂았다. 적관이 전란으로 끊기면서 가발(체발)로 만든 머리 장식이 그 자리를 대신했다.",
+    structure=[
+        "대수는 위가 좁고 아래로 내려갈수록 넓게 퍼지는 삼각형 가발로 어깨까지 펼쳐지고 높이가 20cm를 넘는다.",
+        "양 끝에는 봉황을 새긴 비녀(봉잠)를 좌우로 꽂아 팽팽하게 뻗치고, 정수리에는 땋은머리(위체)를 얹는다.",
+        "이마 중앙에 진주동곳·용비녀를 꽂고, 앞 중심에 나비 모양 떨잠(선봉잠), 양옆에 둥근 떨잠, 맨 위 중앙에 큰 옥판 장잠을 꽂는다.",
+        "떨잠은 옥·금 판에 비취·산호·진주를 물리고 용수철 위에 봉황·나비·국화·매화 모양의 '떨새'를 달아 움직일 때마다 떨린다.",
+        "어여머리는 원삼에 맞추어 땋은머리와 가발로 크게 틀어 올린 머리로, 이마 위에 어염족두리를 올리고 떨잠을 앞 중심과 좌우에 꽂는다.",
+        "대수 아래에는 옥판을 이어 단 마리삭금댕기를 두르고 여덟 가닥 댕기를 드리운다."
+    ],
+    key_details=[
+        "tall triangular black wig widening toward the shoulders (daesu), over 20 cm high",
+        "two white-jade phoenix hairpins projecting sideways at both ends",
+        "jade butterfly tteoljam with tiny trembling ornaments at the centre front",
+        "two round jade tteoljam at both sides, pearl donggot and dragon hairpin at the forehead",
+        "large carved jade plate pin at the crown top",
+        "braided topknot wig (wiche), band of linked jade plates and eight hanging silk ribbons behind",
+        "no Chinese phoenix crown, no hanging bead crown, no geisha kanzashi"
+    ],
+    color_palette=["흑발(체발)", "백옥·청옥·비취", "진주·산호", "금·도금", "홍색·청색 댕기"],
+    prompt_block_en=(
+        "Close-up portrait of a Korean Joseon queen's daesu ceremonial headdress (worn with the jeogui robe): a tall triangular "
+        "black wig of braided hair widening toward the shoulders, over 20 cm high, with two white jade phoenix hairpins sticking out "
+        "sideways at both ends; a white jade butterfly tteoljam ornament with tiny trembling ornaments at the centre front, two round "
+        "jade tteoljam ornaments at each side, a pearl donggot and dragon hairpin at the centre of the forehead, and a large carved "
+        "jade plate pin at the very top; a band of linked jade plates and eight hanging silk ribbons at the back; three-quarter view, "
+        "soft window light of a Joseon palace hall, 85mm lens, photorealistic, authentic Korean royal headdress; not a Chinese phoenix "
+        "crown with dangling beads, not a Japanese geisha kanzashi, not a western tiara."
+    ),
+    negative_keywords=[
+        "Chinese phoenix crown with dangling beads", "Ming empress crown", "geisha kanzashi", "flower kanzashi with long tassels",
+        "western tiara", "Japanese kanmuri", "veil", "modern hair", "loose long hair", "hanfu hair ornament"
+    ],
+    facts=[
+        "대수는 왕비가 대례복인 적의를 입을 때 갖추던 머리로, 17세기 이후 체발로 만들었다.",
+        "대수는 위가 좁고 아래로 넓어지는 삼각형 모양이며 높이가 20cm가 넘는다.",
+        "양 끝에는 봉황을 조각한 옥비녀를 꽂고, 이마에 진주동곳·용비녀·떨잠을 꽂았다.",
+        "떨잠은 대수·큰머리·어여머리에 앞 중심과 좌우에 꽂았으며 움직일 때마다 떨리는 떨새를 달았다.",
+        "어여머리는 원삼에 맞춘 큰머리로, 왕비는 원삼에 어여머리를 하고 떨잠을 꽂았다."
+    ],
+    sources=[S["folk_daesu"], S["folk_tteoljam"], S["ency_wangbibok"], S["history_wangbi_honryebok"]]
 ))
 
 items.append(item(
@@ -1101,10 +1303,103 @@ items.append(item(
     sources=[S["ency_buchae"], S["ency_honsseon"]]
 ))
 
+items.append(item(
+    id="joseon_eobo_eochaek",
+    name_ko="어보·어책 (왕실 의례용 인장·책문)",
+    name_en="Eobo royal seal and eochaek investiture book",
+    romanization="Eobo / Eochaek",
+    category="item",
+    era="조선~대한제국기 (1420~1910년 유물)",
+    context="왕·왕비·세자의 책봉과 시호·존호 의례 때 만든 의례용 인장(어보)과 그 내용을 적은 책(어책). 종묘에 신주와 함께 봉안했고, '조선왕실 어보와 어책'은 2017년 유네스코 세계기록유산에 등재되었다.",
+    structure=[
+        "어보는 육면체 인판 위에 손잡이(뉴)를 얹은 인장이다. 손잡이는 용(용뉴)·거북(귀뉴)·막대(직뉴) 모양이 있다.",
+        "재료는 금·도금·옥·은이며 가로세로가 같다. 밑면에는 구첩전(九疊篆) 보문을 새기고, 손잡이에 영자·방울·술로 된 보수를 단다.",
+        "어책은 금동·옥·대나무·비단 등에 책봉·시호·존호의 문구를 새겨 엮은 책으로 옥책·죽책·금책이 있다.",
+        "왕이 즉위하면 왕비도 금보·옥책·교명을 받았고, 왕세자는 옥인·죽책·교명을 받았다.",
+        "국새와 달리 어보는 의례 때만 쓰는 인장이다. 2023년 보물 '조선왕조 어보·어책·교명'은 어보 312과·어책 288첩·교명 28축이다."
+    ],
+    key_details=[
+        "square gold or jade seal topped with a carved dragon, tortoise or bar-shaped knob",
+        "seal face carved in intricate nine-fold seal script",
+        "red silk cord with amber beads and tassel (bosu)",
+        "bound jade tablets or bamboo slips inscribed in gold, tied with silk cord",
+        "ornate red lacquer box lined with brocade",
+        "royal investiture ceremony objects of the Joseon court"
+    ],
+    color_palette=["금·도금", "청옥·백옥", "주칠 어보함", "홍색 보수·술", "금니 명문"],
+    prompt_block_en=(
+        "Museum-quality still life of Joseon royal ceremonial objects on a dark polished wooden table, soft directional light: "
+        "a square gold royal seal (eobo) topped with a finely carved tortoise-shaped knob, its face engraved in intricate seal script, "
+        "tied with a red silk cord with amber beads and a tassel; beside it a bound investiture book (okchaek) of thin jade tablets "
+        "inscribed with fine gold seal-script characters and tied with a red silk cord, resting on yellow silk inside an open red lacquer box; "
+        "a folded brocade wrapper behind them; shallow depth of field, 85mm lens, photorealistic, authentic Korean royal objects; "
+        "no Chinese imperial jade seal, no Western wax seal, no modern rubber stamp, no English text."
+    ),
+    negative_keywords=[
+        "Chinese imperial jade seal with dragon", "Western wax seal", "rubber stamp", "modern office desk", "Japanese hanko",
+        "western crown", "English text", "mandarin court", "Forbidden City", "golden throne"
+    ],
+    facts=[
+        "어보는 왕실 의례를 위해 만든 인장으로, 손잡이·인판·보수로 이루어지고 금·옥·은 등으로 만들었다.",
+        "어보와 어책은 왕세자·왕비 책봉, 즉위, 시호·존호 의례 때 제작해 종묘에 신주와 함께 봉안했다.",
+        "어책은 옥·죽·금동·비단 등에 책봉·시호·존호의 내용을 새겨 엮은 책이다.",
+        "조선왕실 어보와 어책은 2017년 유네스코 세계기록유산에 등재되었고, 2023년 보물로 지정된 어보·어책·교명은 어보 312과·어책 288첩·교명 28축이다."
+    ],
+    sources=[S["gogung_eobo"], S["kmowkc_eobo"], S["heritage_eobo"]]
+))
+
+items.append(item(
+    id="joseon_royal_palanquin",
+    name_ko="왕실 가마 — 연(輦)·가마",
+    name_en="Royal palanquin (yeon) of the Joseon court",
+    romanization="Yeon / Gama",
+    category="item",
+    era="조선 (세종대 여연 제도)~대한제국기",
+    context="왕·왕비·세자·세자빈이 궁궐 밖 의례 행차에 타던 가마. 대연·소연·소여가 있었고, 왕비와 세자도 연을 탈 수 있었지만 대군·공주·옹주는 탈 수 없었다.",
+    structure=[
+        "지붕·몸체·가마채로 이루어지고 집(가옥) 모양을 본떴다. 네 모서리에 둥근 기둥, 그 사이에 각기둥을 세우고 아랫부분에 난간을 두른다.",
+        "몸체에 주칠을 하고, 바깥에는 황금으로 구름 속 용, 안에는 구름 속 봉황을 그리며 난간에는 백택·기린 같은 상상의 동물을 그린다.",
+        "지붕은 아청색 저사로 덮고 안은 녹색, 처마에는 금과 주홍 장식, 꼭대기에는 도금한 호로병 모양 꼭대기를 얹는다.",
+        "사면에 주렴과 아청색 휘장을 드리우고, 네 모서리 봉황 장식에 술(유소)을 내린다. 가마채 양 끝에는 도금한 용머리 장식을 끼운다.",
+        "국립고궁박물관에 소장된 연은 나무와 비단으로 140×140×260cm, 가마채는 600cm이다.",
+        "궁궐 안 짧은 거리에는 지붕과 벽이 없는 여(輿)를 타고, 공주·옹주는 휘장이 넓은 덩(德應)을 탔다."
+    ],
+    key_details=[
+        "house-shaped palanquin with a red-lacquered body and vermilion pillars",
+        "golden dragons among clouds on the outside, phoenixes inside",
+        "dark indigo silk canopy roof with green lining and gilded gourd-shaped finial",
+        "gold-and-cinnabar eave decoration and hanging tassels at the four phoenix corners",
+        "beaded curtain and indigo curtains on all four sides",
+        "long carrying poles with gilded dragon-head ends",
+        "carried by bearers in Joseon court livery in a palace procession"
+    ],
+    color_palette=["주칠(붉은 옻칠)", "주홍·황금 장식", "아청색 지붕·휘장", "녹색 안감", "도금 용머리"],
+    prompt_block_en=(
+        "A Joseon royal palanquin (yeon) in a palace procession: a house-shaped palanquin with a red-lacquered body, vermilion pillars "
+        "at the four corners and a low railing, painted outside with golden dragons among clouds and inside with phoenixes, a dark indigo "
+        "silk canopy roof with green lining and a gilded gourd-shaped finial, upturned eaves with gold-and-cinnabar ornament and "
+        "hanging tassels at the four corners, beaded curtains and indigo side curtains, long carrying poles ending in gilded dragon-head "
+        "finials; carried by bearers in Joseon court livery across the stone courtyard of a Joseon palace, grey-tiled gate and "
+        "restrained teal-green and cinnabar dancheong behind; soft late afternoon light, cinematic 16:9, photorealistic, authentic "
+        "Korean royal procession; no Chinese sedan chair, no Japanese norimono, no wheels, no yellow glazed roof."
+    ),
+    negative_keywords=[
+        "Chinese sedan chair", "Japanese norimono", "kago", "rickshaw", "western royal carriage", "wheels",
+        "golden yellow imperial roof", "Forbidden City", "red lanterns everywhere", "kimono", "hanfu", "tourists"
+    ],
+    facts=[
+        "연은 왕이 거둥할 때 타던 가마로, 조선시대에는 대연·소연·소여와 왕비의 대연·소연, 세자의 연이 있었다.",
+        "연은 주칠을 하고 황금으로 구름 속 용·봉을 그렸으며, 사면에 주렴과 휘장을 드리우고 가마채 끝에 도금한 용머리를 달았다.",
+        "대군·왕자·공주·옹주는 연을 탈 수 없었고, 왕과 왕비·세자·세자빈만 탈 수 있었다.",
+        "궁궐 안에서는 지붕 없는 여(輿)를, 공주·옹주는 휘장이 넓은 덩(德應)을 탔다."
+    ],
+    sources=[S["ency_yeon"], S["sillokwiki_yeon"], S["khs_blog_royal_palanquin"]]
+))
+
 catalog = {
     "meta": {
         "name": "hanbok-prompt-kit",
-        "version": "0.1.0",
+        "version": "0.2.0",
         "language": ["ko", "en"],
         "updated": "2026-12-26",
         "author": "yeonseo (연서AI스튜디오)",
@@ -1112,7 +1407,8 @@ catalog = {
         "license": "MIT",
         "description": (
             "Lightweight open-source prompt catalog for Korean hanbok in AI image and video generation. "
-            "27 verified entries covering periods, women's and men's dress, hair/accessories and items."
+            "32 verified entries covering periods, women's and men's dress, Joseon royal court (king, queen, "
+            "royal seals and palanquin), hair/accessories and items."
         ),
         "count": len(items),
         "schema": {

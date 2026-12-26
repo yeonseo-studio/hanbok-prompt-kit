@@ -3,7 +3,7 @@
 AI 이미지·영상 모델은 "한국 전통 의상", "동양 궁궐" 같은 넓은 단어만 주면 훈련 데이터에서 더 흔한
 **일본 기모노/사무라이**나 **중국 한푸/자금성** 쪽으로 끌려가기 쉽다.
 이 문서는 **한복(Hanbok)** 과 **조선 궁궐·한옥(Joseon palace & hanok)** 을 다른 나라 복식·건축과
-분리해 고정하는 복사·붙여넣기용 앵커와 네거티브 모음이다. (v0.1 · 2026-12-26)
+분리해 고정하는 복사·붙여넣기용 앵커와 네거티브 모음이다. (v0.2 · 2026-12-26 · **조선 왕·왕비·어좌·일월오봉도 비교 추가**)
 
 > 사용 순서: ① 대상 항목의 `prompt_block_en` (data/catalog.json) + ② 배경 `prompt_block_en` (data/palace-backgrounds.json)
 > → ③ 아래 **POSITIVE ANCHOR** 를 덧붙임 → ④ 아래 **NEGATIVE GLOBAL** 을 모델의 네거티브 칸/`--no`/Avoid 문장에 넣음.
@@ -38,6 +38,25 @@ AI 이미지·영상 모델은 "한국 전통 의상", "동양 궁궐" 같은 �
 > 출처 메모: 한국 지붕선의 곡선미와 중국(용마루 직선)·일본(처마·용마루 직선)의 차이는 우리역사넷
 > 「외관의 아름다운 의장성 추구」에서 확인했다. 단청 오방색과 궁궐의 청록 배색은 단청 관련 공개 자료에서 확인했다.
 
+### 1-C. 조선 국왕·왕비 vs 청·명 황제·황후 vs 일본 천황·황후 (복식·어좌)
+
+AI는 "Korean king"만 주면 **청나라 황제(명황색 용포·변발·화령)** 나 **일본 천황(속대·관)** 으로 끌리기 쉽다.
+조선 왕은 **황제가 아니라 국왕**이며, 평상 집무복은 **대홍색(붉은색) 곤룡포 + 익선관**이다.
+
+| 구분 | **조선 국왕·왕비** | 청(淸) 황제·황후 | 명(明) 황제·황후 | 일본 천황·황후 |
+|---|---|---|---|---|
+| 평상 집무복(상복) | 왕: **대홍색 곤룡포**(둥근 깃 단령) + 금사 **오조원룡보** 4개(가슴·등·양어깨) + 옥대 + 흑화(목화). 왕비 소례복은 금박 당의 + **오조원룡보** | **명황색** 길룡포, 만주식 대금깃·말굽소매, 온몸을 뒤덮는 용문, 변발·삭발 | 황색 용포(둥근 깃), 익선관 또는 면류관(12류), 12장문 | 속대(束帯)에 관(冠), 황로색 포; 메이지 이후 서양 군복·예복 |
+| 색 | 왕 **대홍(붉은색)**, 세자는 **흑색**; 1897년 대한제국 뒤 황제만 황색 | 황색(명황색)이 황제 전용 | 황색 | 황로색·백·자 등, 문양은 국화·봉황 |
+| 관모·머리 | 왕: **익선관**(2단 모체, 뒤 양 대각·소각이 **위로**); 왕비: **대수**(삼각형 흑발 가발) + **봉잠·떨잠** | 청 궁모(삭갓)에 붉은 술·**공작 깃(화령)**, 변발 | 익선관(금사 익선관) 또는 면류관(앞뒤 12류) | 관(冠)에 긴 꼬리, 메이지 이후 서양식 |
+| 용·보 문양 | 왕 **오조원룡보**(발톱 5개, 원형, 4개). 세자는 사조원룡보(발톱 4개), 세손은 삼조방룡보. 왕비는 오조원룡보 또는 봉황 흉배 | 온몸에 오조 금룡, 십이장문, 소매·깃까지 용문 | 큰 원형 용보(보자), 12장문 | 국화 문장, 봉황 문양 |
+| 대례복 | 왕비 **적의**: 조선 후기 대홍색 → 대한제국기 **심청색**, 꿩(적) 무늬 51개(후기) 또는 9등, 하피·폐슬·대대·후수 함께 | 청 황후 조복·길복, 만주식 깃, 황색·청색 용포 | 황후 적의·대삼, 칠적관 | 십이단의(十二単), 후궁·왕비는 다층 기모노 |
+| 어좌·배경 | **어좌 + 일월오봉도**(해 오른쪽·달 왼쪽, 5봉우리, 두 폭포, 적송 4그루, 물결) + **보개(닫집)**; 회색 기와, 전돌 바닥 | 자금성 태화전, **황금 유약 기와**, 금빛 용 옥좌, 붉은 기둥 바다, 궁등 바다 | 자금성(황금 기와), 붉은 궁벽 | 다다미·금병풍, 천황의 옥좌는 메이지 이후 서양식 |
+| 절대 넣지 말 것 | — | 변발·대금깃·화령·말굽소매·황색 용포 | 면류관 12류·12장문 황포 | 속대·관(冠)·국화 문장·사무라이 |
+
+> 출처 메모: 곤룡포의 대홍색·오조원룡보·세자 사조원룡보·익선관 형태·옥대·흑화, 적의의 심청색·꿩무늬·하피·폐슬·대대·대수·떨잠,
+> 일월오봉도의 해(오른쪽)·달(왼쪽)·5봉우리·두 폭포·적송 4그루·물결 구성은 `SOURCES.md`에 적은 한국민족문화대백과사전·한국민속대백과사전·
+> 우리역사넷·국가유산청 자료에서 요약했다. 원문 문장은 옮기지 않았다.
+
 ---
 
 ## 2. POSITIVE ANCHOR — 구조 고정 문구 (그대로 복붙)
@@ -67,6 +86,18 @@ Authentic Korean Joseon palace architecture: grey-charcoal unglazed giwa roof ti
 정통 조선 궁궐: 회색~먹색 기와, 완만한 곡선 처마, 회반죽 양성 마루, 청록·주사 절제 단청, 화강암 기단, 박석 마당, 한지 창호 격자. 노란 유약 기와, 붉은 궁벽 바다, 일본 천수각, 주홍 도리이는 넣지 않는다.
 ```
 
+### 2-E. 조선 왕 (홍룡포·익선관·어좌·일월오봉도) — English
+
+```
+Korean Joseon king (not a Chinese emperor): deep crimson round-collared gonryongpo robe with four circular gold-embroidered five-clawed dragon badges on the chest, back and both shoulders, a carved jade belt (okdae), a black two-tiered ikseongwan cap with upright wing-like rear tabs, black leather ankle boots (mokhwa); seated on a carved wooden eojwa throne on a lotus-carved dais beneath a gilded dragon canopy (bogae), directly in front of a large Irworobongdo — red sun on the right, white full moon on the left, five blue-green mountain peaks with the tallest in the centre, two waterfalls, four red-trunked pines, stylized waves with white foam; grey-charcoal unglazed giwa roof; no yellow robe, no mandarin collar, no queue, no Qing hat with feather, no Forbidden City.
+```
+
+### 2-F. 조선 왕비 (적의·대수·금박 당의) — English
+
+```
+Korean Joseon queen: deep indigo (or late-Joseon crimson) jeogui ceremonial robe densely woven with round pheasant medallions, four round gold-embroidered five-clawed dragon badges on chest, back and shoulders, a red-trimmed rectangular pyeseul apron panel, a long silk daedae sash with jade pendants and a back tassel (husu), an embroidered hapi stole with a gold pendant over the shoulders, a tall triangular black daesu wig widening to the shoulders with two white jade phoenix hairpins at both sides and jade butterfly tteoljam ornaments at the centre front; for daily court wear a green geumbak dangui with white dongjeong, gold-foil auspicious motifs and dragon badges; no Chinese phoenix crown, no hanging bead crown, no hanfu, no kimono.
+```
+
 ---
 
 ## 3. NEGATIVE GLOBAL — 한복 혼동 방지 (복붙용)
@@ -92,8 +123,19 @@ kimono, yukata, furisode, wide obi sash, obi bow at the back, straight tubular k
 | 족두리·화관·첩지·비녀 | `geisha kanzashi, Chinese phoenix crown, tall crown with hanging beads, western tiara` |
 | 꽃신·태사혜·버선 | `geta, zori, tabi socks with split toe, Chinese lotus shoes, bound feet, high heels` |
 | 부채 | `Japanese sensu, Chinese silk fan with long tassel, feather fan` |
+| 곤룡포·익선관 (왕) | `yellow dragon robe, mandarin collar, braided queue, Qing hat with peacock feather, horse-hoof cuffs, Ming crown with hanging beads, twelve-emblem robe, Japanese sokutai, kanmuri` |
+| 적의·대수 (왕비) | `Chinese phoenix crown with dangling beads, Ming empress dragon robe, hanfu, qixiong ruqun, kimono, uchikake, wide obi, junihitoe, western tiara, veil` |
+| 왕비 금박 당의 | `hanfu, kimono, wide obi, qun kwa, Chinese empress robe, phoenix crown with long tassels, western gown` |
+| 어보·어책 | `Chinese imperial jade seal with dragon, Western wax seal, rubber stamp, Japanese hanko, English text` |
+| 왕실 가마(연) | `Chinese sedan chair, Japanese norimono, kago, western royal carriage, wheels, yellow glazed roof, red lanterns everywhere` |
 
-### 3-C. 시드·프롬프트에 "否定"을 자연어로 넣는 모델용 문장
+### 3-C. NEGATIVE — 왕·왕비 혼동 방지 (한 줄 복붙용)
+
+```
+yellow dragon robe, yellow imperial robe, Qing dynasty dragon robe, mandarin collar, braided queue hairstyle, shaved forehead, Qing court hat with peacock feather, horse-hoof cuffs, Ming emperor crown with hanging beads, Ming yellow dragon robe, twelve-emblem imperial robe, Japanese sokutai, kanmuri, eboshi, samurai topknot, Japanese imperial chrysanthemum crest, Chinese phoenix crown with dangling beads, Ming empress crown, geisha kanzashi, hanfu, qixiong ruqun, kimono, uchikake, wide obi, junihitoe, western tiara, Forbidden City golden throne hall, Chinese dragon screen with flaming pearl, red lantern arrays, golden yellow glazed roof, text, watermark, extra fingers, deformed hands
+```
+
+### 3-D. 시드·프롬프트에 "否定"을 자연어로 넣는 모델용 문장
 
 ```
 Avoid any Japanese kimono elements (wide obi, geta, straight tubular silhouette) and any Chinese hanfu elements (long trailing ribbons, high chest-tied skirt, floor-sweeping crossed robe). Keep the Korean hanbok structure: short jeogori, white dongjeong, long goreum, full chima, low chignon with binyeo.
@@ -133,6 +175,16 @@ Forbidden City, Chinese imperial palace, yellow glazed tile roof, golden roof, b
 | 한옥 안채·사랑채 | `Japanese house, engawa, shoji and tatami, Chinese siheyuan, air conditioner, modern furniture` |
 | 한옥 마당 | `Japanese zen rock garden, raked white gravel, lawn, brick pavement, cars` |
 | 기와 담장·꽃담 | `Forbidden City red wall, yellow glazed wall top, white plastered castle wall, concrete wall, graffiti` |
+| 근정전·인정전 어좌·일월오봉도 | `Forbidden City interior, Chinese throne hall, golden dragon throne with yellow silk, Ming emperor throne, Qing court, Japanese throne room, chrysanthemum throne, red lanterns, people` |
+| 교태전·대조전 왕비 침전 | `Forbidden City interior, Chinese palace bedroom, Japanese tatami, shoji screen, futon, chandelier, baroque furniture, western bed, red lanterns, people` |
+
+### 4-E. 어좌·일월오봉도 앵커 (조선 정전 안)
+
+- **하지 말 것**: 자금성 태화전식 **황금 유약 기와**·금빛 옥좌·붉은 기둥 바다·궁등(홍등) 바다, 용이 여의주를 무는 **중국식 용 병풍**, 일본 천황의 국화 옥좌, 서양 왕좌.
+- **대신 고정할 것**: **어좌**는 연화대좌·난간·보계가 딸린 높은 단상 위 나무 의자(금빛 용 무늬). 바로 뒤 **일월오봉도**: 가장 큰 중앙 봉우리 + 좌우에 작은 봉우리 둘씩, **해는 오른쪽(붉은 원), 달은 왼쪽(흰 원)**, 봉우리 사이의 **두 폭포**, 좌우 구석 바위 위 **적송 네 그루**, 아래를 가로지르는 **비늘 모양 물결과 흰 물거품**. 머리 위 **보개(닫집)**: 다출목 공포, 중앙의 **쌍룡과 여의보주**. 바닥은 전돌, 기둥은 석간주 둥근 나무기둥, 처마는 회색 기와.
+- 네거티브: `Forbidden City interior, Chinese throne hall, golden dragon throne with yellow silk, Ming emperor throne, red lanterns, Japanese throne room, chrysanthemum throne, western royal throne, people`
+- **순서 기억**: 해(붉음)는 화면 **오른쪽**, 달(흰색)은 화면 **왼쪽**. 뒤바뀌면 일월오봉도로 보지 않는다.
+- **검수 주의**: 근정전은 어좌 뒤 벽체 **전체**에 일월오봉도가 그려져 있고, 인정전은 지금 상단 4폭 일월오봉도 + 하단 사령도(용·거북·봉황·기린) 장식판 구조다. 16~19세기 정전 분위기를 원하면 근정전형(벽 전체)을 쓰면 안전하다.
 
 ---
 
@@ -160,3 +212,16 @@ Forbidden City, Chinese imperial palace, yellow glazed tile roof, golden roof, b
 
 7점 중 5점 미만이면 네거티브를 늘려 **1회 재생성**한다. 재생성 때는 positive anchor를 맨 앞으로 옮기고,
 `(Korean hanbok construction:1.2)`처럼 가중치를 주면 안정적이다.
+
+### 6-B. 왕·왕비·어좌 자가 검수 체크리스트 (v0.2 추가 · 7점)
+
+- [ ] **포 색**: 왕의 곤룡포가 **대홍색(붉은색)** 인가? (노란색이면 청·명 황제 또는 대한제국 황제로 튄 것)
+- [ ] **용보**: 가슴·등·양어깨 **원형 금사 용보 4개**, 발톱이 **5개**인가? (가슴에 네모 흉배 1개뿐이면 관리나 청 관리복)
+- [ ] **익선관**: 모체가 **2단**이고 뒤의 **양 각이 위로** 솟았는가? (옆으로 뻗은 날개는 사모, 공작 깃·홍색 술은 청 궁모)
+- [ ] **목·머리**: 둥근 깃에 흰 안깃이 살짝 보이고 **변발·삭발이 없는가**? (변발·대금깃이면 청)
+- [ ] **일월오봉도**: **해(오른쪽)·달(왼쪽)**, **5봉우리**, **폭포 2개**, **적송 4그루**, 아래 물결이 보이는가? (해·달이 뒤바뀌거나 용·구름 병풍이면 탈락)
+- [ ] **어좌·보개**: 연화대좌·난간 위 어좌 + 머리 위 닫집(보개)에 쌍룡이 있는가?
+- [ ] **왕비**: **심청색(또는 대홍색) 적의 + 꿩무늬 + 오조원룡보 + 하피 + 폐슬·대대**, 머리는 **삼각형 흑발 대수 + 봉잠·떨잠**인가? (봉황 날개가 달린 중국 봉관, 가느다란 기모노 오비, 후리소데 소매면 탈락)
+
+왕·왕비 7점도 5점 미만이면 네거티브를 늘려 1회 재생성한다. "crimson robe, not yellow"와 "red sun on the right, white moon on the left"를
+문장 맨 앞에 두면 안정적이다.

@@ -30,6 +30,13 @@ FORBIDDEN_PATTERNS = [
     r"\+82[-\s]?10",
     r"[A-Za-z0-9._%+-]+@(?:gmail|naver|nate|daum|kakao)\.com",
     r"\d{6}-[1-4]\d{6}",
+    # personal legal / real-name tokens and internal tooling names (v0.2 privacy sweep)
+    r"혜순",
+    r"목연서",
+    r"(?i)\bpickle\b",
+    r"후추",
+    r"handoffs?/",
+    r"\(주\)\s?온셀텍",
 ]
 
 def is_empty(v):

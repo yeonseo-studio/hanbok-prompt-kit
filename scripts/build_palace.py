@@ -33,7 +33,19 @@ P = {
     "ency_dancheong": "https://encykorea.aks.ac.kr/Article/E0013680",
     "folk_dancheong": "https://folkency.nfm.go.kr/topic/detail/11901",
     "koreana_dancheong": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1115&nttSn=125665",
-    "ency_anchae": "https://encykorea.aks.ac.kr/Article/E0071924"
+    "ency_anchae": "https://encykorea.aks.ac.kr/Article/E0071924",
+    # ---- v0.2 royal court interior additions (verified 2026-12-26; fact summaries only) ----
+    "ency_irworobongdo": "https://encykorea.aks.ac.kr/Article/E0047296",
+    "sillokwiki_obongsan": "https://dh.aks.ac.kr/sillokwiki/index.php/%EC%98%A4%EB%B4%89%EC%82%B0%EB%B3%91%ED%92%8D(%E4%BA%94%E5%B3%B0%E5%B1%B1%E5%B1%8F%E9%A2%A8)",
+    "sillokwiki_obongdo": "http://dh.aks.ac.kr/sillokwiki/index.php/%EC%98%A4%EB%B4%89%EB%8F%84(%E4%BA%94%E5%B3%B0%E5%9C%96)",
+    "museum_eojwa": "https://www.museum.go.kr/MUSEUM/contents/M0201040300.do?relicId=16224&schM=view&showHallId=759",
+    "khs_dangga": "https://www.khs.go.kr/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_1008&ctgryLrcls=&ctgryMdcls=&ctgrySmcls=&mn=NS_01_09_01&ntcEndDt=&ntcStartDt=&nttId=88222&pageUnit=10&searchCnd=",
+    "palaceguide_eojwa": "https://palaceguide.or.kr/19/?bmode=view&idx=127339436",
+    "kculture_dangga": "https://www.kculture.or.kr/brd/board/401/L/menu/446?brdType=L&recordCnt=10&searchField=&searchText=&thisPage=14",
+    "ency_gyotaejeon": "https://encykorea.aks.ac.kr/Article/E0002440",
+    "ency_daejojeon": "https://encykorea.aks.ac.kr/Article/E0055382",
+    "ency_amisan": "https://encykorea.aks.ac.kr/Article/E0002447",
+    "khs_amisan": "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=1121108110000&ctptUid=13898859671268200463"
 }
 
 GLOBAL = {
@@ -579,10 +591,169 @@ spaces.append(space(
     sources=[P["ency_dam"]]
 ))
 
+spaces.append(space(
+    id="geunjeongjeon_eojwa_irworobongdo",
+    name_ko="근정전 어좌·일월오봉도 (당가)",
+    name_en="Geunjeongjeon Throne and Irworobongdo (Royal Throne Hall Interior)",
+    romanization="Geunjeongjeon eojwa · Irworobongdo",
+    category="palace_interior",
+    location="서울 종로구 경복궁 근정전 내부 북쪽 중앙",
+    era="1395년 창건, 1867년 중건(현존 의장)",
+    designation="국보 제223호(근정전)",
+    context="근정전 안 북쪽 중앙에 보좌를 마련하고 그 위에 어좌를 설치한 자리. 어좌 뒤에는 일월오봉도가 그려진 큰 장지를 세우고 위에는 보개(당가)를 단다.",
+    architecture_dna={
+        "eojwa": "북쪽 중앙칸 안두리기둥 사이의 보좌 위에 놓인 나무 의자. 등받이와 팔걸이에 용을 금으로 그리고, 높은 단상 위에 있다.",
+        "podae": "복련·앙련을 새긴 연화대좌 받침에 3단 궁판, 계자각 난간을 두르고 난간에 귀면·풍혈을 새겼다. 앞과 좌우에 오르는 계단(보계)이 있다.",
+        "irworobongdo": "어좌 뒤 화면 전체에 그린 대형 일월오봉도. 가장 큰 중앙 봉우리 좌우에 작은 봉우리 둘씩, 오른쪽에 붉은 해, 왼쪽에 흰 달, 양쪽 봉우리 사이에서 떨어지는 두 폭포, 양쪽 구석 바위 위에 대칭으로 선 적송 네 그루, 아래를 가로지르는 비늘 모양 물결과 흰 물거품. 청·백·적·녹·금색의 진채. 화면 아래 중앙에는 양쪽으로 열리는 작은 문이 있다.",
+        "bogae": "어좌 위 천장의 닫집. 다출목 작은 공포로 짜 올린 말각천장 형식으로 중앙에 쌍룡과 여의보주를 조각했고, 운궁·머름·풍련·허주로 짜여 있다.",
+        "interior": "전돌 바닥, 둥근 나무기둥, 솟을빗살 분합문, 우물천장. 어좌 뒤 작은 문과 좌탑 뒤 계단으로 정전 북쪽 문에 닿는다.",
+        "light": "어둑한 전각 안, 창호 사이로 드는 은은한 빛과 어좌·보개의 금빛, 향로의 옅은 연기."
+    },
+    signature_details=[
+        "carved wooden throne with gold dragon motifs on a raised lotus-carved platform with balustrade and steps",
+        "large Irworobongdo filling the wall behind the throne: red sun at right, white moon at left, five blue-green peaks, two waterfalls, four red pines, stylized waves with white foam",
+        "gilded datjip canopy (bogae) above the throne with dense bracket sets and twin gold dragons around a flaming pearl",
+        "dark red-brown round timber columns, coffered ceiling in restrained teal-green and cinnabar dancheong",
+        "paper lattice doors letting in soft warm light, dark brick floor, thin incense smoke"
+    ],
+    color_palette=["금빛 어좌·보개", "일월오봉도 청록·진홍·백·흑·금", "석간주 기둥", "청록·주사 단청", "전돌 회색"],
+    prompt_block_en=(
+        "Interior of Geunjeongjeon throne hall in Gyeongbokgung Palace, Seoul, Joseon dynasty: at the center back, a carved wooden "
+        "royal throne (eojwa) with gold dragon motifs on a raised lotus-carved platform with a balustrade and steps; behind it, "
+        "filling the wall, a large Irworobongdo screen — five blue-green mountain peaks with the tallest in the center, a red sun in the "
+        "sky on the right, a white full moon on the left, two white waterfalls falling between the side peaks, four red-trunked pine trees "
+        "on rocks at both corners, and stylized blue-green ocean waves with white foam across the bottom; above the throne a gilded "
+        "datjip canopy (bogae) with intricate bracket sets and twin gold dragons around a flaming pearl; dark red-brown round timber "
+        "columns, a coffered ceiling painted in restrained teal-green and cinnabar dancheong, tall paper lattice doors on the sides "
+        "letting in soft warm light; dark polished brick floor, a bronze incense burner with thin smoke, dim solemn atmosphere, "
+        "symmetric straight-on composition, 35mm lens, photorealistic; no Chinese throne hall, no yellow roof, no red lanterns, "
+        "no people, no text, no watermark."
+    ),
+    negative_keywords=[
+        "Chinese throne hall", "Forbidden City interior", "golden dragon throne with yellow silk", "Ming emperor throne",
+        "Qing court", "Chinese dragon screen with round pearl", "red lanterns", "Japanese throne room", "chrysanthemum throne",
+        "western royal throne", "people", "tourists", "modern lighting", "text", "watermark"
+    ],
+    facts=[
+        "근정전 내부 북쪽 중앙칸에 보좌를 두고 그 위에 어좌를 설치했다.",
+        "어좌 뒤에는 일월오악병풍(일월오봉도)을 배경으로 두었고, 네 개의 용 머리를 조각한 삼절병도 세웠다.",
+        "근정전 어좌 위에는 다출목 공포로 짠 말각천장 형식의 보개가 있고 중앙에 쌍룡과 여의보주를 조각했다.",
+        "근정전 어좌 뒤 벽체 전체에 일월오봉도가 그려져 있고 화면 아래 중앙에는 양쪽으로 열리는 문이 있어 북쪽 문으로 통한다.",
+        "일월오봉도는 중앙의 큰 봉우리 좌우에 두 봉우리씩, 오른쪽에 해·왼쪽에 달, 양쪽의 두 폭포, 좌우 대칭인 적송 네 그루, 아래의 물결무늬로 이루어진다."
+    ],
+    sources=[
+        P["khs_geunjeong"], P["ency_geunjeong"], P["ency_irworobongdo"], P["sillokwiki_obongsan"],
+        P["museum_eojwa"], P["khs_dangga"], P["palaceguide_eojwa"], P["kculture_dangga"]
+    ]
+))
+
+spaces.append(space(
+    id="injeongjeon_eojwa_irworobongdo",
+    name_ko="창덕궁 인정전 어좌·일월오봉도",
+    name_en="Injeongjeon Throne and Irworobongdo, Changdeokgung Palace",
+    romanization="Changdeokgung Injeongjeon eojwa · Irworobongdo",
+    category="palace_interior",
+    location="서울 종로구 창덕궁 인정전 내부 북쪽 중앙",
+    era="1405년 창건, 1610년 중건, 1804년 재건(현존 당가)",
+    designation="국보 제225호(창덕궁 인정전)",
+    context="창덕궁 정전 인정전의 어좌 자리. 1803~1804년 인정전을 지을 때 당가를 함께 갖추었고, 지금은 상단 4폭 일월오봉도와 하단 사령도 장식판이 설치되어 있다.",
+    architecture_dna={
+        "throne": "높은 좌탑 위 어좌, 주칠 기둥과 금빛 당가 구조물.",
+        "irworobongdo": "지금의 당가에는 화면을 위아래로 나누어 상단에 4폭 일월오봉도가, 하단에 용·거북·봉황·기린을 그린 사령도 장식판이 있다. 1805년 『인정전영건도감의궤』 도설과 1902년경 사진에는 화면 전체에 일월오봉도가 그려져 있었다.",
+        "change": "1908년 일제가 알현소로 고치면서 좌탑을 철거하고 마루·전등·난로·커튼을 들였고, 1964년 수리로 지금 모습이 되었다.",
+        "hall": "전돌 바닥, 둥근 기둥, 처마 아래 절제된 청록·주사 단청, 겹처마의 어둑한 내부.",
+        "atmosphere": "낮은 단상, 어좌 위의 보개, 은은한 빛, 정갈한 여백."
+    },
+    signature_details=[
+        "carved wooden throne with gold dragon motifs on a low dais beneath a gilded canopy (datjip)",
+        "Irworobongdo screen behind the throne: red sun at right, white moon at left, five blue-green peaks, two waterfalls, four red pines, stylized waves",
+        "lower panel painted with four auspicious creatures — dragon, tortoise, phoenix and qilin",
+        "dark red-brown timber columns, restrained teal-green and cinnabar dancheong, paper lattice doors",
+        "dim cool morning light through the doors, quiet solemn mood"
+    ],
+    color_palette=["금빛 어좌·보개", "일월오봉도 청록·진홍·백·금", "주칠 기둥", "청록·주사 단청", "전돌 회색"],
+    prompt_block_en=(
+        "Interior of Injeongjeon throne hall in Changdeokgung Palace, Seoul, Joseon dynasty: at the center back a carved wooden royal "
+        "throne with gold dragon motifs on a low dais beneath a gilded datjip canopy with dense bracket sets and twin dragons; "
+        "behind it an Irworobongdo screen — a red sun on the right, a white moon on the left, five blue-green mountain peaks with "
+        "the tallest in the center, two waterfalls, four red-trunked pines on rocks and stylized waves with white foam — painted in "
+        "deep blue-green, red and gold; at the foot of the throne a lower decorative panel with four auspicious creatures, a dragon, "
+        "tortoise, phoenix and qilin; dark red-brown timber columns, restrained teal-green and cinnabar dancheong, tall hanji-paper "
+        "lattice doors; dim cool morning light filtering through the doors, quiet solemn atmosphere, symmetric composition, 35mm lens, "
+        "photorealistic; no Chinese palace, no yellow glazed roof, no Forbidden City, no Japanese shogun hall, no people, no text, no watermark."
+    ),
+    negative_keywords=[
+        "Chinese palace interior", "Forbidden City", "yellow glazed roof", "golden Chinese throne", "Ming court",
+        "Qing court", "red lanterns", "Japanese shogun hall", "tatami", "western chandelier", "people", "tourists",
+        "text", "watermark"
+    ],
+    facts=[
+        "인정전은 1803년(순조 3)부터 1804년에 걸쳐 다시 지었고, 1805년 『인정전영건도감의궤』에 당가 도설이 실려 있다.",
+        "인정전 당가는 1908년 일제가 알현소로 개조하면서 좌탑이 철거되고 마루·전등·난로·커튼이 설치되었다.",
+        "1964년 수리 뒤 지금의 인정전 당가에는 상단에 4폭 일월오봉도가, 하단에 용·거북·봉황·기린을 그린 사령도 장식판이 놓여 있다.",
+        "정전의 어좌 뒤에는 일월오봉도를 세우고 위에는 보개를 달아 왕권을 상징했다."
+    ],
+    sources=[
+        P["ency_changdeok"], P["royal_changdeok"], P["khs_dangga"], P["ency_irworobongdo"],
+        P["sillokwiki_obongdo"], P["palaceguide_eojwa"]
+    ]
+))
+
+spaces.append(space(
+    id="gyotaejeon_daejojeon_queen_hall",
+    name_ko="교태전·대조전 왕비 침전 내부 (중궁전)",
+    name_en="Gyotaejeon / Daejojeon Queen's Quarters Interior (Junggungjeon)",
+    romanization="Gyotaejeon · Daejojeon",
+    category="palace_interior",
+    location="경복궁 교태전 터(원 건물)·창덕궁 대조전",
+    era="조선 후기 중건(교태전 1888) → 창덕궁 대조전 이건(1919~1920)",
+    designation="창덕궁 대조전 — 보물 제816호 / 경복궁 아미산 굴뚝 — 보물 제811호",
+    context="왕비가 거처하고 내명부를 이끌던 중궁전. 경복궁 교태전의 부재로 1920년 창덕궁 대조전을 다시 지어 오늘에 전한다.",
+    architecture_dna={
+        "plan": "대조전은 정면 9칸·측면 4칸의 2익공 팔작지붕 건물. 가운데 앞면 3칸·옆면 2칸을 통간 거실로 하고 동서에 각각 2칸 침실을 두었다.",
+        "floor": "거실은 마루, 침실과 작은방은 온돌. 방 천장은 낮은 종이반자, 거실은 우물천장.",
+        "doors": "거실과 침실 사이 8짝 불발기문, 창호지 바른 나무 격자문, 봉황문 장식.",
+        "roof": "대조전 지붕에는 용마루를 두지 않고 내림마루·추녀마루에만 양성하고 용두·잡상을 늘어놓았다.",
+        "decor": "거실 동쪽에 봉황도, 서쪽에 군학도(1920년 김은호 등), 왕비 침실 침대, 온돌방, 비단 보료와 병풍.",
+        "sunlight": "한지 문으로 드는 부드러운 겨울 볕, 마루의 윤기, 차분한 목조색.",
+        "garden": "뒤뜰 화계(아미산)와 십장생·사군자 무늬 육각 굴뚝 4기(보물)가 이어진다."
+    },
+    signature_details=[
+        "warm wooden-floor central hall (daecheong) of the queen's quarters with polished floor beams",
+        "white hanji-paper lattice doors and eight-panel folding doors with phoenix motifs",
+        "heated ondol room with folded silk cushions and bolsters in crimson and indigo, a modest painted folding screen",
+        "restrained teal-green and cinnabar dancheong on the bracket beams, deep-brown timber columns",
+        "low paper ceiling, small brass brazier, lacquer box, soft winter sunlight through the paper lattice"
+    ],
+    color_palette=["한지 미색", "목재 갈색", "다홍·쪽빛 비단 보료", "청록·주사 단청", "온돌방 황토빛"],
+    prompt_block_en=(
+        "Interior of a Joseon queen's quarters (junggungjeon, Gyotaejeon-Daejojeon style): a warm wooden-floored central hall "
+        "(daecheong) with thick polished floor beams, white hanji-paper lattice doors and eight-panel folding doors with phoenix motifs, "
+        "a low paper ceiling in the inner chamber, a heated ondol room with folded silk cushions and bolsters in crimson and indigo, "
+        "a modest painted folding screen with peonies and phoenixes, a small brass brazier, a lacquer box; restrained teal-green and "
+        "cinnabar dancheong on the bracket beams, deep-brown timber columns; soft winter sunlight filtering through the paper lattice; "
+        "no people, no Chinese palace interior, no yellow glazed roof, no Japanese tatami or shoji, no futon, no chandelier, "
+        "no western furniture, no text, no watermark."
+    ),
+    negative_keywords=[
+        "Forbidden City interior", "Chinese palace bedroom", "yellow glazed roof", "golden dragon throne", "Japanese tatami",
+        "shoji screen", "engawa", "futon", "chandelier", "baroque furniture", "red lanterns", "western bed", "people",
+        "tourists", "text", "watermark"
+    ],
+    facts=[
+        "교태전은 1395년(태조 4) 창건 때는 없었고 1443년(세종 25)에 증축 기록이 있으며, 1888년에 재건되었다가 1920년 창덕궁 대조전을 지을 재목으로 헐렸다.",
+        "대조전은 창덕궁 내전의 으뜸 건물로 정면 9칸·측면 4칸의 2익공 팔작지붕이며, 1917년 불탄 뒤 1919년에 경복궁 교태전을 옮겨 재건되었다.",
+        "대조전은 지붕에 용마루를 두지 않았고, 가운데 거실의 동서에 왕과 왕비의 침실을 두었다.",
+        "거실과 침실 사이에는 8짝 불발기문이 있고 동쪽에 봉황도, 서쪽에 군학도를 걸었다.",
+        "교태전 뒤뜰 아미산에는 십장생·사군자 무늬 육각 굴뚝 4기가 남아 있다(보물 제811호)."
+    ],
+    sources=[P["ency_gyotaejeon"], P["ency_daejojeon"], P["ency_amisan"], P["khs_amisan"], P["ency_changdeok"]]
+))
+
 doc = {
     "meta": {
         "name": "hanbok-prompt-kit — palace-backgrounds",
-        "version": "0.1.0",
+        "version": "0.2.0",
         "language": ["ko", "en"],
         "updated": "2026-12-26",
         "author": "yeonseo (연서AI스튜디오)",
@@ -590,7 +761,9 @@ doc = {
         "license": "MIT",
         "description": (
             "Joseon palace and hanok background modules for AI image and video prompts. "
-            "11 verified spaces: 3 Gyeongbokgung, 2 Changdeokgung, 1 Deoksugung, 1 Suwon Hwaseong, 4 hanok spaces."
+            "14 verified spaces: 3 Gyeongbokgung, 2 Changdeokgung, 1 Deoksugung, 1 Suwon Hwaseong, 4 hanok spaces, "
+            "plus 3 royal court interiors (Geunjeongjeon throne with Irworobongdo, Injeongjeon throne with Irworobongdo, "
+            "Gyotaejeon-Daejojeon queen's quarters)."
         ),
         "count": len(spaces),
         "schema": {
@@ -598,7 +771,7 @@ doc = {
             "name_ko": "Korean name",
             "name_en": "English name",
             "romanization": "Romanization",
-            "category": "palace_hall | palace_pavilion | palace_garden | modern_palace | fortress | hanok",
+            "category": "palace_hall | palace_pavilion | palace_garden | modern_palace | fortress | hanok | palace_interior",
             "location": "location",
             "era": "construction / period",
             "designation": "heritage designation if any",
