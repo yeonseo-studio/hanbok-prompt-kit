@@ -10,6 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+from v03_palace_spaces import SPACES as V03_SPACES  # noqa: E402  (v0.3 additions)
+
 P = {
     "khs_geunjeong": "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=1111102230000&ctptUid=13898859666526200071",
     "ency_geunjeong": "https://encykorea.aks.ac.kr/Article/E0002442",
@@ -750,20 +752,24 @@ spaces.append(space(
     sources=[P["ency_gyotaejeon"], P["ency_daejojeon"], P["ency_amisan"], P["khs_amisan"], P["ency_changdeok"]]
 ))
 
+spaces.extend(V03_SPACES)  # v0.3: local government hall, market/jumak, Jeju doldam, academy, five palaces and Jongmyo
+
 doc = {
     "meta": {
         "name": "hanbok-prompt-kit — palace-backgrounds",
-        "version": "0.2.0",
+        "version": "0.3.0",
         "language": ["ko", "en"],
         "updated": "2026-12-26",
         "author": "yeonseo (연서AI스튜디오)",
         "handle": "@mokhyesoon",
         "license": "MIT",
         "description": (
-            "Joseon palace and hanok background modules for AI image and video prompts. "
-            "14 verified spaces: 3 Gyeongbokgung, 2 Changdeokgung, 1 Deoksugung, 1 Suwon Hwaseong, 4 hanok spaces, "
-            "plus 3 royal court interiors (Geunjeongjeon throne with Irworobongdo, Injeongjeon throne with Irworobongdo, "
-            "Gyotaejeon-Daejojeon queen's quarters)."
+            "Joseon palace, shrine and everyday place background modules for AI image and video prompts. "
+            "25 verified spaces: Gyeongbokgung (Geunjeongjeon, Gyeonghoeru, Hyangwonjeong, Gwanghwamun, Amisan chimneys, "
+            "throne and Irworobongdo), Changdeokgung (Injeongjeon, Huwon, throne and Irworobongdo, queen's quarters), "
+            "Changgyeonggung (Myeongjeongjeon, Chundangji), Deoksugung (Seokjojeon, Junghwajeon), Gyeonghuigung "
+            "(Sungjeongjeon), Suwon Hwaseong (Banghwasuryujeong), Jongmyo Jeongjeon, 4 hanok spaces, plus local "
+            "dongheon, market/jumak street, Jeju doldam-choga and seowon-hyanggyo."
         ),
         "count": len(spaces),
         "schema": {
@@ -771,7 +777,7 @@ doc = {
             "name_ko": "Korean name",
             "name_en": "English name",
             "romanization": "Romanization",
-            "category": "palace_hall | palace_pavilion | palace_garden | modern_palace | fortress | hanok | palace_interior",
+            "category": "palace_hall | palace_pavilion | palace_garden | palace_gate | palace_interior | modern_palace | fortress | hanok | royal_shrine | local_government | market | island_village | academy",
             "location": "location",
             "era": "construction / period",
             "designation": "heritage designation if any",

@@ -3,7 +3,7 @@
 AI 이미지·영상 모델은 "한국 전통 의상", "동양 궁궐" 같은 넓은 단어만 주면 훈련 데이터에서 더 흔한
 **일본 기모노/사무라이**나 **중국 한푸/자금성** 쪽으로 끌려가기 쉽다.
 이 문서는 **한복(Hanbok)** 과 **조선 궁궐·한옥(Joseon palace & hanok)** 을 다른 나라 복식·건축과
-분리해 고정하는 복사·붙여넣기용 앵커와 네거티브 모음이다. (v0.2 · 2026-12-26 · **조선 왕·왕비·어좌·일월오봉도 비교 추가**)
+분리해 고정하는 복사·붙여넣기용 앵커와 네거티브 모음이다. (v0.3 · 2026-12-26 · **군관·포졸·내관·사또·제주 돌담·소품·겨울모자 혼동 방지 추가**)
 
 > 사용 순서: ① 대상 항목의 `prompt_block_en` (data/catalog.json) + ② 배경 `prompt_block_en` (data/palace-backgrounds.json)
 > → ③ 아래 **POSITIVE ANCHOR** 를 덧붙임 → ④ 아래 **NEGATIVE GLOBAL** 을 모델의 네거티브 칸/`--no`/Avoid 문장에 넣음.
@@ -56,6 +56,52 @@ AI는 "Korean king"만 주면 **청나라 황제(명황색 용포·변발·화�
 > 출처 메모: 곤룡포의 대홍색·오조원룡보·세자 사조원룡보·익선관 형태·옥대·흑화, 적의의 심청색·꿩무늬·하피·폐슬·대대·대수·떨잠,
 > 일월오봉도의 해(오른쪽)·달(왼쪽)·5봉우리·두 폭포·적송 4그루·물결 구성은 `SOURCES.md`에 적은 한국민족문화대백과사전·한국민속대백과사전·
 > 우리역사넷·국가유산청 자료에서 요약했다. 원문 문장은 옮기지 않았다.
+
+### 1-D. v0.3 군관·포졸 vs 사무라이·아시가루 vs 명·청 군인
+
+| 구분 | **조선 구군복 무관** | **조선 포졸·군뢰** | 일본 사무라이·아시가루 | 명·청 군인 |
+|---|---|---|---|---|
+| 관모 | **전립**: 넓고 올라간 챙의 흑모毡, 꼭지에 **공작 깃(공작미)·삭모·호박 구슬**, 붉은 술 | **벙거지(주전립)**: 붉은 천·남색 안감 반달형, 앞에 '용(勇)'자, 청전우 | 가부토(투구)·진갓사(삿갓)·전립 유사 모자 | 청: 삭갑(윤곽 모자)·영립(술 총 달린 갓) / 명: 철모·쇠갑 |
+| 상의 | 소매 **좁은** 동다리 위에 **소매 없는 전복**(둥근 깃·옆트임) | 좁은 소매 옷 위에 **더그레(호의)**, 5방색 | 갑옷(도우마루·구소쿠), 하오리·소반 | 면갑·포갑, 청: 대금깃·말굽소매·용포 |
+| 허리 | 긴 남색 **전대** | 남색 무명 전대 (너비 10cm·길이 3m) | 넓은 하카마·오비 | 청: 변발·마름모 흉배 |
+| 무기 | **환도**(굽은 칼)·병부·동개·등채 | 주장·곤장·통부(포교 표찰) | 카타나·창·사시모노(등의 깃발) | 대도·창·활 |
+| 신발 | 흑목화(가죽 장화) | 흰 행전 + **미투리**(삼신) | 게타·이족화·와라지 | 청: 부츠 / 명: 전투화 |
+| 절대 금지 | 사무라이 갑옷·가부토·카타나·아시가루·사시모노·유럽 가슴갑옷·청 삭갑·공작 깃 관모(청 궁모) | 사무라이·징갓사·중국 홍등·현대 경찰복 | — | — |
+
+> **한 줄 구별**: 전립 = **넓은 챙 + 공작 깃 + 전복(소매 없음)**, 사무라이 = **갑옷 + 가부토 + 카타나 + 하카마**. 청 궁모는 **공작 깃이 있어도 삭갑(원추형 관모)이고 변발·대금깃**이 특징이다.
+
+### 1-E. v0.3 내관·사또 vs 청 관리·환관 vs 명 관리
+
+| 구분 | **조선 내관(내시)** | **조선 사또(수령)** | 청 관리·환관 | 명 관리 |
+|---|---|---|---|---|
+| 상의 | 품계에 따른 **사모·단령**, 흑단령·흉배·품대 | 흑단령 + **학 흉배**(문관) + 품대 | 대금깃·말굽소매 장포, **네모 만다린 스퀘어** | 둥근 깃 단령, **네모 흉배(보자)** |
+| 관모 | **사모**(가로 날개 2개, 요즘 사극의 뿔 없는 사모는 연출) | 사모 | 삭갑(원추형)·량모, 변발 | 오사모(뒤로 긴 날개 2개)·익선관 |
+| 머리 | **수염 없음**(환관) | 짧은 수염 | **변발 + 삭발 없음** | 상투+망건, 엷은 수염 |
+| 색 | 녹색·쪽빛 단령(흉배 없는 일상) | 흑단령 | 청색·석청·황색 | 홍·청·녹 단령 |
+| 절대 금지 | 청 관리·변발·말굽소매·공작 깃 삭갑·명 환관 모자 | 청 만다린 스퀘어·삭갑·변발·황색 용포·명 오사모 | — | — |
+
+### 1-F. v0.3 제주 돌담·초가 vs 오키나와·일본 농가 vs 중국 농촌
+
+| 구분 | **제주 돌담·초가** | 오키나와(류큐) | 일본 농가(민카) | 중국 농촌 |
+|---|---|---|---|---|
+| 담 | **검은 다공질 현무암 막쌓기**, 돌 사이 구멍(퍼풍), 구불구불 | 회백색 석회암·붉은 기와, 구스쿠 석벽 | 판자·대나무 울타리, 흰 회벽·검은 판자 | 회색 벽돌·황토벽 |
+| 지붕 | **새(띠) 얹고 밧줄 그물(새줄)로 얽어맨 낮은 초가**, 리본·일본식 장식 없음 | **붉은 기와**, 시사(석사자) | 짙은 초가·기와, 겹지붕 | 회색 기와·초가 |
+| 배치 | **올레→안마당→안뒤**, 안거리·밖거리, **정낭**(나무 장대) 대문 | 히뉴(오두막)·후쿠기·시사 | 엔가와·쇼지·다다미 | 사합원·마당 |
+| 절대 금지 | 붉은 기와집·류큐 구스쿠·시사·일본 민카·다다미·콘크리트 블록 담 | — | — | — |
+
+### 1-G. v0.3 소품·겨울모자 혼동 방지
+
+| 소품·모자 | **조선(정답)** | 헷갈리는 것(네거티브) |
+|---|---|---|
+| 야간 조명 | **청사초롱**: 청사 몸통 + 홍사 상·하단, 대나무 손잡이, 촛불 | 중국 **붉은 원형 홍등**, 금 술, 일본 **초친(긴 원통 등)**, 등축제 |
+| 비 우산 | **지우산**: 기름 먹인 한지+대나무 살 40개, 황갈색, 무장식 | 일본 **와가사**(빽빽한 옻칠 살·술), 중국 유지 우산(탑 그림), 우산 |
+| 부채 | **합죽선**(대 껍질 살·흰 종이, 술 없음) / **태극선**(둥근 홍청 태극) | 일본 **센스**(옻칠 살·술), 중국 비단 부채·긴 술, 깃털 부채 |
+| 수호상 | **해태**(문 앞 한 쌍, 불을 물리침) | 중국 석사자·용, 신사 여우상 |
+| 담배 | **곰방대·장죽**(백통·대나무·호박) + 쌈지 | 서양 브라이어 파이프·시가·아편 파이프 |
+| 동전·신동 | **상평통보**(둥근 동전+네모 구멍, 4자) / **호패**(상아·각) / **마패**(원형 놋쇠) | 일본 몬·인로·넷스케, 중국 동전·옥패, 현대 카드·메달 |
+| 식기 | **소반 + 놋그릇**(밥그릇 덮개) | 중국 원탁·일본 칠기·스텐·플라스틱 |
+| 겨울모자 | **남바위(풍뎅이)·아얌·조바위·볼끼·풍차** | 청 모피 관모(삭갑), 우샨카, 비니, 후드, 스카프, 귀마개 |
+| 겨울 외투 | **솜저고리·누비저고리·솜치마·털배자·누비도포·솜두루마기** | 패딩 점퍼, 털코트, 모피 코트, 청 말굽소매 |
 
 ---
 
@@ -128,6 +174,32 @@ kimono, yukata, furisode, wide obi sash, obi bow at the back, straight tubular k
 | 왕비 금박 당의 | `hanfu, kimono, wide obi, qun kwa, Chinese empress robe, phoenix crown with long tassels, western gown` |
 | 어보·어책 | `Chinese imperial jade seal with dragon, Western wax seal, rubber stamp, Japanese hanko, English text` |
 | 왕실 가마(연) | `Chinese sedan chair, Japanese norimono, kago, western royal carriage, wheels, yellow glazed roof, red lanterns everywhere` |
+| 구군복 무관 | `samurai armor, kabuto, katana, ashigaru, sashimono, jingasa, Ming soldier, Qing bannerman, braided queue, peacock feather court hat, mandarin jacket, European cuirass, hakama, kimono` |
+| 포졸·군뢰 | `samurai, ashigaru, jingasa, katana, Ming guard, Qing soldier, braided queue, Chinese red lantern, modern police uniform, bulletproof vest, kimono, hakama` |
+| 내관·내시 | `Qing eunuch robe, mandarin jacket, horse-hoof cuffs, braided queue, peacock feather hat, Ming eunuch hat, yellow court robe, long beard, Japanese monk, kimono, hanfu` |
+| 사또·수령 | `mandarin square, Qing court hat with peacock feather, braided queue, yellow dragon robe, Ming official hat, futou, Japanese kanmuri, samurai, kimono, hanfu, western judge wig` |
+| 궁녀·상궁 | `hanfu, qixiong ruqun, kimono, wide obi, geisha kanzashi, Chinese phoenix crown, Qing palace maid, tall guan crown, western maid uniform, modern apron, exposed shoulders` |
+| 기녀 한복 | `geisha, oiran, kimono, wide obi, uchikake, hanfu, qixiong ruqun, modern sexy hanbok costume, exposed shoulders, exposed cleavage, lingerie, nightclub, Chinese courtesan, western corset` |
+| 돌복·색동저고리 | `kimono, hanfu, qipao, Japanese hakama, Chinese child robe, western baby dress, modern clothes, plastic toy, deformed hands, extra fingers, distorted face` |
+| 서민 한복 | `kimono, hanfu, Confucian scholar robe, silk brocade, gold leaf, yangban gat with horsehair, Japanese straw hat, Chinese conical hat, samurai, modern clothes, sneakers` |
+| 갈옷(제주) | `kimono, Okinawan bingata, Ryukyu robe, hanfu, Chinese farmer, synthetic neon color, modern jacket, raincoat, plastic boots, Japanese fisherman coat` |
+| 겨울모자·토시 | `Qing fur court hat, Ushanka, Russian fur hat, modern beanie, knit hat, Japanese eboshi, kimono, hanfu, hooded parka, modern scarf, modern gloves, knitted mittens` |
+| 청사초롱 | `Chinese red lantern, round red lantern, gold tassels, Japanese chochin, paper lantern festival, neon, plastic, modern lamp` |
+| 지우산 | `Japanese wagasa, red wagasa, hanging tassel, Chinese oil-paper umbrella, pagoda painting, modern nylon umbrella, metal ribs, transparent umbrella` |
+| 합죽선·태극선 | `Japanese sensu, lacquered ribs, hanging tassel, Chinese silk fan, long tassel, feather fan, plastic fan, western lace hand fan` |
+| 상평통보·마패·호패 | `Japanese mon coin, Chinese cash coin, Qing coin, modern won coin, paper money, gold coin, Japanese inro, netsuke, modern ID card, plastic card, western medallion` |
+| 주머니·보자기 | `Chinese embroidered purse, Japanese kinchaku, modern zipper pouch, plastic, leather wallet, furoshiki, Japanese knot, modern gift wrap` |
+| 소반·놋그릇 | `Chinese round dining table, shared dishes, Japanese lacquer tray, miso soup, western plate, stainless steel, plastic, modern kitchen` |
+| 담뱃대 | `western briar pipe, cigar, cigarette, hookah, opium pipe, Chinese long pipe with jade, modern lighter, plastic` |
+| 저고리·치마 세부 | `kimono, wide obi, hanfu, qixiong ruqun, western blouse, zipper, button front, modern shirt, western ball gown, lace train, mermaid dress, high slit` |
+| 무지기·대슘 속치마 | `petticoat lace, crinoline, hoop skirt, corset, western bustle, lingerie, exposed body, kimono, hanfu, modern skirt` |
+| 사폭바지·마고자·조끼 | `hakama, samurai trousers, Chinese mandarin jacket, horse-hoof cuffs, frog buttons, qipao, braided queue, kimono, haori, wide obi, modern cardigan, zipper, western waistcoat, necktie, three-piece suit, modern jeans` |
+
+### 3-E. NEGATIVE — v0.3 신규 항목 통합 (한 줄 복붙용)
+
+```
+samurai armor, kabuto helmet, katana, ashigaru, sashimono banner, jingasa, Ming soldier, Qing bannerman, braided queue, peacock feather court hat, mandarin jacket, horse-hoof cuffs, mandarin square, Qing eunuch robe, Ming eunuch hat, Japanese kanmuri, futou, Chinese red lantern, round red lantern with gold tassel, Japanese chochin, Japanese wagasa, Chinese oil-paper umbrella, Japanese sensu, Chinese silk fan with long tassel, Japanese mon coin, Chinese cash coin, Japanese inro, netsuke, furoshiki, Japanese kinchaku, Chinese embroidered purse, Russian fur hat, ushanka, modern beanie, hooded parka, modern scarf, knitted mittens, Okinawan bingata, Ryukyu robe, Okinawan red tile house, Ryukyu gusuku, Japanese thatched minka, Chinese farmer robe, hanfu, qixiong ruqun, kimono, wide obi, hakama, haori, uchikake, geisha, oiran, qipao, modern clothes, plastic, neon, text, watermark, signature, extra fingers, deformed hands, fused limbs, blurry face
+```
 
 ### 3-C. NEGATIVE — 왕·왕비 혼동 방지 (한 줄 복붙용)
 
@@ -177,6 +249,31 @@ Forbidden City, Chinese imperial palace, yellow glazed tile roof, golden roof, b
 | 기와 담장·꽃담 | `Forbidden City red wall, yellow glazed wall top, white plastered castle wall, concrete wall, graffiti` |
 | 근정전·인정전 어좌·일월오봉도 | `Forbidden City interior, Chinese throne hall, golden dragon throne with yellow silk, Ming emperor throne, Qing court, Japanese throne room, chrysanthemum throne, red lanterns, people` |
 | 교태전·대조전 왕비 침전 | `Forbidden City interior, Chinese palace bedroom, Japanese tatami, shoji screen, futon, chandelier, baroque furniture, western bed, red lanterns, people` |
+| 지방 동헌·관아 | `Forbidden City, yellow glazed roof, Chinese palace courtyard, endless red columns, Japanese castle, torii gate, Chinese yamen, red lanterns, modern buildings, plastic signage, people, tourists` |
+| 조선 저잣거리·주막 | `Chinese red lantern, round red lantern with gold tassel, Japanese chochin, Japanese yatai, neon sign, modern street, power lines, cars, plastic, Chinese market street with red walls, Forbidden City, red lanterns everywhere, tourists` |
+| 제주 현무암 돌담·초가 | `Okinawa red tile house, Ryukyu gusuku, Japanese thatched minka, Japanese garden, Chinese village, grey brick wall, concrete block wall, red lanterns, modern buildings, cars, people, tourists` |
+| 서원·향교 | `Chinese Confucian temple, Forbidden City, yellow glazed roof, Japanese shrine, torii gate, pagoda, Buddhist temple, red lanterns, modern school building, people, tourists` |
+| 광화문 | `Tiananmen, red imperial wall, yellow glazed roof, Chinese gate tower, Japanese castle gate, red lanterns, modern skyscrapers, power lines, cars, crowds, tourists` |
+| 아미산 굴뚝 | `Chinese porcelain tower, pagoda, Buddhist stone lantern, Japanese castle, European brick chimney, factory smoke stack, modern brick wall, red lanterns, tourists, people` |
+| 창경궁 명정전 | `Forbidden City, yellow glazed roof, Chinese palace, double-storey Chinese hall, Japanese castle, pagoda, red lanterns, double-eave hall, people, tourists, modern buildings` |
+| 창경궁 춘당지 | `Japanese zen garden, red arched bridge, torii gate, Japanese stone lantern, Chinese pavilion with yellow roof, pagoda, Forbidden City, red lanterns, people, tourists, modern buildings` |
+| 덕수궁 중화전 | `yellow glazed roof, Forbidden City, Chinese throne hall, golden dragon throne, red imperial wall, red lanterns, Qing court, Ming emperor throne, Japanese shogun hall, western palace, people, tourists` |
+| 경희궁 숭정전 | `Forbidden City, yellow glazed roof, Chinese palace, double-storey Chinese hall, Japanese castle, pagoda, red lanterns, modern university building, people, tourists` |
+| 종묘 정전 | `Forbidden City, yellow glazed roof, Chinese temple, Chinese ancestral hall, Japanese shrine, torii gate, pagoda, red lanterns, golden ornament, people, tourists, modern buildings` |
+
+### 4-F. v0.3 지방·제주·서원·신궁 앵커 (한 줄 고정문)
+
+- **지방 동헌**: `modest provincial Joseon dongheon hall on a low granite base, grey unglazed giwa roof, whitewashed ridge, wooden signboard, granite courtyard, low tile-topped walls, wooded hill behind, two-storey wooden gate pavilion (amun)`
+- **저잣거리·주막**: `packed-earth market street, thatched and tiled roadside houses, wooden pyeongsang benches, earthenware jars, cloth-awning stalls, blue-and-red silk cheongsachorong lanterns, wood smoke, no red Chinese lanterns`
+- **제주 돌담·초가**: `porous black volcanic basalt doldam walls with small gaps, thatched choga house lower than the fields, straw-rope netted roof, wooden jeongnang gate poles, wind-bent silver grass, sea horizon`
+- **서원·향교**: `elevated wooden lecture pavilion, white hanji-paper lattice doors, quiet earthen courtyard with old pine, low tile-topped wall, modest shrine behind, muted dancheong, wooded mountain`
+- **광화문**: `massive granite base with three arched gateways, two-storey timber gate pavilion, grey unglazed hip roof, whitewashed ridge, pair of haetae stone statues, wide granite plaza, pine-covered mountain behind`
+- **아미산 굴뚝**: `four hexagonal brick chimneys on a terraced flower garden, relief panels of ten longevity symbols and phoenixes, small grey tile caps, ornamental rocks and autumn flowers`
+- **명정전**: `single-storey Jeongjeon hall on a two-tier granite terrace, grey gable-and-hip roof, flower-lattice doors, flagstone court with rank stones, east-facing facade in morning light`
+- **춘당지**: `calm rectangular pond reflecting weeping willows and grey tiled palace roof, stone-edged bank, thin morning mist, modest Korean hall beyond the water`
+- **중화전**: `single-storey throne hall on a wide two-tier granite terrace, grey unglazed tiles (not yellow), double-dragon relief on the stone stair ramp, carved dragons on the ceiling, flower-lattice doors, muted dancheong`
+- **숭정전**: `modest single-storey Joseon hall, grey tiled hip-and-gable roof, two-tier granite platform, stone-paved courtyard with rank stones, low corridor buildings, quiet western palace`
+- **종묘 정전**: `extremely long horizontal 19-bay shrine hall with grey tiled gable roof and whitewashed ridge, single-eave low eaves, vast two-tier bakseok terrace, straight royal stone path, low side wings turning at right angles, dark pine forest behind, silent and empty`
 
 ### 4-E. 어좌·일월오봉도 앵커 (조선 정전 안)
 
@@ -225,3 +322,16 @@ Forbidden City, Chinese imperial palace, yellow glazed tile roof, golden roof, b
 
 왕·왕비 7점도 5점 미만이면 네거티브를 늘려 1회 재생성한다. "crimson robe, not yellow"와 "red sun on the right, white moon on the left"를
 문장 맨 앞에 두면 안정적이다.
+
+### 6-C. v0.3 신분·소품·지역 자가 검수 체크리스트 (8점)
+
+- [ ] **구군복**: 전립에 **넓은 챙·공작 깃·붉은 술**, 상의는 **소매 없는 전복**, 허리에 **긴 전대**, 옆에 **환도**인가? (갑옷·가부토·카타나·하카마면 사무라이)
+- [ ] **포졸**: 벙거지 + 소매 좁은 옷 위 더그레 + 남색 전대 + 흰 행전 + 미투리 + 곤장/주장인가? (징갓사·사무라이·조선 경찰복이면 탈락)
+- [ ] **내관**: 사모(가로 날개) + 흑단령/녹단령 + 품대, **수염 없음**, 변발·대금깃·공작 깃 삭갑이 없는가?
+- [ ] **사또**: 흑단령 + 사모 + **학 흉배** + 품대, **네모 만다린 스퀘어**가 없는가?
+- [ ] **색동 돌복**: 소매에 **청·적·황·백·남(자주) 5색**이 뚜렷하고, 타래버선·복건/굴레가 있는가?
+- [ ] **제주 갈옷**: **붉은 감색 + 빳빳한 무명 질감**, 현무암 돌담의 **구멍**, 초가 지붕의 **밧줄 그물**이 보이는가? (붉은 기와·류큐·일본 민카면 탈락)
+- [ ] **청사초롱**: **청 몸통 + 홍 상·하단 + 촛불**인가? (붉은 원형 홍등·금 술·일본 초친이면 탈락)
+- [ ] **겨울모자**: 아얌·조바위·볼끼·풍차·남바위의 구조(정수리 뚫림·모피 테두리·긴 드림)인가? (청 관모·우샨카·비니면 탈락)
+
+8점 중 5점 미만이면 `negative_keywords`를 늘려 1회 재생성한다.

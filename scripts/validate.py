@@ -2,8 +2,8 @@
 """Validate hanbok-prompt-kit data files.
 
 Checks:
-- catalog.json has 16+ items (v0.1 has 27)
-- palace-backgrounds.json has 8+ spaces (v0.1 has 11)
+- catalog.json has 60+ items (v0.3 has 63)
+- palace-backgrounds.json has 24+ spaces (v0.3 has 25)
 - required keys on every item/space
 - unique ids, non-empty prompts/negatives/sources
 - no personal info tokens (phone, personal name, address) in kit files
@@ -55,10 +55,10 @@ def main():
 
     items = catalog.get("items", [])
     spaces = palace.get("spaces", [])
-    if len(items) < 16:
-        errors.append(f"catalog items {len(items)} < 16")
-    if len(spaces) < 8:
-        errors.append(f"palace spaces {len(spaces)} < 8")
+    if len(items) < 60:
+        errors.append(f"catalog items {len(items)} < 60")
+    if len(spaces) < 24:
+        errors.append(f"palace spaces {len(spaces)} < 24")
 
     for label, rows, required in (("item", items, REQUIRED_ITEM), ("space", spaces, REQUIRED_SPACE)):
         ids = set()

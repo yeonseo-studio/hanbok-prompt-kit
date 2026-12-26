@@ -1,4 +1,4 @@
-# Ready-to-Paste Prompts · 실전 프롬프트 14종 (v0.2)
+# Ready-to-Paste Prompts · 실전 프롬프트 18종 (v0.3)
 
 `9:16` 숏폼과 `16:9` 시네마틱용 **바로 복붙하는** 프롬프트 템플릿.
 Flow / Veo / Midjourney / Nano Banana / Stable Diffusion 어디에나 쓸 수 있게 **Positive 영문 블록 + Negative 영문 블록 + 모델별 꼬리표**로 나눴다.
@@ -241,6 +241,70 @@ yellow dragon robe, yellow imperial robe, Qing dragon robe, mandarin collar, bra
 
 ---
 
+## T15 · 무관 구군복 + 지방 동헌 · 9:16 (조선 후기 무관)
+
+**용도** 사극 무관 소개·의장 숏폼 · **배경** 지방 동헌·관아 (`dongheon_government_office` + `joseon_military_gugunbok`)
+
+**Positive**
+```
+Vertical 9:16 full-body portrait of a Korean Joseon dynasty military officer in full gugunbok ceremonial uniform standing in the granite courtyard of a local government office (dongheon): a black felt jeollip hat with a wide upturned brim, a red silk tassel and a peacock feather with amber beads on the crown; a narrow-sleeved dark indigo dongdari under-robe; over it a sleeveless dark navy jeonbok coat with a round collar and deep side slits; a long indigo jeondae sash wound around the waist; a curved hwando saber in a lacquered scabbard at his hip with a red tassel and a wooden baton; black leather boots; upright military posture, one hand resting on the sash, calm stern face; behind him a modest single-storey Joseon dongheon hall on a low granite base with grey unglazed giwa tiles, whitewashed ridge, a wide wooden porch, dark timber columns and restrained teal-green and cinnabar dancheong, a two-storey wooden gate pavilion at the far left and a low tile-topped wall; clear morning light, 85mm portrait lens, photorealistic, authentic Korean Joseon military dress; no samurai armor, no kabuto helmet, no katana, no ashigaru, no sashimono banner, no Ming soldier, no Qing bannerman, no braided queue, no peacock-feather court hat, no mandarin jacket, no kimono, no hakama, no European armor; correct hands with five fingers, no text, no watermark.
+```
+**Negative**
+```
+samurai armor, kabuto, katana, ashigaru, sashimono banner, jingasa, Ming soldier, Qing bannerman, braided queue, peacock feather court hat, mandarin jacket, yellow dragon robe, kimono, hakama, European cuirass, medieval knight, Forbidden City, yellow glazed roof, Chinese yamen, red lanterns, text, watermark, extra fingers, deformed hands
+```
+**메모** 전립의 **공작 깃·붉은 술·호박 구슬**, **전복의 소매 없음**, **긴 전대**, **환도**가 4대 표식. 동정(흰 목 깃)이 보이면 문관 단령과 섞인 것이므로 `round-neck jeonbok over narrow-sleeved dongdari, no white dongjeong`을 앞에 둔다.
+
+---
+
+## T16 · 어린이 색동 돌복 + 한옥 마당 · 9:16 (첫돌)
+
+**용도** 가족·돌잔치·명절 숏폼 · **배경** 한옥 안채 마당 (`joseon_child_saekdong_dolbok` + 한옥 마당)
+
+**Positive**
+```
+Vertical 9:16 full-body portrait of a cheerful Korean toddler about one year old in a traditional Joseon dolbok for the first birthday, standing in a sunlit hanok courtyard: a bright yellow jeogori with white dongjeong collar band and vibrant five-color saekdong striped sleeves in blue, red, yellow, white and deep indigo-purple; a full crimson pleated chima; a red embroidered doldae sash with tiny lucky pouches and tassels; on the head a black bokgeon headdress with embroidered gold details and ties, or a gulle with a red daenggi ribbon; white quilted taraebeoseon socks with embroidered toes and red silk kkotshin shoes; chubby cheeks, joyful smile, hands safely held with correct fingers; behind the child a hanok house with grey tiled roof, white hanji-paper lattice doors, earthen yard and a persimmon tree with orange fruit; warm soft afternoon sunlight, 85mm portrait lens, photorealistic, authentic Korean hanbok; no kimono, no hanfu, no qipao, no Japanese hakama, no Chinese child robe, no western baby dress, no modern clothes, no plastic toys, no deformed hands, no extra fingers, no distorted face; no text, no watermark.
+```
+**Negative**
+```
+kimono, hanfu, qipao, Japanese hakama, Chinese child robe, western baby dress, modern clothes, plastic toy, deformed hands, extra fingers, fused fingers, distorted face, adult body, text, watermark
+```
+**메모** 색동 소매의 **청·적·황·백·남(자주)** 다섯 색이 2개 이상 뭉개지면 `five distinct saekdong sleeve stripes: blue, red, yellow, white, deep indigo`로 교체. 손가락이 뭉개지면 `hands gently held by an adult's hands at the edge of frame`로 우회한다.
+
+---
+
+## T17 · 제주 갈옷 + 현무암 돌담길 · 9:16 (제주 노동복)
+
+**용도** 지역 문화·제주 여행 숏폼 · **배경** 제주 현무암 돌담길·초가 (`jeju_garot` + `jeju_doldam_choga`)
+
+**Positive**
+```
+Vertical 9:16 full-body portrait of a Korean Jeju island woman wearing authentic garot workwear walking along a Jeju coastal path: a stiff reddish-brown persimmon-dyed cotton jeok-sam jacket with a simple band collar and cloth ties, plain and without pockets, loose matching galjungi trousers with the trouser legs tied at the ankle, a simple cloth headscarf, straw jipsin sandals; the fabric is matte brick-brown, hand-dyed with uneven ochre tones and slightly stiff like leather; she walks beside a low winding wall of porous black volcanic basalt stones (doldam) with small gaps, a Jeju thatched choga house with a low roof netted with straw ropes and basalt walls behind her, wind-bent silver grass and the sea horizon beyond; brisk coastal wind, silver overcast light with a break of sun, 35mm lens, photorealistic, authentic Korean Jeju folk dress; no kimono, no Okinawan bingata, no Ryukyu robe, no hanfu, no Chinese farmer robe, no modern raincoat, no plastic, no bright synthetic colors; correct hands with five fingers, no text, no watermark.
+```
+**Negative**
+```
+kimono, Okinawan bingata, Ryukyu robe, hanfu, Chinese farmer, synthetic neon color, modern jacket, raincoat, plastic boots, Japanese fisherman coat, red tile house, Ryukyu gusuku, concrete block wall, text, watermark, extra fingers, deformed hands
+```
+**메모** 갈옷은 **감물 들인 붉은 갈색 + 빳빳한 무명 질감 + 일정하지 않은 얼룩**이 핵심. 밝은 주황·빨강으로 번지면 `muted persimmon brown, matte, uneven hand-dyed tone`으로 낮춘다. 초가지붕의 **밧줄 그물(새줄)** 을 꼭 유지.
+
+---
+
+## T18 · 조선 저잣거리·주막 야경 — 청사초롱·초가 · 16:9 (시네마틱)
+
+**용도** 사극 오프닝·여행·시장 장면 · **배경** 조선 장터·주막 (`joseon_market_street_jumak` + `joseon_cheongsachorong`)
+
+**Positive**
+```
+Cinematic 16:9 night shot of a late Joseon dynasty market street turning into a village jumak tavern: a packed-earth road lined with low thatched houses and a few grey tiled roofs, cloth-awning stalls with grain sacks, bolts of undyed cotton and baskets of vegetables, wooden pyeongsang benches in a tavern yard, earthenware jars and a steaming iron cauldron by the kitchen; a wooden pole with a dried fish hung above the thatch; a hostess in a short jade jeogori and indigo chima sets out bowls on a bench; two pale blue-and-red silk cheongsachorong lanterns with clean bamboo handles glow warmly along the road under a deep blue evening sky, lighting the faces of a few travellers in white cotton robes and bamboo paeraengi hats; wood smoke, warm lantern light on the dirt road, slow tracking shot, 24fps, 35mm lens, photorealistic, authentic Korean Joseon village; no Chinese red lanterns, no round red lanterns with gold tassels, no Japanese chochin, no yatai food stall, no modern signage, no neon, no plastic, no cars, no power lines, no text, no watermark.
+```
+**Negative**
+```
+Chinese red lantern, round red lantern with gold tassel, Japanese chochin, lantern festival, Japanese yatai, neon sign, modern street, power lines, cars, plastic, Chinese market street with red walls, Forbidden City, red lanterns everywhere, text, watermark
+```
+**메모** 등불은 **청사 몸통 + 홍사 상·하단 + 촛불 주황**으로 고정. 붉은 원형 홍등이 하나라도 보이면 `cylindrical blue silk lantern with red bands only`를 맨 앞으로 옮겨 1회 재생성.
+
+---
+
 ## 부록 A · 모델별 꼬리표
 
 | 모델 | 9:16 예시 | 16:9 예시 |
@@ -262,3 +326,8 @@ yellow dragon robe, yellow imperial robe, Qing dragon robe, mandarin collar, bra
 - **익선관이 사모·청 궁모로 바뀔 때**: `black two-tiered cap with two upright curved wing tabs at the back, no horizontal wings, no peacock feather` 추가.
 - **일월오봉도 해·달이 뒤바뀔 때**: `red sun on the right, white full moon on the left` 를 배경 문장 맨 앞으로 옮긴다.
 - **왕비 적의가 한푸·기모노로 바뀔 때**: `deep indigo jeogui, pheasant roundels, four round gold dragon badges, triangular black daesu wig with phoenix hairpins`를 맨 앞에 두고 `phoenix crown, hanfu, kimono, wide obi`를 네거티브 맨 앞으로.
+- **구군복이 사무라이로 바뀔 때**: `Joseon gugunbok: black felt jeollip with peacock feather and red tassel, sleeveless navy jeonbok over narrow-sleeved dongdari, long indigo jeondae, hwando saber`를 맨 앞에, `samurai armor, kabuto, katana, jingasa`를 네거티브 맨 앞으로.
+- **색동 소매가 뭉개질 때**: `five distinct saekdong sleeve stripes: blue, red, yellow, white, deep indigo`를 팔 문장 맨 앞으로.
+- **갈옷이 주황 비옷처럼 나올 때**: `muted persimmon brown, matte, stiff hand-dyed cotton, uneven ochre tone, no pockets`로 교체.
+- **청사초롱이 중국 홍등으로 바뀔 때**: `cylindrical blue silk lantern, red bands at top and bottom, bamboo handle, candle glow`를 맨 앞에, `Chinese red lantern, round red lantern, gold tassel`을 네거티브 맨 앞으로.
+- **오류(유물·건축)가 섞일 때**: `guides/anti-confusion-negative.md` 3-D·4-A의 통합 네거티브를 그대로 붙인다.

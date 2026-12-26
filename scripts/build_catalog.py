@@ -9,6 +9,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+from v03_catalog_items import ITEMS as V03_ITEMS  # noqa: E402  (v0.3 additions)
+
 GLOBAL_ANCHOR = {
     "positive_anchor_en": (
         "Authentic Korean hanbok construction: separate short jeogori jacket and long chima skirt; "
@@ -32,7 +34,9 @@ GLOBAL_ANCHOR = {
         "pibo shawl", "elaborate hanfu hair tassels", "tall guan crown", "xiapei",
         "floor-sweeping crossed robe", "Qing dynasty dragon robe", "braided queue hairstyle",
         "samurai topknot", "katana", "Japanese castle", "torii gate",
-        "modern zipper", "jeans", "sneakers", "text", "watermark", "signature",
+        "modern zipper", "jeans", "sneakers", "Chinese red lantern", "Japanese wagasa umbrella",
+        "samurai armor", "ashigaru", "Qing mandarin robe", "braided queue", "Okinawan bingata",
+        "text", "watermark", "signature",
         "extra fingers", "deformed hands", "fused limbs", "blurry face"
     ]
 }
@@ -1396,10 +1400,12 @@ items.append(item(
     sources=[S["ency_yeon"], S["sillokwiki_yeon"], S["khs_blog_royal_palanquin"]]
 ))
 
+items.extend(V03_ITEMS)  # v0.3: everyday, official, military, regional, children, seasonal variants & props
+
 catalog = {
     "meta": {
         "name": "hanbok-prompt-kit",
-        "version": "0.2.0",
+        "version": "0.3.0",
         "language": ["ko", "en"],
         "updated": "2026-12-26",
         "author": "yeonseo (연서AI스튜디오)",
@@ -1407,8 +1413,10 @@ catalog = {
         "license": "MIT",
         "description": (
             "Lightweight open-source prompt catalog for Korean hanbok in AI image and video generation. "
-            "32 verified entries covering periods, women's and men's dress, Joseon royal court (king, queen, "
-            "royal seals and palanquin), hair/accessories and items."
+            "63 verified entries covering periods, women's and men's dress, Joseon royal court, everyday and "
+            "children's dress, court ladies and eunuchs, military and police uniforms, magistrates, gisaeng, "
+            "commoners, Jeju garot, jeogori and chima variants, men's sapok baji, magoja and vest, winter "
+            "accessories, coins, passes, pouches and everyday props."
         ),
         "count": len(items),
         "schema": {
@@ -1416,7 +1424,7 @@ catalog = {
             "name_ko": "Korean name",
             "name_en": "English name",
             "romanization": "Revised Romanization",
-            "category": "period | women | men | head | item",
+            "category": "period | women | men | child | folk | head | winter | item",
             "era": "historical period",
             "context": "who wore it and when",
             "structure": "verified construction notes (Korean)",

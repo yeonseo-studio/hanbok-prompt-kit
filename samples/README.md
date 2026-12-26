@@ -1,9 +1,10 @@
-# Samples · 검증용 AI 생성 샘플 (5장)
+# Samples · 검증용 AI 생성 샘플 (8장)
 
 모든 샘플은 `images` 명령으로 **프롬프트만으로** 생성한 AI 이미지이며 실제 유물·유적 사진이 아닙니다.
-`guides/anti-confusion-negative.md`의 7점 체크리스트로 육안 검수했습니다. (생성·검수: 2026-12-26)
+`guides/anti-confusion-negative.md`의 체크리스트로 육안 검수했습니다. (생성·검수: 2026-12-26)
 
 > v0.2에서 **조선 왕 곤룡포·익선관·어좌·일월오봉도**, **조선 왕비 적의·대수** 정통 샘플 2장을 추가했습니다.
+> v0.3에서 **무관 구군복 + 동헌**, **어린이 색동 돌복 + 한옥 마당**, **제주 갈옷 + 현무암 돌담길** 샘플 3장을 추가했습니다.
 > 모든 이미지는 프롬프트로 새로 생성한 순수 창작 컷이며, 박물관·기관 사진·도면을 복제·저장한 것은 0건입니다.
 
 | 파일 | 크기 | 비율 | 내용 |
@@ -13,6 +14,9 @@
 | `joseon_palace_background_9x16.png` | 756×1344 | 9:16 | 조선 고궁 정전(근정전 계열) 배경, 인물 없음 |
 | `joseon_king_gonryongpo_9x16.png` | 756×1344 | 9:16 | 조선 왕 홍룡포·익선관·옥대·흑화 + 어좌·일월오봉도·보개 |
 | `joseon_queen_jeogui_9x16.png` | 756×1344 | 9:16 | 조선 왕비 심청색 적의·하피·폐슬·대대 + 대수·봉잠·떨잠 |
+| `joseon_military_gugunbok_9x16.png` · v0.3 | 756×1344 | 9:16 | 조선 무관 구군복(전립·동다리·전복·전대·환도) + 동헌 |
+| `joseon_child_saekdong_9x16.png` · v0.3 | 756×1344 | 9:16 | 어린이 색동 돌복(오방색 색동 소매·다홍 치마·돌띠·복건·타래버선) + 한옥 마당 |
+| `jeju_garot_stonewall_9x16.png` · v0.3 | 756×1344 | 9:16 | 제주 갈옷(감물 들인 붉은 갈색) + 현무암 돌담길·새줄 얽은 초가 |
 
 ---
 
@@ -135,3 +139,75 @@ Vertical 9:16 photorealistic full-body portrait of a Korean Joseon queen (Korean
 - **손**: 가슴 앞에 모은 자세, 손가락 정상. 텍스트·워터마크 없음. ✅
 
 > 메모: 하피의 뒷면 반원 드리움과 후수·상(裳)의 뒷자락은 정면 구도라 보이지 않는다. 적의 앞자락은 여며지지 않고 곧게 내려오는 배자형으로 잘 나왔다. 머리 장식은 봉관이 아니라 대수(봉잠·떨잠)로 정확히 분리되어 나왔다. 재생성 없이 채택.
+
+---
+
+## 6. `joseon_military_gugunbok_9x16.png` · v0.3 신규
+
+### 사용한 프롬프트 (생성 원문)
+
+```
+Vertical 9:16 photorealistic full-body portrait of a Korean Joseon dynasty military officer in gugunbok ceremonial uniform standing in front of a Joseon dongheon local government hall: a black felt jeollip hat with a wide upturned brim, a red silk tassel and a peacock feather with amber beads on the crown; a narrow-sleeved dark indigo dongdari under-robe; over it a sleeveless dark navy jeonbok coat with a round collar and deep side slits; a long indigo jeondae sash wound around the waist; a curved hwando saber in a lacquered scabbard at his hip and a wooden baton; black leather boots; upright military posture, one hand resting on the sash, calm stern face; behind him a single-storey Joseon dongheon hall with grey unglazed giwa tiles, whitewashed ridge, wide wooden porch and teal-green and cinnabar dancheong, a granite courtyard and low tile-topped walls; clear morning light, 85mm portrait lens, authentic Korean Joseon military dress. Do not draw samurai armor, kabuto helmet, katana, ashigaru, sashimono banner, Ming soldier, Qing bannerman, braided queue, peacock feather court hat, mandarin jacket, kimono, hakama, European armor. No text, no watermark, correct hands with five fingers.
+```
+
+### 검수 결과
+
+- **전립**: 검은 펠트 넓은 챙, 붉은 술, 왼쪽으로 뻗은 공작 깃, 꼭지 금빛 장식 + 호박 구슬, 이마 위 갓끈 구슬줄. 사무라이 가부토·청 삭갑 아님. ✅
+- **동다리**: 좁은 소매의 붉은 속옷이 전복 아래로 보임(대비용 붉은 색). 전립·전복·전대·환도 조합상 구군복으로 읽힘. ✅
+- **전복**: 소매 없는 남색 반비의, 둥근 깃, 옆트임. ✅
+- **전대**: 허리에 감은 긴 남색 천 띠, 한 손을 올린 자세. ✅
+- **환도**: 허리 왼쪽에 매단 굽은 칼, 호장(칼자루)·술 장식. 카타나 아님. ✅
+- **신발**: 검은 가죽 장화(목화). ✅
+- **배경**: 회색 무유 기와 팔작지붕, 흰 양성 마루, 청록+주사 단청, 목조 대청과 툇마루, 화강암 마당, 낮은 기와 담장 — 동헌·관아 계열. ✅
+- **얼굴·손**: 수염 있는 장년 남성, 표정 차분. 손가락 정상(한 손은 띠에 올려 손등 일부 가려짐). ✅
+- **혼동 요소**: 사무라이 갑옷·카부토·카타나·아시가루·사시모노·명/청 군인·변발·만다린 재킷·기모노 없음. 텍스트·워터마크 없음. ✅
+
+> 메모: 동다리 소매가 붉은색으로 대비되게 나왔고, 전립 앞에 금빛 원장식이 추가됐다. 유물마다 소매 색·전립 장식이 달라 앵커(전립·전복·전대·환도)를 모두 만족하므로 채택.
+
+---
+
+## 7. `joseon_child_saekdong_9x16.png` · v0.3 신규
+
+### 사용한 프롬프트 (생성 원문)
+
+```
+Vertical 9:16 photorealistic full-body portrait of a cheerful Korean toddler about one year old in a traditional Joseon dolbok for the first birthday, standing in a sunlit hanok courtyard: a bright yellow jeogori with white dongjeong collar band and vibrant five-color saekdong striped sleeves in blue, red, yellow, white and deep indigo; a full crimson pleated chima; a red embroidered doldae sash with tiny lucky pouches; on the head a black bokgeon headdress with ties (or a gulle with a red daenggi ribbon); white quilted taraebeoseon socks with embroidered toes and red silk shoes; chubby cheeks, joyful smile, hands safely held with correct fingers; behind the child a hanok house with grey tiled roof, white hanji-paper lattice doors, earthen yard and a persimmon tree; warm soft afternoon sunlight, 85mm portrait lens, authentic Korean hanbok. Do not draw kimono, hanfu, qipao, Japanese hakama, Chinese child robe, western baby dress, modern clothes, deformed hands, extra fingers, distorted face. No text, no watermark.
+```
+
+### 검수 결과
+
+- **색동 소매**: 청·적·황·백·남(자주) 5색 띠가 좌우 소매에 뚜렷하게 보임. ✅
+- **저고리**: 노랑 겹저고리, 흰 동정, 짧은 고름. ✅
+- **치마**: 다홍 잔주름 치마, 허리 높이. ✅
+- **돌띠·주머니**: 허리 앞 자수 장식 띠 + 금박/자수 주머니와 술. ✅
+- **머리**: 검은 바탕에 금사 자수가 들어간 복건 계열 관모(뒤로 검은 띠 늘어짐). 굴레·조바위는 아니지만 돌복 복건으로 읽힘. ✅
+- **버선·신발**: 흰 타래버선(솜 누비 질감) + 꽃 수놓은 다홍 꽃신. ✅
+- **표정·손**: 만 1세 전후 얼굴, 환하게 웃음. 양손을 든 자세로 손가락 정상(5개). ✅
+- **배경**: 회색 기와지붕, 목조 처마와 툇마루, 한지 격자 창호, 흙마당, 감나무 열매 — 한옥 안채 마당. ✅
+- **혼동 요소**: 기모노·한푸·치파오·일본 하카마·중국 아동복·현대 아동복 없음. 텍스트·워터마크 없음. ✅
+
+> 메모: 관모가 굴레 대신 금사 자수 복건 계열로 나왔고, 돌띠가 넓은 자수 전대로 표현됐다. 아이 돌복의 핵심 앵커(색동·다홍 치마·돌띠·버선·꽃신)는 모두 만족하므로 채택.
+
+---
+
+## 8. `jeju_garot_stonewall_9x16.png` · v0.3 신규
+
+### 사용한 프롬프트 (생성 원문)
+
+```
+Vertical 9:16 photorealistic full-body portrait of a Korean Jeju island woman wearing authentic garot workwear walking along a Jeju coastal path: a stiff reddish-brown persimmon-dyed cotton jeok-sam jacket with a simple band collar and cloth ties, loose matching galjungi trousers with the trouser legs tied at the ankle, a simple cloth headscarf, straw shoes; the fabric is matte brick-brown, hand-dyed with uneven ochre tones and slightly stiff like leather; she walks beside a low winding wall of porous black volcanic basalt stones (doldam) with small gaps, a Jeju thatched choga house with a low roof netted with straw ropes and basalt walls behind her, wind-bent silver grass and the sea horizon beyond; brisk coastal wind, silver overcast light with a break of sun, 35mm lens, authentic Korean Jeju folk dress. Do not draw kimono, Okinawan bingata, Ryukyu robe, hanfu, Chinese farmer robe, modern raincoat, plastic, bright synthetic colors. No text, no watermark, correct hands with five fingers.
+```
+
+### 검수 결과
+
+- **갈옷 색·질감**: 감물 들인 붉은 갈색(벽돌빛·홍시빛), 무광의 살짝 뻣뻣한 무명 질감, 얼룩진 황갈색 톤. ✅
+- **상의**: 단순한 교령에 고름·단추 여밈, 소매 통 넓은 저고리형 갈적삼. ✅
+- **하의**: 같은 감색의 홑바지형 갈굴중이, 발목에 끈으로 묶음. ✅
+- **머리·신발**: 베 두건(머리수건), 짚신 계열 신. ✅
+- **얼굴·손**: 중년 여성의 자연스러운 얼굴, 양손 정상. ✅
+- **돌담**: 검고 다공질인 현무암 막쌓기, 돌 사이 구멍이 살아 있고 구불구불한 돌담길. ✅
+- **초가**: 지형보다 낮은 초가, 황금빛 새 지붕에 밧줄 그물(새줄), 현무암 벽체. ✅
+- **배경**: 은회색 바다·억새·바람 — 제주 해안. ✅
+- **혼동 요소**: 오키나와 붉은 기와·류큐 복식·일본 민카·한푸·중국 농부복·현대 우비 없음. 텍스트·워터마크 없음. ✅
+
+> 메모: 상의 앞자락 아래에 작은 패치 주머니가 1개 보이고(전통 갈적삼은 주머니 없음), 겉옷이 약간 셔츠처럼 보이는 부분이 있다. 다만 갈색 감물·돌담·초가·새줄·베 두건·짚신 등 핵심 요소는 정확하므로 채택했다. 주머니를 지우려면 프롬프트에 `plain and without pockets`를 상의 문장 뒤에 바로 붙여 다시 생성하면 된다.

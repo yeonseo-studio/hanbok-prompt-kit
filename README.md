@@ -1,15 +1,16 @@
-# 👘 hanbok-prompt-kit · v0.2
+# 👘 hanbok-prompt-kit · v0.3
 
 > 한국 한복과 조선 고궁·한옥을 **AI 이미지·영상에서 정확하게** 그리기 위한 경량 프롬프트·구조 오픈소스 도감.
 > A lightweight open-source prompt & structure kit for Korean hanbok and Joseon palace/hanok backgrounds in AI image & video generation.
 
-**제작** yeonseo (연서AI스튜디오) · [@mokhyesoon](https://github.com/mokhyesoon) · **버전** v0.2.0 (2026-12-26) · **라이선스** MIT
+**제작** yeonseo (연서AI스튜디오) · [@mokhyesoon](https://github.com/mokhyesoon) · **버전** v0.3.0 (2026-12-26) · **라이선스** MIT
 
-> **v0.2 추가 (조선 왕실)**: 왕 홍룡포·익선관·옥대·목화(곤룡포 보강), 왕비 적의·대수/어여머리·봉잠·떨잠·금박 당의, 어보·어책·왕실 가마(연), 근정전·인정전 어좌·일월오봉도, 교태전·대조전 왕비 전각 내부, 조선 왕 vs 청·명 황제 vs 일본 천황 혼동 방지 표, 정통 템플릿 T11~T14, 정통 샘플 2장.
+> **v0.3 추가 (생활·관리·군인·지역·아이·사계절·계급)**: 궁녀·상궁, 내관·내시, 무관 구군복, 포졸, 사또·수령, 어린이 색동 돌복, 기녀 한복, 서민 생활 한복, 제주 갈옷 / 저고리·치마·무지기·사폭바지·마고자·조끼 세부 / 방한모·토시 / 상평통보·마패·호패·주머니 / 지우산·청사초롱·부채·담뱃대·보자기·소반·놋그릇 + 11개 공간(동헌·주막·제주 돌담·서원·광화문·아미산·명정전·춘당지·중화전·숭정전·종묘 정전). **항목 32→63, 공간 14→25, 템플릿 T15~T18, 샘플 5→8장, 신규 가이드 3종**.
+> **v0.2**: 조선 왕 홍룡포·익선관·옥대, 왕비 적의·대수·금박 당의, 어보·어책·연, 어좌·일월오봉도, 왕비 침전 내부, 템플릿 T11~T14.
 
 ---
 
-## 🖼️ 샘플 미리보기
+## 🖼️ 샘플 미리보기 (8장 · 모두 AI 생성 창작 컷)
 
 <table>
   <tr>
@@ -20,11 +21,16 @@
   <tr>
     <td align="center" width="33%"><img src="samples/joseon_king_gonryongpo_9x16.png" alt="조선 왕 홍룡포·익선관·어좌·일월오봉도 (9:16)" width="240"><br><sub><b>조선 왕 · 홍룡포 + 익선관</b><br>오조원룡보 · 옥대 · 목화 · 어좌·일월오봉도·보개</sub></td>
     <td align="center" width="33%"><img src="samples/joseon_queen_jeogui_9x16.png" alt="조선 왕비 적의·대수 대례복 (9:16)" width="240"><br><sub><b>조선 왕비 · 적의 + 대수</b><br>심청색 꿩무늬 · 하피·폐슬·대대 · 봉잠·떨잠</sub></td>
+    <td align="center" width="33%"><img src="samples/joseon_military_gugunbok_9x16.png" alt="조선 무관 구군복·전립·전복·동헌 (9:16)" width="240"><br><sub><b>조선 무관 · 구군복</b><br>전립(공작 깃·붉은 술) · 전복 · 전대 · 환도 · 동헌</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><img src="samples/joseon_child_saekdong_9x16.png" alt="어린이 색동 돌복·한옥 마당 (9:16)" width="240"><br><sub><b>어린이 · 색동 돌복</b><br>오방색 색동 소매 · 다홍 치마 · 돌띠 · 복건 · 타래버선</sub></td>
+    <td align="center" width="33%"><img src="samples/jeju_garot_stonewall_9x16.png" alt="제주 갈옷·현무암 돌담길·초가 (9:16)" width="240"><br><sub><b>제주 갈옷 · 돌담길</b><br>감물 들인 붉은 갈색 · 현무암 돌담 · 새줄 얽은 초가</sub></td>
     <td align="center" width="33%"></td>
   </tr>
 </table>
 
-> 샘플 5장은 모두 프롬프트만으로 AI 생성한 검증용 이미지(756×1344, 9:16)입니다. 생성 원문 프롬프트와 검수 결과는 [`samples/README.md`](samples/README.md)에 있습니다.
+> 샘플 8장은 모두 프롬프트만으로 AI 생성한 검증용 이미지(756×1344, 9:16)입니다. 생성 원문 프롬프트와 검수 결과는 [`samples/README.md`](samples/README.md)에 있습니다.
 > 모든 샘플은 새로 AI 생성한 순수 창작 컷이며, 박물관·기관 사진·도면을 복제·저장한 것은 0건입니다.
 
 ---
@@ -38,9 +44,8 @@ AI 이미지·영상 모델에 "Korean traditional dress" 또는 "Asian palace"�
    `배래(baerae)`·`치마(chima)` 같은 **부분 명칭**이 훨씬 강한 앵커가 됩니다.
 2. **비슷한 이웃 문화의 시각 자료가 훈련 데이터에서 더 많다.** 그래서 적극적으로 **네거티브**로 밀어내야 합니다.
 
-`hanbok-prompt-kit`은 중국의 `ban-ge/hanfu-pose`처럼, 전 세계 AI 크리에이터가 **바로 복사·붙여넣기**할 수 있는
-한국 전용 프롬프트·구조 자산을 목표로 합니다. 모든 사실은 공식·공공 자료에서 확인했고(`SOURCES.md`),
-추측은 넣지 않았습니다.
+`hanbok-prompt-kit`은 전 세계 AI 크리에이터가 **바로 복사·붙여넣기**할 수 있는 한국 전용 프롬프트·구조 자산을 목표로 합니다.
+모든 사실은 공식·공공 자료에서 확인했고(`SOURCES.md`), 추측은 넣지 않았습니다.
 
 ---
 
@@ -50,38 +55,56 @@ AI 이미지·영상 모델에 "Korean traditional dress" 또는 "Asian palace"�
 hanbok-prompt-kit/
 ├─ README.md                         이 문서 (한국어 + English summary)
 ├─ LICENSE                           MIT License
-├─ SOURCES.md                        출처 URL·확인 사실·공공누리 라이선스 메모
+├─ SOURCES.md                        출처 URL·확인 사실·공공누리 라이선스 메모 (v0.3 추가 출처 포함)
 ├─ data/
-│  ├─ catalog.json                   한복 복식·머리·장신구·소품 32항목 (구조화 JSON)
-│  └─ palace-backgrounds.json        조선 궁궐·한옥·왕실 내부 배경 14곳 (구조화 JSON)
+│  ├─ catalog.json                   한복 복식·머리·장신구·소품 63항목 (구조화 JSON)
+│  └─ palace-backgrounds.json        조선 궁궐·한옥·지방·제주·서원 배경 25곳 (구조화 JSON)
 ├─ guides/
-│  ├─ anti-confusion-negative.md     기모노·한푸·자금성·일본 성·청·명 황제 혼동 방지 네거티브 & 구조 앵커
-│  └─ prompts-ready.md               9:16 / 16:9 실전 프롬프트 14종 (Flow·Veo·Midjourney·Nano Banana)
+│  ├─ anti-confusion-negative.md     기모노·한푸·자금성·일본 성·청·명·사무라이·류큐 혼동 방지 네거티브 & 앵커 (v0.3 확장)
+│  ├─ prompts-ready.md               9:16 / 16:9 실전 프롬프트 18종 (v0.3: T15~T18 추가)
+│  ├─ hanbok-anatomy.md              [신규] 한복 부위별 구조 용어 치트시트 (깃·동정·섶·고름·배래·스란단…)
+│  ├─ seasonal-hanbok.md             [신규] 남녀 사계절 한복 가이드 (겹옷·홑옷·솜옷/누비 + 복붙 스니펫 6종)
+│  └─ rank-and-class.md              [신규] 신분·품계별 복식 구분 치트시트 (+ 댕기·비녀 구분 표)
 ├─ samples/
-│  ├─ README.md                     샘플 생성 프롬프트 원문·검수 결과 기록
-│  ├─ joseon_woman_dangui_9x16.png   조선 여성 당의/치마저고리 검증 샘플 (9:16)
-│  ├─ joseon_scholar_dopo_9x16.png   조선 선비 도포+흑립 검증 샘플 (9:16)
-│  ├─ joseon_palace_background_9x16.png  조선 고궁 배경 검증 샘플 (9:16, 인물 없음)
-│  ├─ joseon_king_gonryongpo_9x16.png    조선 왕 홍룡포·익선관·어좌·일월오봉도 검증 샘플 (9:16)
-│  └─ joseon_queen_jeogui_9x16.png       조선 왕비 적의·대수 대례복 검증 샘플 (9:16)
+│  ├─ README.md                     샘플 8장 생성 프롬프트 원문·검수 결과 기록
+│  ├─ joseon_woman_dangui_9x16.png   조선 여성 당의/치마저고리 (9:16)
+│  ├─ joseon_scholar_dopo_9x16.png   조선 선비 도포+흑립 (9:16)
+│  ├─ joseon_palace_background_9x16.png  조선 고궁 배경 (9:16, 인물 없음)
+│  ├─ joseon_king_gonryongpo_9x16.png    조선 왕 홍룡포·익선관·어좌·일월오봉도 (9:16)
+│  ├─ joseon_queen_jeogui_9x16.png       조선 왕비 적의·대수 대례복 (9:16)
+│  ├─ joseon_military_gugunbok_9x16.png  [v0.3] 무관 구군복 + 동헌 (9:16)
+│  ├─ joseon_child_saekdong_9x16.png     [v0.3] 어린이 색동 돌복 + 한옥 마당 (9:16)
+│  └─ jeju_garot_stonewall_9x16.png      [v0.3] 제주 갈옷 + 현무암 돌담길 (9:16)
 └─ scripts/
-   ├─ build_catalog.py               catalog.json 재생성 스크립트
-   ├─ build_palace.py                palace-backgrounds.json 재생성 스크립트
-   └─ validate.py                    JSON 구조·항목 수·필수 키·개인정보 토큰 검증
+   ├─ build_catalog.py              catalog.json 재생성 스크립트 (v0.3 항목은 v03_catalog_items.py에서 불러옴)
+   ├─ build_palace.py               palace-backgrounds.json 재생성 스크립트 (v0.3 공간은 v03_palace_spaces.py)
+   ├─ v03_catalog_items.py          [v0.3] 신규 31항목 데이터 모듈
+   ├─ v03_palace_spaces.py          [v0.3] 신규 11공간 데이터 모듈
+   └─ validate.py                   JSON 구조·항목 수·필수 키·개인정보 토큰 검증
 ```
 
-### 수록 항목
+### 수록 항목 (63)
 
 - **시대 (3)**: 삼국시대 기초 복식 · 통일신라 단령 관복·여성 복식 · 고려 사색 공복·백저포
-- **여성 (8)**: 조선 후기 치마저고리 · 당의 · 장옷·쓰개치마 · 활옷 · 원삼 · 배자 · **적의(왕비 대례복)** · **왕비 금박 당의(오조룡보)**
-- **남성 (6)**: 도포 · 철릭 · 쾌자 · **곤룡포·익선관(왕의 시사복 — 홍룡포·옥대·흑화)** · 관복(단령·사모) · 두루마기
-- **머리·장신구 (9)**: 쪽머리·비녀 · 족두리 · 화관 · 첩지 · 노리개 · 갓(흑립)·망건 · 사모 · 정자관 · **왕비 대수·어여머리(봉잠·떨잠)**
-- **소품 (6)**: 꽃신(당혜·운혜·수혜) · 태사혜 · 버선 · 부채 · **어보·어책** · **왕실 가마(연)**
-- **배경 (14)**: 경복궁 근정전 · 경회루 · 향원정 / 창덕궁 인정전 · 후원(부용지·주합루) / 덕수궁 석조전 /
-  수원화성 방화수류정 / 한옥 안채 · 사랑채·툇마루 · 마당 · 기와 담장·꽃담 /
-  **근정전 어좌·일월오봉도(당가)** · **인정전 어좌·일월오봉도** · **교태전·대조전 왕비 침전 내부**
+- **여성 (13)**: 조선 후기 치마저고리 · 당의 · 장옷·쓰개치마 · 활옷 · 원삼 · 배자 · 적의(왕비) · 왕비 금박 당의 / **[v0.3]** 궁녀·상궁 · 기녀 한복 · 저고리 세부(민·반회장·삼회장·길이 변화) · 치마 세부(스란·대란·꼬리치마) · 무지기·대슘 속치마
+- **남성 (13)**: 도포 · 철릭 · 쾌자 · 곤룡포·익선관 · 관복(단령·사모) · 두루마기 / **[v0.3]** 내관·내시 · 무관 구군복 · 포졸 · 사또·지방 수령 · 사폭바지 · 마고자 · 조끼
+- **아동 (1)**: **[v0.3]** 어린이 색동저고리·돌복
+- **민속·지역 (2)**: **[v0.3]** 서민 생활 한복 · 제주 갈옷
+- **겨울 (6)**: **[v0.3]** 남바위 · 아얌 · 조바위 · 볼끼 · 풍차 · 토시
+- **머리·장신구 (9)**: 쪽머리·비녀 · 족두리 · 화관 · 첩지 · 노리개 · 갓(흑립)·망건 · 사모 · 정자관 · 왕비 대수·어여머리
+- **소품 (16)**: 꽃신 · 태사혜 · 버선 · 부채 · 어보·어책 · 연 / **[v0.3]** 상평통보 · 마패 · 호패 · 두루주머니·귀주머니 · 지우산 · 청사초롱 · 합죽선·태극선 · 곰방대·장죽 · 보자기·조각보 · 소반·놋그릇
 
-각 항목에는 한국어 명칭, 영문 표기, 로마자, 시대·신분 맥락, **구조 특징**, **색감**, **영문 프롬프트 블록**,
+### 수록 배경 (25)
+
+- **궁궐 정전·전각 (palace_hall 5)**: 경복궁 근정전 / 창덕궁 인정전 / **[v0.3]** 창경궁 명정전 · 덕수궁 중화전 · 경희궁 숭정전
+- **궁궐 누각·정원 (palace_pavilion 2, palace_garden 3)**: 경회루 · 향원정 / 창덕궁 후원(부용지·주합루) / **[v0.3]** 창경궁 춘당지 · 경복궁 아미산 굴뚝
+- **궁궐 문·사당**: **[v0.3]** 경복궁 광화문 · 종묘 정전
+- **왕실 내부 (palace_interior 3)**: 근정전 어좌·일월오봉도 · 인정전 어좌·일월오봉도 · 교태전·대조전 왕비 침전
+- **근대·성곽 (modern_palace 1, fortress 1)**: 덕수궁 석조전 · 수원화성 방화수류정
+- **한옥 (hanok 4)**: 안채 · 사랑채·툇마루 · 마당 · 기와 담장·꽃담
+- **지방·생활 (v0.3)**: 동헌·관아 · 저잣거리·주막 · 제주 현무암 돌담·초가 · 서원·향교
+
+각 항목·공간에는 한국어 명칭, 영문 표기, 로마자, 시대·맥락, **구조 특징**, **색감**, **영문 프롬프트 블록**,
 **전용 네거티브 키워드**, 사실 메모, 출처 URL이 들어 있습니다.
 
 ---
@@ -91,7 +114,6 @@ hanbok-prompt-kit/
 ### 1. 항목 고르기
 
 ```bash
-# 카탈로그 항목 id 목록
 python3 - <<'EOF'
 import json
 c = json.load(open('data/catalog.json'))
@@ -99,7 +121,7 @@ for i in c['items']:
     print(i['category'].ljust(8), i['id'].ljust(36), i['name_ko'])
 p = json.load(open('data/palace-backgrounds.json'))
 for s in p['spaces']:
-    print(s['category'].ljust(14), s['id'].ljust(36), s['name_ko'])
+    print(s['category'].ljust(16), s['id'].ljust(36), s['name_ko'])
 EOF
 ```
 
@@ -123,32 +145,36 @@ EOF
 
 ### 3. 바로 쓰는 예시
 
-**9:16 · 조선 여성 당의 + 경복궁 향원정**
+**9:16 · 조선 무관 구군복 + 동헌**
 
 ```
-A Korean Joseon dynasty royal woman wearing a green silk dangui: knee-length over-jacket with a white dongjeong collar band,
-deep side slits from the armpit, rounded front hem corners that curl inward, long silk goreum ribbon, worn over a full pleated
-crimson chima; hair in a low chignon with a binyeo hairpin and a small black jokduri; norigae tassel; standing beside a lotus pond
-with a hexagonal two-storey pavilion in the background — grey six-sided tiled roof, timber lattice windows, restrained teal-green
-and cinnabar dancheong; soft dawn mist, 9:16 vertical full-body shot, authentic Korean hanbok and Joseon palace.
+Vertical 9:16 full-body portrait of a Korean Joseon dynasty military officer in full gugunbok ceremonial uniform: a black
+felt jeollip hat with a wide upturned brim, a red silk tassel and a peacock feather with amber beads on the crown; a
+narrow-sleeved dark indigo dongdari under-robe; over it a sleeveless dark navy jeonbok coat with a round collar and deep
+side slits; a long indigo jeondae sash around the waist; a curved hwando saber at his hip; black leather boots; behind him
+a modest Joseon dongheon hall with grey unglazed giwa tiles, a wide wooden porch and restrained dancheong; clear morning
+light, 85mm lens, authentic Korean Joseon military dress; no samurai armor, no kabuto, no katana, no sashimono.
 ```
 
-**16:9 · 경복궁 근정전 배경 (인물 없음)**
+**16:9 · 조선 저잣거리·주막 야경**
 
 ```
-Geunjeongjeon Hall of Gyeongbokgung Palace: a two-storey Korean hip-and-gable palace hall with grey-charcoal tiled roof,
-whitewashed ridge, upturned eave corners, dense teal-green and cinnabar dancheong bracket clusters, dark red-brown round columns,
-two-tier granite stone platform with carved balustrades and zodiac animal posts, wide courtyard of rough bakseok stones,
-pine-covered mountain behind, clear autumn morning light, 16:9 cinematic, no people, authentic Korean palace architecture.
+Cinematic 16:9 night shot of a late Joseon market street turning into a village jumak tavern: a packed-earth road lined
+with low thatched houses, cloth-awning stalls, wooden pyeongsang benches, earthenware jars and a steaming iron cauldron;
+two pale blue-and-red silk cheongsachorong lanterns glow warmly under a deep blue evening sky; wood smoke, warm lantern
+light on the dirt road, 24fps, 35mm lens; no Chinese red lanterns, no round red lanterns with gold tassels, no Japanese
+chochin, no neon, no modern signage.
 ```
 
-더 많은 템플릿은 [`guides/prompts-ready.md`](guides/prompts-ready.md),
+더 많은 템플릿은 [`guides/prompts-ready.md`](guides/prompts-ready.md)(T01~T18),
 혼동 방지 문구는 [`guides/anti-confusion-negative.md`](guides/anti-confusion-negative.md)에 있습니다.
+부위별 구조는 [`guides/hanbok-anatomy.md`](guides/hanbok-anatomy.md), 사계절은 [`guides/seasonal-hanbok.md`](guides/seasonal-hanbok.md),
+신분·품계·댕기/비녀는 [`guides/rank-and-class.md`](guides/rank-and-class.md)를 보세요.
 
 ### 4. 검증
 
 ```bash
-python3 scripts/validate.py
+python3 scripts/build_catalog.py && python3 scripts/build_palace.py && python3 scripts/validate.py
 ```
 
 ---
@@ -174,13 +200,30 @@ python3 scripts/validate.py
 
 | 대상 | 조선 앵커 | 절대 넣지 말 것 |
 |---|---|---|
-| **왕** | **대홍색** 곤룡포(둥근 깃) · 원형 **금사 오조원룡보 4개**(가슴·등·양어깨) · 조각한 **옥대** · **익선관**(2단 모체, 뒤 양 각 위로) · 검은 **목화** | 노란 황포, 변발·삭발, 만주식 대금깃, 공작 깃 청 궁모, 12류면류관, 속대·관(冠) |
-| **왕비** | **심청색**(또는 후기 **대홍색**) 적의에 **원형 꿩무늬**, 금사 오조원룡보 4개, **하피**·**폐슬**·**대대**·후수, **삼각형 흑발 대수** + **봉잠**·**떨잠** | 봉황 날개 달린 중국 봉관·긴 술, 한푸·유군·표대, 기모노 오비·후리소데, 서양 티아라 |
-| **어좌** | 연화대좌·난간 위 나무 의자 + 머리 위 **보개(닫집)**에 쌍룡 | 자금성 태화전 금빛 옥좌, 황금 기와, 붉은 기둥 바다, 홍등 |
-| **일월오봉도** | **해(붉음) 오른쪽 · 달(흰색) 왼쪽**, 5봉우리(중앙 가장 큼), 두 폭포, 적송 4그루, 물결·흰 물거품 | 중국식 쌍룡 병풍·여의주 원형, 용이 날아다니는 그림 |
-| **왕비 당의** | 연녹·녹색 **당의** + 금박·직금 봉황운문 + **오조룡보** + 용첩지·봉잠 | 원삼·활옷과 혼동, 한푸·기모노, 서양 드레스 |
+| **왕** | **대홍색** 곤룡포(둥근 깃) · 원형 **금사 오조원룡보 4개** · 조각한 **옥대** · **익선관** · 검은 **목화** | 노란 황포, 변발, 만주식 대금깃, 청 궁모, 12류면류관 |
+| **왕비** | **심청색**(또는 후기 **대홍색**) 적의 + **하피**·**폐슬**·**대대**, **삼각형 흑발 대수** + **봉잠**·**떨잠** | 봉황 날개 중국 봉관, 한푸·유군, 기모노 오비, 서양 티아라 |
+| **어좌** | 연화대좌·난간 위 나무 의자 + 머리 위 **보개(닫집)**에 쌍룡 | 자금성 태화전 금빛 옥좌, 황금 기와, 붉은 기둥 바다 |
+| **일월오봉도** | **해(붉음) 오른쪽 · 달(흰색) 왼쪽**, 5봉우리, 두 폭포, 적송 4그루, 물결 | 중국식 쌍룡 병풍·여의주, 용이 날아다니는 그림 |
 
-혼동 방지 전체 비교표(조선 vs 청·명·일본)는 [`guides/anti-confusion-negative.md`](guides/anti-confusion-negative.md)의 1-C, 2-E~F, 3-C, 4-E, 6-B에 있습니다.
+### v0.3 · 신분·군복·지역·소품 앵커 (사무라이·청·류큐와 분리)
+
+| 대상 | 조선 앵커 | 절대 넣지 말 것 |
+|---|---|---|
+| **무관 구군복** | **전립**(넓은 챙·공작 깃·붉은 술·호박 구슬) + 소매 좁은 **동다리** + **소매 없는 전복** + **긴 전대** + **환도** + 흑목화 | 사무라이 갑옷·가부토·카타나·아시가루·사시모노·청 삭갑 |
+| **포졸** | **벙거지(붉은 천·'용'자)** + 좁은 소매 옷 위 **더그레(호의)** + 남색 전대 + **흰 행전** + **미투리** + 곤장/주장 | 징갓사·사무라이·중국 홍등·현대 경찰복 |
+| **내관·내시** | 품계에 따른 **사모·단령** + 품대, **수염 없음** | 청 관리(변발·대금깃·말굽소매·공작 깃 삭갑), 명 환관 모자 |
+| **사또·수령** | **흑단령** + **사모** + **학 흉배**(문관) + 품대 + 목화 | 청 **네모 만다린 스퀘어**, 삭갑, 변발, 황색 용포 |
+| **문관 vs 무관** | 문관 **학**(당상 쌍학·당하 단학) / 무관 **호랑이**(쌍호·단호) | 문관 호랑이 흉배, 무관 학 흉배 |
+| **상궁·궁녀** | 남치마 + 옥색 저고리 + **금칠/은 개구리첩지**, 어여머리 | 한푸·기모노·가발·서양 메이드복 |
+| **어린이 돌복** | **오방색 색동 소매**(청·적·황·백·남) + 다홍 치마/풍차바지 + **돌띠** + **복건/굴레** + **타래버선** | 기모노·한푸·치파오·현대 아동복 |
+| **제주 갈옷** | **감물 들인 붉은 갈색** + 빳빳한 무명 + **현무암 돌담(구멍)** + **새줄 얽은 초가** | 오키나와 붉은 기와·류큐·일본 민카·콘크리트 블록 |
+| **청사초롱** | **청 몸통 + 홍사 상·하단** + 대나무 손잡이 + 촛불 | 중국 **붉은 원형 홍등**, 금 술, 일본 초친 |
+| **지우산** | 기름 먹인 **한지** + 대나무 살 40개, 황갈색, 무장식 | 일본 **와가사**(옻칠 살·술)·중국 유지 우산 |
+| **겨울모자** | **남바위·아얌·조바위·볼끼·풍차** (정수리 뚫림·모피 테두리·긴 드림) | 청 모피 관모, 우샨카, 비니, 후드 |
+| **댕기·비녀** | 미혼·어린이 **댕기**(배씨·제비부리·도투락·앞댕기·쪽댕기), 기혼 **쪽머리+비녀**(용·봉잠은 왕실, 민잠·목·각은 서민) | 미혼에게 비녀, 기혼에게 긴 댕기, 서민에게 옥·금비녀 |
+
+혼동 방지 전체 비교표는 [`guides/anti-confusion-negative.md`](guides/anti-confusion-negative.md)의 1-A~1-G,
+신분별 정리는 [`guides/rank-and-class.md`](guides/rank-and-class.md)에 있습니다.
 
 ---
 
@@ -195,35 +238,44 @@ python3 scripts/validate.py
 
 ## 기여 안내
 
-1. 새 복식·공간을 추가할 때는 **공식·공공 자료에서 사실을 확인**한 뒤 `scripts/build_catalog.py` 또는
-   `scripts/build_palace.py`에 항목을 추가하고 JSON을 재생성해 주세요.
+1. 새 복식·공간을 추가할 때는 **공식·공공 자료에서 사실을 확인**한 뒤 `scripts/build_catalog.py`(또는 `v03_catalog_items.py`) /
+   `scripts/build_palace.py`(또는 `v03_palace_spaces.py`)에 항목을 추가하고 JSON을 재생성해 주세요.
 2. 모든 항목에는 `prompt_block_en`, `negative_keywords`, `facts`, `sources`를 **반드시** 넣습니다.
 3. 확인되지 않은 연대·구조·명칭은 넣지 않습니다. 추정이면 `facts`에 "추정"이라고 표시합니다.
 4. 개인정보·실제 인물 사진·저작권이 불분명한 이미지는 올리지 않습니다.
-5. 이미지 샘플을 추가할 때는 `samples/`에 넣고 `guides/anti-confusion-negative.md`의 7점 체크리스트를 통과한 것만 올립니다.
+5. 이미지 샘플을 추가할 때는 `samples/`에 넣고 `guides/anti-confusion-negative.md`의 체크리스트를 통과한 것만 올립니다.
 6. 모든 기여는 MIT 라이선스로 배포됩니다.
 
 ---
 
 ## English summary
 
-**hanbok-prompt-kit v0.2** is a compact, source-checked prompt and structure kit for generating
-**Korean hanbok** and **Joseon palace / hanok** settings with AI image and video models.
+**hanbok-prompt-kit v0.3** is a compact, source-checked prompt and structure kit for generating
+**Korean hanbok** and **Joseon palace / hanok / local places** with AI image and video models.
 
-- `data/catalog.json` — 32 entries: 3 historical periods, 8 women's garments (incl. queen's jeogui, geumbak dangui),
-  6 men's garments (incl. the king's crimson gonryongpo & ikseongwan), 9 hair/accessory entries (incl. the queen's daesu,
-  phoenix and tteoljam pins), 6 items (incl. eobo royal seal & eochaek, royal palanquin yeon). Each includes Korean name,
-  English name, romanization, verified structure notes, color palette, a ready-to-paste English prompt block, and item-specific negatives.
-- `data/palace-backgrounds.json` — 14 verified spaces: Geunjeongjeon, Gyeonghoeru, Hyangwonjeong,
-  Changdeokgung Injeongjeon, Changdeokgung Huwon (Buyongji & Juhamnu), Deoksugung Seokjojeon,
-  Suwon Hwaseong Banghwasuryujeong, 4 hanok spaces (anchae, sarangchae/toenmaru, madang, tile-topped kkotdam wall),
-  and 3 royal interiors: the Geunjeongjeon throne with Irworobongdo, the Injeongjeon throne with Irworobongdo,
-  and the Gyotaejeon–Daejojeon queen's quarters.
+- `data/catalog.json` — **63 entries**: 3 historical periods; 13 women's (incl. queen's jeogui, geumbak dangui, court lady sanggung,
+  gisaeng hanbok, jeogori/chima variants, mujigi underskirt); 13 men's (incl. king's gonryongpo, eunuch naegwan, gugunbok military
+  officer, pojol police soldier, satto magistrate, sapok baji, magoja, joeggi); 1 child (saekdong dolbok); 2 folk/regional
+  (commoner hanbok, Jeju garot); 6 winter (nambawi, ayam, jobawi, bolkki, pungcha, tosi); 9 head/accessories; 16 props
+  (incl. sangpyeongtongbo coin, mapae, hopye, jumeoni, jiwoosan umbrella, cheongsachorong lantern, hapjukseon/taegeukseon fan,
+  gombangdae pipe, bojagi/jogakbo, soban & brass yugi).
+- `data/palace-backgrounds.json` — **25 verified spaces**: Gyeongbokgung (Geunjeongjeon, Gyeonghoeru, Hyangwonjeong, Gwanghwamun,
+  Amisan chimneys, throne/Irworobongdo), Changdeokgung (Injeongjeon, Huwon, throne, queen's quarters), Changgyeonggung
+  (Myeongjeongjeon, Chundangji), Deoksugung (Seokjojeon, Junghwajeon), Gyeonghuigung (Sungjeongjeon), Suwon Hwaseong
+  (Banghwasuryujeong), Jongmyo Jeongjeon, 4 hanok spaces, plus local dongheon government hall, market street & jumak tavern,
+  Jeju basalt doldam wall & thatched choga house, and seowon/hyanggyo Confucian academy.
 - `guides/anti-confusion-negative.md` — anchors and negatives that separate hanbok from kimono/hanfu, Joseon palace architecture
-  from the Forbidden City and Japanese castles/shrines, and the **Joseon king & queen from Qing/Ming emperors and the Japanese emperor**.
-- `guides/prompts-ready.md` — 14 copy-paste templates for 9:16 short-form and 16:9 cinematic (T11–T14 add the king on the
-  Irworobongdo throne, the queen in jeogui, the royal palanquin procession, and an alternate-history wide shot).
-- `samples/` — 5 visually checked 9:16 sample images (2 new royal samples: king & queen).
+  from the Forbidden City and Japanese castles/shrines, the Joseon king & queen from Qing/Ming emperors and the Japanese emperor,
+  and (v0.3) Joseon military/police/eunuch/magistrate from samurai/ashigaru/Ming-Qing soldiers and Qing mandarins, Jeju doldam/choga
+  from Okinawan/Japanese rural walls, plus local props (cheongsachorong, jiwoosan, haetae, fans, winter caps).
+- `guides/prompts-ready.md` — **18 copy-paste templates** (T15–T18 new in v0.3: gugunbok at a dongheon, child saekdong dolbok,
+  Jeju garot doldam path, market/jumak night scene with cheongsachorong).
+- `guides/hanbok-anatomy.md` — part-by-part anatomy keywords (git, dongjeong, seop, goreum, baerae, kkeutdong, seurandan…).
+- `guides/seasonal-hanbok.md` — men's & women's four-season guide (lined autumn/spring, sheer ramie/hemp summer, padded/quilted winter)
+  with 6 ready-to-paste snippets.
+- `guides/rank-and-class.md` — rank and class cheat sheet (royal dragon badges, civil crane vs military tiger, rank belts, commoners,
+  and a daenggi / binyeo hair-ornament table).
+- `samples/` — **8 visually checked 9:16 sample images** (3 new in v0.3: gugunbok officer, saekdong dolbok child, Jeju garot woman).
 - `SOURCES.md` — source URLs, verified facts, and KOGL license notes (no text, photos or drawings copied).
 
 **License**: MIT for code and prompt text; source facts follow each institution's public license (see `SOURCES.md`).
