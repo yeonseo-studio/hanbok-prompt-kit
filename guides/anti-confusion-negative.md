@@ -24,6 +24,8 @@ AI 이미지·영상 모델은 "한국 전통 의상", "동양 궁궐" 같은 �
 | 신발 | **꽃신·태사혜·버선** (천/가죽, 코가 살짝 들린 마른신) | **게타(木屐)·조리(草履)·다비(足袋)** | 수놓은 천 신발·목제 신 |
 | 머리 | **쪽머리 + 비녀**, 족두리·화관·첩지 | 시모다·간자시·다마카나구 | 높은 상투·관(冠)·긴 술 장식 |
 
+> **v0.3.1 추가**: 갓 7종 별칭·네거티브는 [`gat-guide.md`](gat-guide.md), 생애주기·신발·덧신과 **한국 나막신 vs 일본 게타** 구조 차이는 [`lifecycle-and-footwear.md`](lifecycle-and-footwear.md)에 정리했습니다.
+
 ### 1-B. 조선 궁궐·한옥 vs 자금성(Forbidden City) vs 일본 성·신사
 
 | 구분 | 조선 궁궐·한옥 | 중국 자금성 | 일본 성·신사 |
@@ -168,6 +170,7 @@ kimono, yukata, furisode, wide obi sash, obi bow at the back, straight tubular k
 | 정자관 | `eboshi, Chinese scholar cap with wings, turban, baseball cap` |
 | 족두리·화관·첩지·비녀 | `geisha kanzashi, Chinese phoenix crown, tall crown with hanging beads, western tiara` |
 | 꽃신·태사혜·버선 | `geta, zori, tabi socks with split toe, Chinese lotus shoes, bound feet, high heels` |
+| 나막신(비 오는 날) | `geta, flat wooden sandal board, Y-shaped thong strap, hanao, zori, tabi split-toe socks, kimono` |
 | 부채 | `Japanese sensu, Chinese silk fan with long tassel, feather fan` |
 | 곤룡포·익선관 (왕) | `yellow dragon robe, mandarin collar, braided queue, Qing hat with peacock feather, horse-hoof cuffs, Ming crown with hanging beads, twelve-emblem robe, Japanese sokutai, kanmuri` |
 | 적의·대수 (왕비) | `Chinese phoenix crown with dangling beads, Ming empress dragon robe, hanfu, qixiong ruqun, kimono, uchikake, wide obi, junihitoe, western tiara, veil` |
@@ -304,7 +307,7 @@ Forbidden City, Chinese imperial palace, yellow glazed tile roof, golden roof, b
 - [ ] **치마 실루엣**: 가슴 바로 아래에서 시작해 풍성하게 퍼지는가? (직선 통 실루엣이면 탈락)
 - [ ] **소매**: 곡선 배래가 보이는가? (직사각형 긴 소매면 기모노 위험)
 - [ ] **머리**: 쪽머리+비녀(또는 족두리·화관)인가? (간자시·긴 술 장식·높은 관이면 탈락)
-- [ ] **신발**: 꽃신·태사혜·버선인가? (게타·조리·나막신이면 탈락)
+- [ ] **신발**: 꽃신·태사혜·버선인가? (게타·조리·다비면 탈락. **나막신은 비 오는 날 한정**이며 판자+발가락 Y자 끈이면 게타로 탈락 — [`lifecycle-and-footwear.md`](lifecycle-and-footwear.md) 5장)
 - [ ] **배경**: 기와가 회색~먹색이고 처마가 부드러운 곡선인가? (노란 기와·금빛 용마루·흰 천수각·도리이면 탈락)
 
 7점 중 5점 미만이면 네거티브를 늘려 **1회 재생성**한다. 재생성 때는 positive anchor를 맨 앞으로 옮기고,

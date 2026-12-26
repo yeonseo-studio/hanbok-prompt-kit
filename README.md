@@ -1,10 +1,11 @@
-# 👘 hanbok-prompt-kit · v0.3
+# 🇰🇷 hanbok-prompt-kit · v0.3.1
 
 > 한국 한복과 조선 고궁·한옥을 **AI 이미지·영상에서 정확하게** 그리기 위한 경량 프롬프트·구조 오픈소스 도감.
 > A lightweight open-source prompt & structure kit for Korean hanbok and Joseon palace/hanok backgrounds in AI image & video generation.
 
-**제작** yeonseo (연서AI스튜디오) · [@mokhyesoon](https://github.com/mokhyesoon) · **버전** v0.3.0 (2026-12-26) · **라이선스** MIT
+**제작** yeonseo (연서AI스튜디오) · [@mokhyesoon](https://github.com/mokhyesoon) · **버전** v0.3.1 (2026-12-26) · **라이선스** MIT
 
+> **v0.3.1 보너스 가이드 (갓 7종·망건·갓끈 · 생애주기 · 신발)**: 흑립·주립·백립·초립·패랭이·전립·삿갓의 구조·착용 맥락·양태 크기 변화와 갓끈·갓영·망건(`guides/gat-guide.md`), 남녀 생애주기별 한복(돌복→미혼→혼례→기혼→회갑→상례)과 신발·덧신(꽃신·태사혜·흑목화·짚신·미투리·나막신·버선·누비버선·타래버선, 한국 나막신 vs 일본 게타 구조 차이) (`guides/lifecycle-and-footwear.md`). **항목 63·공간 25·템플릿 18·샘플 8장은 v0.3 그대로**이며, v0.3.1은 새 가이드 2종만 추가했습니다(새 이미지 생성 없음).
 > **v0.3 추가 (생활·관리·군인·지역·아이·사계절·계급)**: 궁녀·상궁, 내관·내시, 무관 구군복, 포졸, 사또·수령, 어린이 색동 돌복, 기녀 한복, 서민 생활 한복, 제주 갈옷 / 저고리·치마·무지기·사폭바지·마고자·조끼 세부 / 방한모·토시 / 상평통보·마패·호패·주머니 / 지우산·청사초롱·부채·담뱃대·보자기·소반·놋그릇 + 11개 공간(동헌·주막·제주 돌담·서원·광화문·아미산·명정전·춘당지·중화전·숭정전·종묘 정전). **항목 32→63, 공간 14→25, 템플릿 T15~T18, 샘플 5→8장, 신규 가이드 3종**.
 > **v0.2**: 조선 왕 홍룡포·익선관·옥대, 왕비 적의·대수·금박 당의, 어보·어책·연, 어좌·일월오봉도, 왕비 침전 내부, 템플릿 T11~T14.
 
@@ -64,7 +65,9 @@ hanbok-prompt-kit/
 │  ├─ prompts-ready.md               9:16 / 16:9 실전 프롬프트 18종 (v0.3: T15~T18 추가)
 │  ├─ hanbok-anatomy.md              [신규] 한복 부위별 구조 용어 치트시트 (깃·동정·섶·고름·배래·스란단…)
 │  ├─ seasonal-hanbok.md             [신규] 남녀 사계절 한복 가이드 (겹옷·홑옷·솜옷/누비 + 복붙 스니펫 6종)
-│  └─ rank-and-class.md              [신규] 신분·품계별 복식 구분 치트시트 (+ 댕기·비녀 구분 표)
+│  ├─ rank-and-class.md              [신규] 신분·품계별 복식 구분 치트시트 (+ 댕기·비녀 구분 표)
+│  ├─ gat-guide.md                   [v0.3.1] 조선 갓 7종(흑립·주립·백립·초립·패랭이·전립·삿갓) + 갓끈·갓영·망건 + 양태 변화 + 영문 프롬프트·네거티브
+│  └─ lifecycle-and-footwear.md      [v0.3.1] 남녀 생애주기 한복(돌복→회갑→상례) + 신발·덧신(꽃신·태사혜·흑목화·짚신·미투리·나막신·버선) + 나막신 vs 게타 구분
 ├─ samples/
 │  ├─ README.md                     샘플 8장 생성 프롬프트 원문·검수 결과 기록
 │  ├─ joseon_woman_dangui_9x16.png   조선 여성 당의/치마저고리 (9:16)
@@ -170,6 +173,7 @@ chochin, no neon, no modern signage.
 혼동 방지 문구는 [`guides/anti-confusion-negative.md`](guides/anti-confusion-negative.md)에 있습니다.
 부위별 구조는 [`guides/hanbok-anatomy.md`](guides/hanbok-anatomy.md), 사계절은 [`guides/seasonal-hanbok.md`](guides/seasonal-hanbok.md),
 신분·품계·댕기/비녀는 [`guides/rank-and-class.md`](guides/rank-and-class.md)를 보세요.
+**[v0.3.1]** 갓 7종·망건·갓끈은 [`guides/gat-guide.md`](guides/gat-guide.md), 생애주기 한복·신발·덧신(나막신 vs 게타 포함)은 [`guides/lifecycle-and-footwear.md`](guides/lifecycle-and-footwear.md)에 있습니다.
 
 ### 4. 검증
 
@@ -250,9 +254,11 @@ python3 scripts/build_catalog.py && python3 scripts/build_palace.py && python3 s
 
 ## English summary
 
-**hanbok-prompt-kit v0.3** is a compact, source-checked prompt and structure kit for generating
+**hanbok-prompt-kit v0.3.1** is a compact, source-checked prompt and structure kit for generating
 **Korean hanbok** and **Joseon palace / hanok / local places** with AI image and video models.
 
+- `guides/gat-guide.md` **(v0.3.1)** — **7 Joseon gat hats** (heungnip black gat, jurip crimson gat, baengnip white mourning gat, chorip yellow bamboo youth hat, paeraengi open-weave commoner hat, jeollip felt military gat, satgat deep reed cone) with anatomy, chin-cord (gatkkeun) and horsehair manggeon details, a brim-size timeline from the 15th to the 19th century, whole copy-paste English prompt blocks, and strict negatives against Japanese sugegasa/jingasa, Chinese douli, Qing court hats and Western fedoras.
+- `guides/lifecycle-and-footwear.md` **(v0.3.1)** — male & female **life-stage hanbok** (dolbok → childhood → unmarried → wedding → married → 60th birthday → mourning) plus **shoes and sockwear** (kkotshin danghye/unhye/suhye, taesahye, heukmokhwa, jipsin, mituri, namaksin, beoseon, nubi-beoseon, tarae-beoseon) with compact English tokens, a decisive **Korean namaksin vs Japanese geta** structure comparison, and a shared shoe negative (`no geta, no zori, no tabi split-toe socks`).
 - `data/catalog.json` — **63 entries**: 3 historical periods; 13 women's (incl. queen's jeogui, geumbak dangui, court lady sanggung,
   gisaeng hanbok, jeogori/chima variants, mujigi underskirt); 13 men's (incl. king's gonryongpo, eunuch naegwan, gugunbok military
   officer, pojol police soldier, satto magistrate, sapok baji, magoja, joeggi); 1 child (saekdong dolbok); 2 folk/regional
@@ -276,7 +282,7 @@ python3 scripts/build_catalog.py && python3 scripts/build_palace.py && python3 s
 - `guides/rank-and-class.md` — rank and class cheat sheet (royal dragon badges, civil crane vs military tiger, rank belts, commoners,
   and a daenggi / binyeo hair-ornament table).
 - `samples/` — **8 visually checked 9:16 sample images** (3 new in v0.3: gugunbok officer, saekdong dolbok child, Jeju garot woman).
-- `SOURCES.md` — source URLs, verified facts, and KOGL license notes (no text, photos or drawings copied).
+- `SOURCES.md` — source URLs, verified facts, and KOGL license notes (no text, photos or drawings copied). Section 2-D lists the v0.3.1 hat/footwear/lifecycle sources.
 
 **License**: MIT for code and prompt text; source facts follow each institution's public license (see `SOURCES.md`).
 **Author**: yeonseo (연서AI스튜디오) · [@mokhyesoon](https://github.com/mokhyesoon)
