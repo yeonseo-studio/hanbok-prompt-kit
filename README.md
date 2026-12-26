@@ -1,9 +1,11 @@
-# 🇰🇷 hanbok-prompt-kit · v0.3.2
+# 🇰🇷 hanbok-prompt-kit · v0.3.3
 
 > 한국 한복과 조선 고궁·한옥을 **AI 이미지·영상에서 정확하게** 그리기 위한 경량 프롬프트·구조 오픈소스 도감.
 > A lightweight open-source prompt & structure kit for Korean hanbok and Joseon palace/hanok backgrounds in AI image & video generation.
 
-**제작** yeonseo (연서AI스튜디오) · [@mokhyesoon](https://github.com/mokhyesoon) · **버전** v0.3.2 (2026-12-26) · **라이선스** MIT
+**제작** yeonseo (연서AI스튜디오) · [@mokhyesoon](https://github.com/mokhyesoon) · **버전** v0.3.3 (2026-12-26) · **라이선스** MIT
+
+> **v0.3.3 참고 유튜브 추가**: 한복 복식 공부용 **참고 유튜브 채널·영상 5개**를 [`SOURCES.md`](SOURCES.md) 2-E절과 아래 [참고 유튜브](#-참고-유튜브--외부-학습-참고-링크-v033) 표에 링크로만 추가했습니다. 영상·이미지·대본은 내려받거나 복제·AI 학습에 사용하지 않았고(0건), 공식 제휴·후원·검수·감수 관계가 없습니다. 항목 63·공간 25·템플릿 18·샘플 11장은 그대로입니다.
 
 > **v0.3.2 샘플 추가 (갓 3종)**: 갓 가이드의 **주립(주칠 갓)·백립(흰 베 갓)·삿갓** 검증 샘플 3장을 `images` 명령으로 새로 생성해 `samples/`에 추가하고 `guides/gat-guide.md` 상단 미리보기 표에 연결했습니다(**샘플 8→11장**). 항목 63·공간 25·템플릿 18은 그대로입니다.
 
@@ -63,7 +65,7 @@ AI 이미지·영상 모델에 "Korean traditional dress" 또는 "Asian palace"�
 hanbok-prompt-kit/
 ├─ README.md                         이 문서 (한국어 + English summary)
 ├─ LICENSE                           MIT License
-├─ SOURCES.md                        출처 URL·확인 사실·공공누리 라이선스 메모 (v0.3 추가 출처 포함)
+├─ SOURCES.md                        출처 URL·확인 사실·공공누리 라이선스 메모 (v0.3~v0.3.3 추가 출처·참고 유튜브 포함)
 ├─ data/
 │  ├─ catalog.json                   한복 복식·머리·장신구·소품 63항목 (구조화 JSON)
 │  └─ palace-backgrounds.json        조선 궁궐·한옥·지방·제주·서원 배경 25곳 (구조화 JSON)
@@ -241,12 +243,29 @@ python3 scripts/build_catalog.py && python3 scripts/build_palace.py && python3 s
 
 ---
 
+## 📺 참고 유튜브 — 외부 학습 참고 링크 (v0.3.3)
+
+> **외부 참고 링크 전용**: 아래 5개 채널·영상은 한복의 착용·구성·고증을 눈으로 공부하기 위한 **외부 참고 링크**입니다. 영상·이미지·자막·대본을 내려받아 저장하거나, AI 학습에 사용하거나, 복제한 것은 **0건**입니다. 이 키트는 아래 창작자·기관과 **공식 제휴·후원·검수·감수·보증 관계가 없으며**, 공식 승인·감독을 받은 것이 아닙니다. 저작권은 각 창작자·기관에 있으므로 재사용 시 원 채널의 이용 조건을 직접 확인하세요.
+
+| # | 채널 · 영상 | 링크 | 공부 포인트 |
+|---|---|---|---|
+| 1 | 한복진흥센터 (`@officialhackr`) — 한국공예디자인문화진흥원 공식 기관 | [유튜브 채널](https://www.youtube.com/channel/UCvzRQ8USmFYdekLPCriSLaQ) | `한복마름방` 전통 한복 패턴·제작 교육(장저고리·누비·보자기), `#힙한복단`, `한복웨이브` |
+| 2 | 김사다함 (`@sadaham_kym`) — 남자 전통 한복 생활인 (2023 한복진흥센터 한복홍보대사) | [유튜브 채널](https://www.youtube.com/@sadaham_kym) | 도포·철릭·액주름포·행전·쓰개 등 실생활 착용·고증 |
+| 3 | 한복씨 (`@hanbok_c`) | [유튜브 채널](https://www.youtube.com/channel/UCl4nYS_f6QtgHKYtgnImFAQ) | 여성 한복 일상 착용과 현대적 재해석·확장성 |
+| 4 | 원광디지털대학교 한국복식과학학과 — 조선시대 왕의 '출근룩' 익선관복 해설 | [유튜브 영상](https://www.youtube.com/watch?v=jc8ZsnyJfvI) | 곤룡포·익선관·옥대·화 착용 순서와 복식 디테일 학술 해설 |
+| 5 | 영화의상 리뷰 Costume Reviewer — 넷플릭스 《동궁》 의상 집중 리뷰 | [유튜브 영상](https://www.youtube.com/watch?v=f22V6uY-WPI) | 조선 전기·후기 혼재 디테일, 용보·와룡관·여성단령·적의·볼끼·풍차·구천·소창의·상례복·족두리·너울 해설 |
+
+자세한 확인 메모와 라이선스 주의는 [`SOURCES.md`](SOURCES.md) 2-E절에 있습니다.
+
+---
+
 ## 라이선스
 
 - **코드·프롬프트·카탈로그 텍스트**: [MIT License](LICENSE) © 2026 yeonseo
 - **참고한 사실·자료**: 각 기관의 공공누리(KOGL) 유형 또는 이용 조건을 따릅니다. 자세한 내용은 [`SOURCES.md`](SOURCES.md)의
   라이선스 메모를 확인하세요.
 - 원문 이미지·문장은 복제하지 않았고, 공식 자료의 **사실을 요약**해 새 프롬프트로 작성했습니다.
+- **v0.3.3 참고 유튜브 링크**: 외부 학습·참고용 링크로만 소개하며, 영상·이미지·자막·대본은 내려받거나 복제·AI 학습에 사용하지 않았습니다. 해당 창작자·기관과 공식 제휴·후원·검수·감수·보증 관계가 없습니다.
 
 ---
 
@@ -264,7 +283,7 @@ python3 scripts/build_catalog.py && python3 scripts/build_palace.py && python3 s
 
 ## English summary
 
-**hanbok-prompt-kit v0.3.2** is a compact, source-checked prompt and structure kit for generating
+**hanbok-prompt-kit v0.3.3** is a compact, source-checked prompt and structure kit for generating
 **Korean hanbok** and **Joseon palace / hanok / local places** with AI image and video models.
 
 - `guides/gat-guide.md` **(v0.3.1)** — **7 Joseon gat hats** (heungnip black gat, jurip crimson gat, baengnip white mourning gat, chorip yellow bamboo youth hat, paeraengi open-weave commoner hat, jeollip felt military gat, satgat deep reed cone) with anatomy, chin-cord (gatkkeun) and horsehair manggeon details, a brim-size timeline from the 15th to the 19th century, whole copy-paste English prompt blocks, and strict negatives against Japanese sugegasa/jingasa, Chinese douli, Qing court hats and Western fedoras.
@@ -292,7 +311,7 @@ python3 scripts/build_catalog.py && python3 scripts/build_palace.py && python3 s
 - `guides/rank-and-class.md` — rank and class cheat sheet (royal dragon badges, civil crane vs military tiger, rank belts, commoners,
   and a daenggi / binyeo hair-ornament table).
 - `samples/` — **11 visually checked 9:16 sample images** (3 new in v0.3.2: red jurip official, white baengnip mourner, satgat traveler; v0.3 added gugunbok officer, saekdong dolbok child, Jeju garot woman).
-- `SOURCES.md` — source URLs, verified facts, and KOGL license notes (no text, photos or drawings copied). Section 2-D lists the v0.3.1 hat/footwear/lifecycle sources.
+- `SOURCES.md` — source URLs, verified facts, and KOGL license notes (no text, photos or drawings copied). Section 2-D lists the v0.3.1 hat/footwear/lifecycle sources, and section 2-E lists the **v0.3.3 reference YouTube channels/videos** as external study links only (no footage, images or scripts downloaded, copied or used for AI training; no official endorsement, review, supervision or affiliation with any creator or institution).
 
 **License**: MIT for code and prompt text; source facts follow each institution's public license (see `SOURCES.md`).
 **Author**: yeonseo (연서AI스튜디오) · [@mokhyesoon](https://github.com/mokhyesoon)
@@ -306,3 +325,4 @@ python3 scripts/build_catalog.py && python3 scripts/build_palace.py && python3 s
 - 모든 프롬프트는 2026-12-26 기준의 주요 모델(Flow/Veo, Midjourney, Nano Banana 계열)에서 검증한 문구를 기반으로 하지만,
   모델 업데이트에 따라 결과가 달라질 수 있습니다.
 - 샘플 이미지는 **AI 생성 검증용**이며 실제 유물 사진이 아닙니다.
+- v0.3.3에 추가한 유튜브 채널·영상 5개는 **외부 학습·참고 링크**일 뿐이며, 이 키트와 공식 제휴·후원·검수·감수·보증 관계가 없습니다. 영상·이미지·대본은 내려받거나 복제·AI 학습에 사용하지 않았습니다.
