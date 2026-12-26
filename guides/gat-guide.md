@@ -1,8 +1,22 @@
-# Gat Guide · 조선의 갓 7종 — 흑립·주립·백립·초립·패랭이·전립·삿갓 (v0.3.1)
+# Gat Guide · 조선의 갓 7종 — 흑립·주립·백립·초립·패랭이·전립·삿갓 (v0.3.2)
 
 > **Korean gat hats for AI prompts** — 7 Joseon headwear types with copy-paste English blocks, chin-cord (갓끈·갓영) and headband (망건) details, a brim-size timeline, and strict negatives against Japanese, Chinese and Western hats.
 > 조선의 관모는 **모자집(帽屋)과 양태(凉太)** 라는 뚜렷한 두 부분 구조가 시그니처입니다. AI 모델은 "Korean hat"만으로는 **일본 삿갓(스게가사·진가사)**, **중국 삿갓(두립)**, **청 관리 삭갑(공작 깃·붉은 술)**, **서양 페도라**로 미끄러지기 쉽습니다. 이 문서는 갓 한 종류씩 **구조·재료·색·착용 맥락**을 고정하고, 바로 붙여넣는 영문 프롬프트와 전용 네거티브를 줍니다.
 > (원문·사진 복제 0건. 사실 요약 출처·공공누리 메모는 [`SOURCES.md`](../SOURCES.md) 2-D장. 구조 앵커는 [`hanbok-anatomy.md`](hanbok-anatomy.md), 신분표는 [`rank-and-class.md`](rank-and-class.md), 전체 네거티브는 [`anti-confusion-negative.md`](anti-confusion-negative.md)와 함께 쓰세요.)
+
+---
+
+## 🖼️ 샘플 미리보기 — 주립 · 백립 · 삿갓 (v0.3.2, 3장)
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="../samples/joseon_gat_jurip_9x16.png" alt="조선 주립(주칠 갓) + 당상관 (9:16)" width="240"><br><sub><b>주립 · 朱笠 (주칠 갓)</b><br>주홍 옻칠 원통 모옥 + 넓은 양태 · 검은 망건 · 호박 구슬 갓끈 · 감색 철릭 · 궁장</sub></td>
+    <td align="center" width="33%"><img src="../samples/joseon_gat_baengnip_9x16.png" alt="조선 백립(흰 베 갓) + 삼베 상복 (9:16)" width="240"><br><sub><b>백립 · 白笠 (흰 베 갓)</b><br>흰 베 덮은 원통 모옥 + 양태 · 흰 베 띠 · 미표백 삼베 상복 · 한옥 대문 마당</sub></td>
+    <td align="center" width="33%"><img src="../samples/joseon_gat_satgat_9x16.png" alt="조선 삿갓 + 미표백 베·짚신·안개 산길 (9:16)" width="240"><br><sub><b>삿갓 · 蘆笠 (대오리 원뿔)</b><br>촘촘히 결은 한 덩어리 원뿔 + 짙은 테두리 · 베 턱끈 · 미표백 베 · 짚신 · 안개 산길</sub></td>
+  </tr>
+</table>
+
+> 위 3장은 v0.3.2에서 `images` 명령으로 프롬프트만으로 새로 생성한 검증용 컷(756×1344, 9:16)이며 실제 유물 사진이 아닙니다. 원문 프롬프트·검수 메모는 [`samples/README.md`](../samples/README.md) 9~11번에 있습니다.
 
 ---
 
@@ -95,6 +109,8 @@ Vertical 9:16 full-body portrait of a senior Korean Joseon official in military 
 
 **전용 네거티브**: `Qing red-tasseled conical hat, Chinese mandarin hat with finial, Vietnamese red headdress, Japanese eboshi, santa hat, red turban, Chinese opera helmet, samurai kabuto, gold crown, phoenix bridal crown`
 
+> 샘플: [`joseon_gat_jurip_9x16.png`](../samples/joseon_gat_jurip_9x16.png) — 넓은 양태·호박 구슬 갓끈의 간략형(호수·공작 깃 입식 없음) 주립, v0.3.2 컷.
+
 ---
 
 ### 4-3. 백립 (白笠) · Baengnip — White mourning gat
@@ -112,6 +128,8 @@ Vertical 9:16 full-body portrait of a Korean Joseon mourner in mourning dress: a
 ```
 
 **전용 네거티브**: `hachimaki, Japanese white headband, Chinese white mourning cap, kasa, nurse cap, chef hat, nun veil, modern black mourning ribbon, funeral veil, kimono, hanfu`
+
+> 샘플: [`joseon_gat_baengnip_9x16.png`](../samples/joseon_gat_baengnip_9x16.png) — 흰 베로 덮은 원통 모옥·양태에 흰 베 띠와 미표백 삼베 상복을 입은 v0.3.2 컷.
 
 ---
 
@@ -184,6 +202,8 @@ Vertical 9:16 full-body portrait of a Korean Joseon farmer in the rain: a satgat
 ```
 
 **전용 네거티브**: `Chinese douli, Vietnamese non la, Japanese sugegasa, kasa, shallow low cone straw hat, chin cord, straw sombrero, cowboy hat, sun hat, bucket hat, pith helmet, kimono, hanfu`
+
+> 샘플: [`joseon_gat_satgat_9x16.png`](../samples/joseon_gat_satgat_9x16.png) — 맑은 안개 산길 여행자 변형(중간~깊은 원뿔·짙은 테두리·베 턱끈)의 v0.3.2 컷.
 
 ---
 

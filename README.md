@@ -1,9 +1,11 @@
-# 🇰🇷 hanbok-prompt-kit · v0.3.1
+# 🇰🇷 hanbok-prompt-kit · v0.3.2
 
 > 한국 한복과 조선 고궁·한옥을 **AI 이미지·영상에서 정확하게** 그리기 위한 경량 프롬프트·구조 오픈소스 도감.
 > A lightweight open-source prompt & structure kit for Korean hanbok and Joseon palace/hanok backgrounds in AI image & video generation.
 
-**제작** yeonseo (연서AI스튜디오) · [@mokhyesoon](https://github.com/mokhyesoon) · **버전** v0.3.1 (2026-12-26) · **라이선스** MIT
+**제작** yeonseo (연서AI스튜디오) · [@mokhyesoon](https://github.com/mokhyesoon) · **버전** v0.3.2 (2026-12-26) · **라이선스** MIT
+
+> **v0.3.2 샘플 추가 (갓 3종)**: 갓 가이드의 **주립(주칠 갓)·백립(흰 베 갓)·삿갓** 검증 샘플 3장을 `images` 명령으로 새로 생성해 `samples/`에 추가하고 `guides/gat-guide.md` 상단 미리보기 표에 연결했습니다(**샘플 8→11장**). 항목 63·공간 25·템플릿 18은 그대로입니다.
 
 > **v0.3.1 보너스 가이드 (갓 7종·망건·갓끈 · 생애주기 · 신발)**: 흑립·주립·백립·초립·패랭이·전립·삿갓의 구조·착용 맥락·양태 크기 변화와 갓끈·갓영·망건(`guides/gat-guide.md`), 남녀 생애주기별 한복(돌복→미혼→혼례→기혼→회갑→상례)과 신발·덧신(꽃신·태사혜·흑목화·짚신·미투리·나막신·버선·누비버선·타래버선, 한국 나막신 vs 일본 게타 구조 차이) (`guides/lifecycle-and-footwear.md`). **항목 63·공간 25·템플릿 18·샘플 8장은 v0.3 그대로**이며, v0.3.1은 새 가이드 2종만 추가했습니다(새 이미지 생성 없음).
 > **v0.3 추가 (생활·관리·군인·지역·아이·사계절·계급)**: 궁녀·상궁, 내관·내시, 무관 구군복, 포졸, 사또·수령, 어린이 색동 돌복, 기녀 한복, 서민 생활 한복, 제주 갈옷 / 저고리·치마·무지기·사폭바지·마고자·조끼 세부 / 방한모·토시 / 상평통보·마패·호패·주머니 / 지우산·청사초롱·부채·담뱃대·보자기·소반·놋그릇 + 11개 공간(동헌·주막·제주 돌담·서원·광화문·아미산·명정전·춘당지·중화전·숭정전·종묘 정전). **항목 32→63, 공간 14→25, 템플릿 T15~T18, 샘플 5→8장, 신규 가이드 3종**.
@@ -11,7 +13,7 @@
 
 ---
 
-## 🖼️ 샘플 미리보기 (8장 · 모두 AI 생성 창작 컷)
+## 🖼️ 샘플 미리보기 (11장 · 모두 AI 생성 창작 컷)
 
 <table>
   <tr>
@@ -27,11 +29,16 @@
   <tr>
     <td align="center" width="33%"><img src="samples/joseon_child_saekdong_9x16.png" alt="어린이 색동 돌복·한옥 마당 (9:16)" width="240"><br><sub><b>어린이 · 색동 돌복</b><br>오방색 색동 소매 · 다홍 치마 · 돌띠 · 복건 · 타래버선</sub></td>
     <td align="center" width="33%"><img src="samples/jeju_garot_stonewall_9x16.png" alt="제주 갈옷·현무암 돌담길·초가 (9:16)" width="240"><br><sub><b>제주 갈옷 · 돌담길</b><br>감물 들인 붉은 갈색 · 현무암 돌담 · 새줄 얽은 초가</sub></td>
+    <td align="center" width="33%"><img src="samples/joseon_gat_jurip_9x16.png" alt="조선 주립(주칠 갓)·당상관·궁장 (9:16)" width="240"><br><sub><b>조선 주립 · 朱笠 (주칠 갓)</b><br>주홍 옻칠 모옥·넓은 양태 · 검은 망건 · 호박 구슬 갓끈 · 감색 철릭</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><img src="samples/joseon_gat_baengnip_9x16.png" alt="조선 백립(흰 베 갓)·삼베 상복·한옥 마당 (9:16)" width="240"><br><sub><b>조선 백립 · 白笠 (흰 베 갓)</b><br>흰 베 덮은 모옥·양태 · 흰 베 띠 · 미표백 삼베 상복</sub></td>
+    <td align="center" width="33%"><img src="samples/joseon_gat_satgat_9x16.png" alt="조선 삿갓·미표백 베·짚신·안개 산길 (9:16)" width="240"><br><sub><b>조선 삿갓 · 蘆笠 (대오리 원뿔)</b><br>촘촘한 한 덩어리 원뿔 · 짙은 테두리 · 베 턱끈 · 짚신 · 안개 산길</sub></td>
     <td align="center" width="33%"></td>
   </tr>
 </table>
 
-> 샘플 8장은 모두 프롬프트만으로 AI 생성한 검증용 이미지(756×1344, 9:16)입니다. 생성 원문 프롬프트와 검수 결과는 [`samples/README.md`](samples/README.md)에 있습니다.
+> 샘플 11장은 모두 프롬프트만으로 AI 생성한 검증용 이미지(756×1344, 9:16)입니다. 생성 원문 프롬프트와 검수 결과는 [`samples/README.md`](samples/README.md)에 있습니다.
 > 모든 샘플은 새로 AI 생성한 순수 창작 컷이며, 박물관·기관 사진·도면을 복제·저장한 것은 0건입니다.
 
 ---
@@ -69,7 +76,7 @@ hanbok-prompt-kit/
 │  ├─ gat-guide.md                   [v0.3.1] 조선 갓 7종(흑립·주립·백립·초립·패랭이·전립·삿갓) + 갓끈·갓영·망건 + 양태 변화 + 영문 프롬프트·네거티브
 │  └─ lifecycle-and-footwear.md      [v0.3.1] 남녀 생애주기 한복(돌복→회갑→상례) + 신발·덧신(꽃신·태사혜·흑목화·짚신·미투리·나막신·버선) + 나막신 vs 게타 구분
 ├─ samples/
-│  ├─ README.md                     샘플 8장 생성 프롬프트 원문·검수 결과 기록
+│  ├─ README.md                     샘플 11장 생성 프롬프트 원문·검수 결과 기록
 │  ├─ joseon_woman_dangui_9x16.png   조선 여성 당의/치마저고리 (9:16)
 │  ├─ joseon_scholar_dopo_9x16.png   조선 선비 도포+흑립 (9:16)
 │  ├─ joseon_palace_background_9x16.png  조선 고궁 배경 (9:16, 인물 없음)
@@ -77,7 +84,10 @@ hanbok-prompt-kit/
 │  ├─ joseon_queen_jeogui_9x16.png       조선 왕비 적의·대수 대례복 (9:16)
 │  ├─ joseon_military_gugunbok_9x16.png  [v0.3] 무관 구군복 + 동헌 (9:16)
 │  ├─ joseon_child_saekdong_9x16.png     [v0.3] 어린이 색동 돌복 + 한옥 마당 (9:16)
-│  └─ jeju_garot_stonewall_9x16.png      [v0.3] 제주 갈옷 + 현무암 돌담길 (9:16)
+│  ├─ jeju_garot_stonewall_9x16.png      [v0.3] 제주 갈옷 + 현무암 돌담길 (9:16)
+│  ├─ joseon_gat_jurip_9x16.png          [v0.3.2] 주립(주칠 갓) + 당상관·궁장 (9:16)
+│  ├─ joseon_gat_baengnip_9x16.png       [v0.3.2] 백립(흰 베 갓) + 삼베 상복 (9:16)
+│  └─ joseon_gat_satgat_9x16.png         [v0.3.2] 삿갓 + 미표백 베·짚신·안개 산길 (9:16)
 └─ scripts/
    ├─ build_catalog.py              catalog.json 재생성 스크립트 (v0.3 항목은 v03_catalog_items.py에서 불러옴)
    ├─ build_palace.py               palace-backgrounds.json 재생성 스크립트 (v0.3 공간은 v03_palace_spaces.py)
@@ -254,7 +264,7 @@ python3 scripts/build_catalog.py && python3 scripts/build_palace.py && python3 s
 
 ## English summary
 
-**hanbok-prompt-kit v0.3.1** is a compact, source-checked prompt and structure kit for generating
+**hanbok-prompt-kit v0.3.2** is a compact, source-checked prompt and structure kit for generating
 **Korean hanbok** and **Joseon palace / hanok / local places** with AI image and video models.
 
 - `guides/gat-guide.md` **(v0.3.1)** — **7 Joseon gat hats** (heungnip black gat, jurip crimson gat, baengnip white mourning gat, chorip yellow bamboo youth hat, paeraengi open-weave commoner hat, jeollip felt military gat, satgat deep reed cone) with anatomy, chin-cord (gatkkeun) and horsehair manggeon details, a brim-size timeline from the 15th to the 19th century, whole copy-paste English prompt blocks, and strict negatives against Japanese sugegasa/jingasa, Chinese douli, Qing court hats and Western fedoras.
@@ -281,7 +291,7 @@ python3 scripts/build_catalog.py && python3 scripts/build_palace.py && python3 s
   with 6 ready-to-paste snippets.
 - `guides/rank-and-class.md` — rank and class cheat sheet (royal dragon badges, civil crane vs military tiger, rank belts, commoners,
   and a daenggi / binyeo hair-ornament table).
-- `samples/` — **8 visually checked 9:16 sample images** (3 new in v0.3: gugunbok officer, saekdong dolbok child, Jeju garot woman).
+- `samples/` — **11 visually checked 9:16 sample images** (3 new in v0.3.2: red jurip official, white baengnip mourner, satgat traveler; v0.3 added gugunbok officer, saekdong dolbok child, Jeju garot woman).
 - `SOURCES.md` — source URLs, verified facts, and KOGL license notes (no text, photos or drawings copied). Section 2-D lists the v0.3.1 hat/footwear/lifecycle sources.
 
 **License**: MIT for code and prompt text; source facts follow each institution's public license (see `SOURCES.md`).

@@ -1,10 +1,12 @@
-# Samples · 검증용 AI 생성 샘플 (8장)
+# Samples · 검증용 AI 생성 샘플 (11장)
 
 모든 샘플은 `images` 명령으로 **프롬프트만으로** 생성한 AI 이미지이며 실제 유물·유적 사진이 아닙니다.
 `guides/anti-confusion-negative.md`의 체크리스트로 육안 검수했습니다. (생성·검수: 2026-12-26)
 
 > v0.2에서 **조선 왕 곤룡포·익선관·어좌·일월오봉도**, **조선 왕비 적의·대수** 정통 샘플 2장을 추가했습니다.
 > v0.3에서 **무관 구군복 + 동헌**, **어린이 색동 돌복 + 한옥 마당**, **제주 갈옷 + 현무암 돌담길** 샘플 3장을 추가했습니다.
+> v0.3.2에서 갓 가이드용 **주립(주칠 갓) + 당상관**, **백립(흰 베 갓) + 삼베 상복**, **삿갓 + 미표백 베·짚신·안개 산길** 샘플 3장을 추가했습니다(8→11장).
+> 같은 날 v0.3.2 갓 샘플 9~11번 3장은 **20~30대 훈남 배우 버전**(20대 후반·깔끔한 면도·자연스러운 피부 질감)으로 다시 생성해 같은 파일명으로 교체했습니다. 갓·망건·갓끈·복식 구조 앵커는 유지했고, 원문 프롬프트와 검수 메모도 재생성본 기준으로 갱신했습니다.
 > 모든 이미지는 프롬프트로 새로 생성한 순수 창작 컷이며, 박물관·기관 사진·도면을 복제·저장한 것은 0건입니다.
 
 | 파일 | 크기 | 비율 | 내용 |
@@ -17,6 +19,9 @@
 | `joseon_military_gugunbok_9x16.png` · v0.3 | 756×1344 | 9:16 | 조선 무관 구군복(전립·동다리·전복·전대·환도) + 동헌 |
 | `joseon_child_saekdong_9x16.png` · v0.3 | 756×1344 | 9:16 | 어린이 색동 돌복(오방색 색동 소매·다홍 치마·돌띠·복건·타래버선) + 한옥 마당 |
 | `jeju_garot_stonewall_9x16.png` · v0.3 | 756×1344 | 9:16 | 제주 갈옷(감물 들인 붉은 갈색) + 현무암 돌담길·새줄 얽은 초가 |
+| `joseon_gat_jurip_9x16.png` · v0.3.2 | 756×1344 | 9:16 | 조선 주립(짙은 주홍 옻칠 갓·검은 망건·호박 구슬 갓끈) + 감색 철릭 관복 + 궁장·박석 마당 — 20대 후반 훈남 버전 |
+| `joseon_gat_baengnip_9x16.png` · v0.3.2 | 756×1344 | 9:16 | 조선 백립(흰 베로 덮은 갓·흰 베 띠) + 미표백 삼베 상복 + 한옥 대문 마당 — 20대 후반 훈남 버전 |
+| `joseon_gat_satgat_9x16.png` · v0.3.2 | 756×1344 | 9:16 | 조선 삿갓(촘촘히 결은 대오리 원뿔·짙은 테두리·베 턱끈) + 미표백 베·짚신 + 안개 산길 — 20대 후반 훈남 버전 |
 
 ---
 
@@ -211,3 +216,71 @@ Vertical 9:16 photorealistic full-body portrait of a Korean Jeju island woman we
 - **혼동 요소**: 오키나와 붉은 기와·류큐 복식·일본 민카·한푸·중국 농부복·현대 우비 없음. 텍스트·워터마크 없음. ✅
 
 > 메모: 상의 앞자락 아래에 작은 패치 주머니가 1개 보이고(전통 갈적삼은 주머니 없음), 겉옷이 약간 셔츠처럼 보이는 부분이 있다. 다만 갈색 감물·돌담·초가·새줄·베 두건·짚신 등 핵심 요소는 정확하므로 채택했다. 주머니를 지우려면 프롬프트에 `plain and without pockets`를 상의 문장 뒤에 바로 붙여 다시 생성하면 된다.
+
+---
+
+## 9. `joseon_gat_jurip_9x16.png` · v0.3.2 (20~30대 훈남 버전 재생성)
+
+### 사용한 프롬프트 (생성 원문 · 2026-12-26 재생성)
+
+```
+Vertical 9:16 photorealistic full-body portrait of a handsome Korean man in his mid-to-late twenties, clean-shaven, with a calm charismatic K-drama sageuk officer gaze and natural realistic skin showing fine pores, standing in a Joseon palace stone courtyard next to a grey-tiled palace wall: on his head a jurip, a Korean gat lacquered in dark vermilion red, with a cylindrical crown of fine translucent horsehair and bamboo ribs, slightly wider at the base and glowing faintly in the light, and a wide gently curved upturned brim; a black horsehair manggeon mesh headband with a thick lower band at the forehead, a neat topknot visible through the crown, and a beaded chin cord of amber beads with a thin black silk tie under the chin; a deep navy Joseon cheollik over-robe with crimson collar trim and crimson inner sleeves, a wide black leather belt with silver-plated round plaques, black leather mokhwa boots; upright stance, one hand resting on his belt; behind him a long grey giwa-tiled palace wall on a granite base and a quiet stone-paved courtyard, pine branches above; soft overcast morning light, 85mm portrait lens, natural film photograph skin texture, subtle natural imperfections, cinematic, authentic Korean Joseon jurip. Do not draw an older man, no beard, no mustache, no grey hair, no plastic airbrushed skin, no waxy doll-like face, no heavy makeup, no glossy AI skin, no Qing court hat, no feathered mandarin hat, no red-tasseled conical hat, no peacock feather, no Japanese samurai helmet, no kabuto, no jingasa, no eboshi, no kimono, no hanfu, no Western hat. No text, no watermark, correct hands with five fingers.
+```
+
+### 검수 결과
+
+- **인물·나이**: 20대 후반의 잘생긴 한국 남성, 깔끔한 면도(수염·수구레 없음), 차분하고 카리스마 있는 K-사극 무관의 시선. 피부는 미세한 음영·결이 살아 있는 자연스러운 필름 사진 질감으로, 플라스틱·인형 같은 AI 광택이나 진한 메이크업 없음. ✅
+- **주립 구조**: 흑립과 같은 2부 구조(원통형 모옥 + 넓고 완만하게 올라간 양태)가 **짙은 주홍·적갈색 옻칠**로 표현됨. 모옥에는 가는 세로 살과 가로 띠의 직조 결(말총·죽사 질감)이 비치고, 안쪽에 상투 윤곽이 어둡게 보임. 정수리 위 작은 꼭지 있음. ✅
+- **망건**: 갓 아래 이마를 두른 검은 망건 띠(편자)와 관자놀이 쪽 검은 그물 결이 보임. ✅
+- **갓끈**: 호박 구슬이 갓 양옆에서 볼 옆으로 내려와 가슴 앞에서 둥글게 이어지는 구슬 갓끈. 턱 아래에는 가는 검은 실끈을 매듭지어 늘어뜨림. ✅
+- **복식**: 짙은 감색 철릭형 관복, 자주색 깃 트임과 안소매, 흰 동정, 가슴 고름 매듭, 은빛 원판(은판) 장식이 달린 넓은 검은 가죽 허리띠, 검은 목화(가죽 장화). ✅
+- **자세·손**: 허리띠에 올린 왼손 엄지·네 손가락 정상, 늘어뜨린 오른손도 손가락 정상(손톱까지 자연스러움). ✅
+- **배경**: 회색 무유 기와 궁장(담장)과 화강암 기단, 궁궐 전각 지붕, 박석 마당, 소나무 가지. ✅
+- **혼동 요소**: 청 삭갑(공작 깃·붉은 술·정자), 만다린 모, 베트남 관모, 일본 가부토·사무라이·에보시·진가사, 기모노, 한푸, 서양 모자 없음. 텍스트·워터마크 없음. ✅
+
+> 메모: 20~30대 훈남 버전으로 다시 뽑으면서도 브리프의 "넓은 양태 + 장식 없는 호박 구슬 갓끈" 사양은 그대로 유지해 호수·공작 깃 입식이 없는 **간략형 주립**으로 생성했다. 갓끈 구슬이 가슴 위에서 U자로 모여 목걸이처럼 보이는 점, 모옥이 다소 낮고 양태가 넓은 점은 이전 v0.3.2 컷과 같다. 얼굴·손·복식 구조에 결함이 없어 채택. 입식이 들어간 버전이 필요하면 `guides/gat-guide.md` 4-2 프롬프트를 그대로 쓰면 된다.
+
+---
+
+## 10. `joseon_gat_baengnip_9x16.png` · v0.3.2 (20~30대 훈남 버전 재생성)
+
+### 사용한 프롬프트 (생성 원문 · 2026-12-26 재생성)
+
+```
+Vertical 9:16 photorealistic full-body portrait of a handsome Korean man in his mid-to-late twenties, clean-shaven, with a serene dignified expression and natural realistic skin showing fine pores, standing calmly outside a quiet hanok courtyard gate: on his head a baengnip, a white Korean gat with the same two-part gat shape as a black gat, a cylindrical crown and a wide gently upturned brim, entirely covered in matte off-white coarse hemp cloth stretched over a fine bamboo frame; a white cloth mourning headband at the forehead and a neat black topknot; a plain off-white unbleached coarse hemp mourning durumagi robe with a white overlapping collar, white cloth ties and wide sleeves, matching loose white hemp trousers tied at the ankle, white beoseon socks and simple dark shoes; hands clasped quietly in front; behind him a low grey giwa-tiled hanok wall and a quiet earthen courtyard with bare winter trees; pale overcast winter light, 85mm portrait lens, natural film photograph skin texture, subtle natural imperfections, cinematic, authentic Korean Joseon mourning attire. Do not draw an older man, no beard, no mustache, no grey hair, no plastic airbrushed skin, no waxy doll-like face, no heavy makeup, no glossy AI skin, no white fedora, no cowboy hat, no bucket hat, no sun hat, no chef hat, no nurse cap, no nun veil, no hachimaki, no Japanese white headband, no Chinese white mourning cap, no kasa, no kimono, no hanfu, no modern black mourning ribbon. No text, no watermark, correct hands with five fingers.
+```
+
+### 검수 결과
+
+- **인물·나이**: 20대 후반의 잘생긴 한국 남성, 깔끔한 면도, 차분하고 정갈한 표정. 피부는 자연스러운 톤과 음영이 살아 있고 AI 광택·진한 메이크업 없음. ✅
+- **백립 구조**: 흑립과 같은 원통형 모옥 + 넓고 완만히 올라간 양태가 **미표백 대마(삼베) 베**로 덮임. 모옥 표면의 성근 베 직조 결과 양태 밑면의 방사형 대나무 살 결이 비침. ✅
+- **머리 띠**: 이마를 감싸는 흰 베 띠(포망 계열)와 귀 위로 넘긴 검은 머리. 상투는 모옥 안에 들어가 보이지 않음. 턱 아래로 내려온 흰 끈이 목 앞에서 매듭지어짐. ✅
+- **상복(삼베)**: 미표백 베의 두루마기형 상복 — 흰 동정·교령 깃, 넓은 두리소매, 가슴 앞 흰 고름 매듭. 같은 베 바지에 발목 끈(행전 계열), 흰 버선 + 짙은 가죽신(코 부분 검은 보강). ✅
+- **얼굴·손**: 가슴 앞에 모은 두 손 — 위로 올린 손의 엄지와 네 손가락이 정상. 다만 작은 크기에서는 손가락 경계가 다소 뭉개져 보임(손가락 수·방향 이상 없음). ✅
+- **배경**: 회색 기와지붕의 한옥 대문과 목조 기둥, 흙·돌 담장, 마른 겨울 나무, 흙 마당 — 조용한 겨울 한옥 마당. ✅
+- **혼동 요소**: 서양 흰 페도라·카우보이 모자·버킷햇·썬햇·간호사 모자·셰프 모자·수녀 베일, 일본 하치마키·가사, 중국 흰 상복 모자, 기모노, 한푸, 현대 검은 상장 리본 없음. 텍스트·워터마크 없음. ✅
+
+> 메모: 20~30대 훈남 버전으로 재생성. 브리프의 "white cloth-covered / off-white baengnip + white cloth band + coarse hemp sambe" 사양을 모두 만족한다. 흰 베 띠가 이마를 두르고 턱끈이 목 앞에서 매듭지어지는 형태로, 가이드 4-3의 "white cloth band instead of a black manggeon"과 일치한다. 배경·구도는 이전 v0.3.2 컷과 거의 같고 인물만 20대 후반 면도 버전으로 바뀌었다. 결함 없어 채택.
+
+---
+
+## 11. `joseon_gat_satgat_9x16.png` · v0.3.2 (20~30대 훈남 버전 재생성)
+
+### 사용한 프롬프트 (생성 원문 · 2026-12-26 재생성)
+
+```
+Vertical 9:16 photorealistic full-body portrait of a handsome Korean man in his mid-to-late twenties, clean-shaven, with a subtle windswept natural look and natural realistic skin showing fine pores, a Joseon traveler walking along a misty mountain dirt trail: on his head a satgat, an authentic finely woven Korean conical hat woven from split bamboo and reed strips, a single seamless steep-to-medium cone from a small bound peak down to a wide edge, natural tan-brown weave with a dark bound rim along the wide edge, shading his face, a simple natural linen cord tied under his chin; a humble undyed off-white hemp durumagi robe tied with a cloth goreum, loose pale hemp trousers tied at the ankle, straw jipsin sandals, a small linen cloth bundle slung over one shoulder, a wooden staff in one hand; a dirt path winding between tall red pines and low granite rocks with thin morning mist, distant green mountain ridges; cool diffused dawn light, 85mm portrait lens, natural film photograph skin texture, subtle natural imperfections, cinematic, authentic Korean Joseon satgat. Do not draw an older man, no beard, no mustache, no grey hair, no plastic airbrushed skin, no waxy doll-like face, no heavy makeup, no glossy AI skin, no Japanese samurai kasa, no sugegasa, no jingasa, no Vietnamese non la, no flat palm-leaf cone, no Chinese douli, no wuxia veil hat, no bamboo hat with hanging gauze, no straw sombrero, no cowboy hat, no pith helmet, no kimono, no hakama. No text, no watermark, correct hands with five fingers.
+```
+
+### 검수 결과
+
+- **인물·나이**: 20대 후반의 잘생긴 한국 남성, 깔끔한 면도, 바람에 살짝 흐트러진 머리카락과 차분한 시선. 피부는 자연스러운 톤·결이 살아 있고 AI 광택 없음. ✅
+- **삿갓 구조**: 대오리·갈대를 촘촘히 결은 **한 덩어리 원뿔**(모자집·양태 구분 없음). 꼭대기 꼭지에서 넓은 가장자리까지 매끄럽게 내려오며, 가는 방사형 살과 촘촘한 가로 결이 뚜렷. 가장자리 둘레에 짙은 갈색의 **대나무 테두리**. 중간~깊은 원뿔로, 이마 위를 덮어 얼굴에 그늘이 짐. ✅
+- **턱끈**: 갓 안쪽에서 턱 아래로 내려와 목 앞에서 매듭짓고 짧게 늘어뜨린 자연 소재 베 끈. ✅
+- **복식**: 미표백 베의 두루마기형 겉옷(교령·흰 안깃, 가슴 앞 고름 매듭), 같은 베 바지(발목 끈), 발목 행전 위에 **짚신**(볼끈·코끈 있는 짚신, 맨발 착용). ✅ (참고: 이번 컷은 버선 없이 맨발에 짚신)
+- **소품·분위기**: 어깨에 멘 미표백 베 보따리(가슴 앞 매듭), 오른손의 나무 지팡이 — 소박한 조선 여행자. ✅
+- **배경**: 소나무 숲 산길, 화강암 바위, 안개 낀 능선 — 한국 산세. ✅
+- **손**: 지팡이를 쥔 오른손 엄지·네 손가락 정상, 늘어뜨린 왼손도 정상. ✅
+- **혼동 요소**: 일본 스게가사·가사·진가사·사무라이, 베트남 논라(매끈한 잎 하나), 중국 두립, 무협 베일·망사, 밀짚 솜브레로·카우보이·피스 헬멧, 기모노·하카마 없음. 텍스트·워터마크 없음. ✅
+
+> 메모: 20~30대 훈남 버전으로 재생성. 브리프의 "steep-to-medium conical bamboo/reed weave, dark edge rim, natural linen chin strap" 사양에 맞춘 **맑은 안개 산길 여행자 변형**이다. 다만 동아시아 원뿔형 모자의 공통 실루엣은 남으므로, 다른 문화 모자와 더 확실히 분리하려면 `steep deep umbrella cone`, `dark bound rim`, `coarse split-bamboo weave`, `Korean Joseon satgat` 토큰을 유지할 것. 보따리 천이 이전 컷의 푸른 조각 대신 미표백 베로 나왔고, 버선 대신 맨발에 짚신을 신었으나 모두 브리프 범위 안이며 핵심 앵커(한 덩어리 원뿔·짙은 테두리·베 턱끈·미표백 베 두루마기·지팡이·짚신)를 만족한다. 결함 없어 채택.
