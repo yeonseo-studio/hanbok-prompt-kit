@@ -326,3 +326,18 @@ python3 scripts/build_catalog.py && python3 scripts/build_palace.py && python3 s
   모델 업데이트에 따라 결과가 달라질 수 있습니다.
 - 샘플 이미지는 **AI 생성 검증용**이며 실제 유물 사진이 아닙니다.
 - v0.3.3에 추가한 유튜브 채널·영상 5개는 **외부 학습·참고 링크**일 뿐이며, 이 키트와 공식 제휴·후원·검수·감수·보증 관계가 없습니다. 영상·이미지·대본은 내려받거나 복제·AI 학습에 사용하지 않았습니다.
+
+---
+
+## 만든 사람 & 맞춤 의뢰 · Maker & Commissions
+
+`hanbok-prompt-kit`은 연서AI스튜디오(yeonseo-studio)가 만들고 MIT 라이선스로 공개합니다. 이 키트에 없는 한복·궁궐 컷이나 영상이 필요하면 아래에서 맞춤 제작을 의뢰할 수 있습니다.
+Built and maintained by yeonseo-studio (연서AI스튜디오) under the MIT License. For custom hanbok or palace visuals and videos beyond this kit, commissions are open below.
+
+- **Instagram** · [@yeonseo.studio](https://www.instagram.com/yeonseo.studio/) — 새 한복·궁궐 샘플과 제작 소식 / new samples and studio notes
+- **Fiverr** · [Hanbok AI Visuals](https://www.fiverr.com/s/8xKwj0q) — 한복 인물·궁궐 AI 이미지 맞춤 제작 / custom hanbok character and palace visuals
+- **Fiverr** · [AI Short-Form Videos](https://www.fiverr.com/s/wbDRP0r) — AI 숏폼 영상 제작 / AI short-form video production
+- **크몽 (Kmong)** · [가게 SNS 첫 세팅 AI 숏폼과 카드뉴스](https://kmong.com/gig/993712) — 가게 SNS용 숏폼·카드뉴스 제작 (한국어 상담) / Korean-language gig for shop social media
+
+위 링크는 키트를 쓰는 데 필요하지 않습니다. 무료 공개와 MIT 라이선스는 그대로입니다.
+None of these links are required to use the kit. It stays free under the MIT License.
